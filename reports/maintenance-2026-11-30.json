@@ -235,5 +235,1773 @@
     }
   ],
   "browserTabsOpened": 0,
-  "publicationStatus": "All local checks passed; public deployment and file comparison pending."
+  "publicationStatus": "Content published and all changed public files matched the content commit. This verification receipt is committed separately.",
+  "contentCommit": "cad6c753d151d6b6b08cc6a4e2f807773c8c42b0",
+  "pagesWorkflow": "https://github.com/Lannistersyh/muselux/actions/runs/46477393578",
+  "pagesBuild": "completed/success",
+  "publicVerification": {
+    "commit": "cad6c753d151d6b6b08cc6a4e2f807773c8c42b0",
+    "passed": true,
+    "verifiedFiles": 251,
+    "totalFiles": 251,
+    "files": [
+      {
+        "path": "README.md",
+        "expectedSHA256": "e6068f608dc1554e39233a95366fd866abf21e38c26fb990ec1e1041d737cab9",
+        "status": 200,
+        "matches": true,
+        "sha256": "e6068f608dc1554e39233a95366fd866abf21e38c26fb990ec1e1041d737cab9"
+      },
+      {
+        "path": "about.html",
+        "expectedSHA256": "db25db93c75e9b666225b8c97e18ffaf8923802c5b19ebc36481da6e2596f225",
+        "status": 200,
+        "matches": true,
+        "sha256": "db25db93c75e9b666225b8c97e18ffaf8923802c5b19ebc36481da6e2596f225"
+      },
+      {
+        "path": "assets/js/data.js",
+        "expectedSHA256": "184ac8efbe3e4d2f4db812bd1d5a1a61bff7176a933083ada4cd93dc25095a4d",
+        "status": 200,
+        "matches": true,
+        "sha256": "184ac8efbe3e4d2f4db812bd1d5a1a61bff7176a933083ada4cd93dc25095a4d"
+      },
+      {
+        "path": "bags-by-year.html",
+        "expectedSHA256": "ffd63b615304c9aedfa0754390948196519cb9501aee55767ea35917200e1540",
+        "status": 200,
+        "matches": true,
+        "sha256": "ffd63b615304c9aedfa0754390948196519cb9501aee55767ea35917200e1540"
+      },
+      {
+        "path": "brand/adidas.html",
+        "expectedSHA256": "c64b2327ab6107af3308e9d9116ac98364b4a2bdcdcf737363cc313446eafc40",
+        "status": 200,
+        "matches": true,
+        "sha256": "c64b2327ab6107af3308e9d9116ac98364b4a2bdcdcf737363cc313446eafc40"
+      },
+      {
+        "path": "brand/alaia.html",
+        "expectedSHA256": "1504734b711652f324beec304bffbda0554ab44099e903111f77d513cfbb2638",
+        "status": 200,
+        "matches": true,
+        "sha256": "1504734b711652f324beec304bffbda0554ab44099e903111f77d513cfbb2638"
+      },
+      {
+        "path": "brand/baccarat.html",
+        "expectedSHA256": "cf3c677df3790cb3ba8c0d148424046aa974aa49e80840d90d6dca9111086692",
+        "status": 200,
+        "matches": true,
+        "sha256": "cf3c677df3790cb3ba8c0d148424046aa974aa49e80840d90d6dca9111086692"
+      },
+      {
+        "path": "brand/balenciaga.html",
+        "expectedSHA256": "9d5039e0e8b95521efa1d0b662ee7bd2de7e63c859a7451a601a5b900ecbf3c8",
+        "status": 200,
+        "matches": true,
+        "sha256": "9d5039e0e8b95521efa1d0b662ee7bd2de7e63c859a7451a601a5b900ecbf3c8"
+      },
+      {
+        "path": "brand/bottega-veneta.html",
+        "expectedSHA256": "d61ae509480aa8c838118b4370e9ce87404f444c7fbdb827c66d9357cb647ce4",
+        "status": 200,
+        "matches": true,
+        "sha256": "d61ae509480aa8c838118b4370e9ce87404f444c7fbdb827c66d9357cb647ce4"
+      },
+      {
+        "path": "brand/boucheron.html",
+        "expectedSHA256": "3d08fa6d797860ac7c028bfbdf26ab6024327605a91c5b4445e990749c7e1ab3",
+        "status": 200,
+        "matches": true,
+        "sha256": "3d08fa6d797860ac7c028bfbdf26ab6024327605a91c5b4445e990749c7e1ab3"
+      },
+      {
+        "path": "brand/bulgari.html",
+        "expectedSHA256": "647dc5d7a4f101912db8884ed491959bb7ea856ad3bee1b64ba00cd73b6b6f68",
+        "status": 200,
+        "matches": true,
+        "sha256": "647dc5d7a4f101912db8884ed491959bb7ea856ad3bee1b64ba00cd73b6b6f68"
+      },
+      {
+        "path": "brand/byredo.html",
+        "expectedSHA256": "48b8c2f50326ab11e30843c8a723fc71b71265bc8fdac1600d655b66c0cd6bb0",
+        "status": 200,
+        "matches": true,
+        "sha256": "48b8c2f50326ab11e30843c8a723fc71b71265bc8fdac1600d655b66c0cd6bb0"
+      },
+      {
+        "path": "brand/cartier.html",
+        "expectedSHA256": "583ed4e8879f6bddb2ea3ce1e2a693fcf5180348c882b1612d3503431dcc6fff",
+        "status": 200,
+        "matches": true,
+        "sha256": "583ed4e8879f6bddb2ea3ce1e2a693fcf5180348c882b1612d3503431dcc6fff"
+      },
+      {
+        "path": "brand/celine.html",
+        "expectedSHA256": "c4c37ed1ca59eb507a0342b4f409a746a761c7d59583a6548fa57e9abd64c383",
+        "status": 200,
+        "matches": true,
+        "sha256": "c4c37ed1ca59eb507a0342b4f409a746a761c7d59583a6548fa57e9abd64c383"
+      },
+      {
+        "path": "brand/chanel.html",
+        "expectedSHA256": "ce03e628ccbc48a3ea80fecfdd210b589114606ca9aca6debca5ed050b4eed79",
+        "status": 200,
+        "matches": true,
+        "sha256": "ce03e628ccbc48a3ea80fecfdd210b589114606ca9aca6debca5ed050b4eed79"
+      },
+      {
+        "path": "brand/chloe.html",
+        "expectedSHA256": "0d6ccc1fb528f0bc4327eb76ccad513e31d4b21e9ae20fb98506d85d72f7a1cd",
+        "status": 200,
+        "matches": true,
+        "sha256": "0d6ccc1fb528f0bc4327eb76ccad513e31d4b21e9ae20fb98506d85d72f7a1cd"
+      },
+      {
+        "path": "brand/christian-louboutin.html",
+        "expectedSHA256": "07641a6d1e2484ebce7693f5a11d7e86d676dc661db9d012ba9bc804020f7b03",
+        "status": 200,
+        "matches": true,
+        "sha256": "07641a6d1e2484ebce7693f5a11d7e86d676dc661db9d012ba9bc804020f7b03"
+      },
+      {
+        "path": "brand/chrome-hearts.html",
+        "expectedSHA256": "9bc1bdd89a20568eed33d67e4b86af8b4ba750a2fef3dd60b6b6aa993b05a77d",
+        "status": 200,
+        "matches": true,
+        "sha256": "9bc1bdd89a20568eed33d67e4b86af8b4ba750a2fef3dd60b6b6aa993b05a77d"
+      },
+      {
+        "path": "brand/david-yurman.html",
+        "expectedSHA256": "322c379d409d072e62f81903d38380fc6350f54f4e8824b4c9f202c3afdbb668",
+        "status": 200,
+        "matches": true,
+        "sha256": "322c379d409d072e62f81903d38380fc6350f54f4e8824b4c9f202c3afdbb668"
+      },
+      {
+        "path": "brand/diesel.html",
+        "expectedSHA256": "c68ba66f8dc60fa257975d988d7b8284d6ee92d392c93aee0b48c863e1157ffc",
+        "status": 200,
+        "matches": true,
+        "sha256": "c68ba66f8dc60fa257975d988d7b8284d6ee92d392c93aee0b48c863e1157ffc"
+      },
+      {
+        "path": "brand/dior.html",
+        "expectedSHA256": "309466d45d61198c62ebb00df508bd7cbdbb3ddba7593adab3900754d1261883",
+        "status": 200,
+        "matches": true,
+        "sha256": "309466d45d61198c62ebb00df508bd7cbdbb3ddba7593adab3900754d1261883"
+      },
+      {
+        "path": "brand/diptyque.html",
+        "expectedSHA256": "159d4708d202ba9edc84d43604dcab90290a4c4a1b85f94d78dc57862f90a755",
+        "status": 200,
+        "matches": true,
+        "sha256": "159d4708d202ba9edc84d43604dcab90290a4c4a1b85f94d78dc57862f90a755"
+      },
+      {
+        "path": "brand/fendi.html",
+        "expectedSHA256": "d5bbb10b9ad221a062a98f0792265b4101ed8a0a8116f475e6d6bdebfefdda46",
+        "status": 200,
+        "matches": true,
+        "sha256": "d5bbb10b9ad221a062a98f0792265b4101ed8a0a8116f475e6d6bdebfefdda46"
+      },
+      {
+        "path": "brand/fragment-design.html",
+        "expectedSHA256": "f9b4364073ee875bf87dfc55f6e6e81bff63cce799d6f3fc42a4f5304c108819",
+        "status": 200,
+        "matches": true,
+        "sha256": "f9b4364073ee875bf87dfc55f6e6e81bff63cce799d6f3fc42a4f5304c108819"
+      },
+      {
+        "path": "brand/fred.html",
+        "expectedSHA256": "fa944779df5247a69efbcd580ae75e2feba27745f24f37b649ab4e3fed851cfd",
+        "status": 200,
+        "matches": true,
+        "sha256": "fa944779df5247a69efbcd580ae75e2feba27745f24f37b649ab4e3fed851cfd"
+      },
+      {
+        "path": "brand/gucci.html",
+        "expectedSHA256": "b3235fcd624d9fd5a5e1de78bbfec426f3ec12476b34e48919ce1342af70a807",
+        "status": 200,
+        "matches": true,
+        "sha256": "b3235fcd624d9fd5a5e1de78bbfec426f3ec12476b34e48919ce1342af70a807"
+      },
+      {
+        "path": "brand/guerlain.html",
+        "expectedSHA256": "7d0e23e77fa8dcd86ab5aab710db8228f272af8a31552e1241a06fa58953e210",
+        "status": 200,
+        "matches": true,
+        "sha256": "7d0e23e77fa8dcd86ab5aab710db8228f272af8a31552e1241a06fa58953e210"
+      },
+      {
+        "path": "brand/hermes.html",
+        "expectedSHA256": "80e6c0d1caef69b8ae133c957799655f275d483fabbbaea3a7fa14cdcad8e563",
+        "status": 200,
+        "matches": true,
+        "sha256": "80e6c0d1caef69b8ae133c957799655f275d483fabbbaea3a7fa14cdcad8e563"
+      },
+      {
+        "path": "brand/hublot.html",
+        "expectedSHA256": "d4efaf377faf63f08be7d2b29a3f99e1577eef2f9f7e0183e652ac84cdaa31b9",
+        "status": 200,
+        "matches": true,
+        "sha256": "d4efaf377faf63f08be7d2b29a3f99e1577eef2f9f7e0183e652ac84cdaa31b9"
+      },
+      {
+        "path": "brand/jo-malone-london.html",
+        "expectedSHA256": "a6f4a192f60ac67d448aa969de3cf27ccb6a4d5e932ea9118fcee366efb9130e",
+        "status": 200,
+        "matches": true,
+        "sha256": "a6f4a192f60ac67d448aa969de3cf27ccb6a4d5e932ea9118fcee366efb9130e"
+      },
+      {
+        "path": "brand/le-labo.html",
+        "expectedSHA256": "a84a5a5b2733e430d312e18706312e34e1135f25c2edde5708b9b88020614f66",
+        "status": 200,
+        "matches": true,
+        "sha256": "a84a5a5b2733e430d312e18706312e34e1135f25c2edde5708b9b88020614f66"
+      },
+      {
+        "path": "brand/loewe.html",
+        "expectedSHA256": "feee425dd8d39e4022f070efe46d2664071c9df138c79f555d1808b03b90fe1f",
+        "status": 200,
+        "matches": true,
+        "sha256": "feee425dd8d39e4022f070efe46d2664071c9df138c79f555d1808b03b90fe1f"
+      },
+      {
+        "path": "brand/louis-vuitton.html",
+        "expectedSHA256": "e67db2bcbbfcdb0a18a1876085a8ae9d2df5206201e42e267170ec737f342e47",
+        "status": 200,
+        "matches": true,
+        "sha256": "e67db2bcbbfcdb0a18a1876085a8ae9d2df5206201e42e267170ec737f342e47"
+      },
+      {
+        "path": "brand/maison-francis-kurkdjian.html",
+        "expectedSHA256": "1b99efbb92fe36c82b8670dec6b9d2ffb38feed04b9168a1d658b6c802b65e30",
+        "status": 200,
+        "matches": true,
+        "sha256": "1b99efbb92fe36c82b8670dec6b9d2ffb38feed04b9168a1d658b6c802b65e30"
+      },
+      {
+        "path": "brand/miu-miu.html",
+        "expectedSHA256": "1ed3b3b88ec1431c906046af94bd3772245ac842cd1ac41295b7e0e266ace875",
+        "status": 200,
+        "matches": true,
+        "sha256": "1ed3b3b88ec1431c906046af94bd3772245ac842cd1ac41295b7e0e266ace875"
+      },
+      {
+        "path": "brand/moynat.html",
+        "expectedSHA256": "3d7b45ebd8a413723fedd0a1b3826c7e2f676eda5d0b0ee34dbbd425523aa2a4",
+        "status": 200,
+        "matches": true,
+        "sha256": "3d7b45ebd8a413723fedd0a1b3826c7e2f676eda5d0b0ee34dbbd425523aa2a4"
+      },
+      {
+        "path": "brand/omega.html",
+        "expectedSHA256": "0176f04055bcc5357019c01561bbfc5aef4699ec4bafc73e14d86251ca05e61f",
+        "status": 200,
+        "matches": true,
+        "sha256": "0176f04055bcc5357019c01561bbfc5aef4699ec4bafc73e14d86251ca05e61f"
+      },
+      {
+        "path": "brand/pomellato.html",
+        "expectedSHA256": "35587256ecc7b191b1feedac16b4d3579dbe4b59a2526c0955c640d1d6bd1617",
+        "status": 200,
+        "matches": true,
+        "sha256": "35587256ecc7b191b1feedac16b4d3579dbe4b59a2526c0955c640d1d6bd1617"
+      },
+      {
+        "path": "brand/prada.html",
+        "expectedSHA256": "95dc92a54b00619d7977efe418dc9ffd212ef05d3cfe5c46190507ac1feedc95",
+        "status": 200,
+        "matches": true,
+        "sha256": "95dc92a54b00619d7977efe418dc9ffd212ef05d3cfe5c46190507ac1feedc95"
+      },
+      {
+        "path": "brand/rolex.html",
+        "expectedSHA256": "fa75434bb0ca6735e96b04de9b9822a4044c51834b66c3b5493798f8e34d3366",
+        "status": 200,
+        "matches": true,
+        "sha256": "fa75434bb0ca6735e96b04de9b9822a4044c51834b66c3b5493798f8e34d3366"
+      },
+      {
+        "path": "brand/saint-laurent.html",
+        "expectedSHA256": "71fcdf6dc2c27f782a14240e8ec76ba86723d5fedacf9bae98fa09ce790b6972",
+        "status": 200,
+        "matches": true,
+        "sha256": "71fcdf6dc2c27f782a14240e8ec76ba86723d5fedacf9bae98fa09ce790b6972"
+      },
+      {
+        "path": "brand/swarovski.html",
+        "expectedSHA256": "c51f65fc60b591e857978e1a718a5be59983f80d4397d4971c71cebfa795514d",
+        "status": 200,
+        "matches": true,
+        "sha256": "c51f65fc60b591e857978e1a718a5be59983f80d4397d4971c71cebfa795514d"
+      },
+      {
+        "path": "brand/the-row.html",
+        "expectedSHA256": "52085b433cc89ec3a7b0e6bd551cb035935df2632ea6be7668b8194491e65404",
+        "status": 200,
+        "matches": true,
+        "sha256": "52085b433cc89ec3a7b0e6bd551cb035935df2632ea6be7668b8194491e65404"
+      },
+      {
+        "path": "brand/tiffany.html",
+        "expectedSHA256": "17256fc6b14a9babd75890b92b071eb449901eda46327ebc31ec853b27e8abe2",
+        "status": 200,
+        "matches": true,
+        "sha256": "17256fc6b14a9babd75890b92b071eb449901eda46327ebc31ec853b27e8abe2"
+      },
+      {
+        "path": "brand/tom-ford.html",
+        "expectedSHA256": "ddc3a40409d38f756f249d8f75d61539da92e24d6399bf4bf74fe1c0e05d8811",
+        "status": 200,
+        "matches": true,
+        "sha256": "ddc3a40409d38f756f249d8f75d61539da92e24d6399bf4bf74fe1c0e05d8811"
+      },
+      {
+        "path": "brand/valentino.html",
+        "expectedSHA256": "8cc06f677fe3938629c732f6822a6a3061f364bcaf9c45c79ef13491ce00b1bb",
+        "status": 200,
+        "matches": true,
+        "sha256": "8cc06f677fe3938629c732f6822a6a3061f364bcaf9c45c79ef13491ce00b1bb"
+      },
+      {
+        "path": "brand/van-cleef-arpels.html",
+        "expectedSHA256": "30c74e499b320887a8d30ebbb65b3d12121c29b930b2b9fc0cae6304ea5f6079",
+        "status": 200,
+        "matches": true,
+        "sha256": "30c74e499b320887a8d30ebbb65b3d12121c29b930b2b9fc0cae6304ea5f6079"
+      },
+      {
+        "path": "brand/versace.html",
+        "expectedSHA256": "031ba03f0f43bbea515ebf102d9f502254b9a18b51cc89f6de327de88d5577fe",
+        "status": 200,
+        "matches": true,
+        "sha256": "031ba03f0f43bbea515ebf102d9f502254b9a18b51cc89f6de327de88d5577fe"
+      },
+      {
+        "path": "brands.html",
+        "expectedSHA256": "0ba00b7e99b2d0e124e1a4bf59ca23db6da945e484231ee0fc0fde11e7b55879",
+        "status": 200,
+        "matches": true,
+        "sha256": "0ba00b7e99b2d0e124e1a4bf59ca23db6da945e484231ee0fc0fde11e7b55879"
+      },
+      {
+        "path": "cat/bags.html",
+        "expectedSHA256": "95c86f1419a129f723d2cf51ccedb4388830cc9c859ce5bc4fb402fdb19ce96b",
+        "status": 200,
+        "matches": true,
+        "sha256": "95c86f1419a129f723d2cf51ccedb4388830cc9c859ce5bc4fb402fdb19ce96b"
+      },
+      {
+        "path": "cat/fragrance.html",
+        "expectedSHA256": "6ecc0bc53f6340ae59a7c1a550cac03a32b0ba41e167c5f210cdbacdb43a5733",
+        "status": 200,
+        "matches": true,
+        "sha256": "6ecc0bc53f6340ae59a7c1a550cac03a32b0ba41e167c5f210cdbacdb43a5733"
+      },
+      {
+        "path": "cat/jewelry.html",
+        "expectedSHA256": "e4a861ab56908db5a025c527c27c72b63211329cbad0fcb08149dc7a997c95f0",
+        "status": 200,
+        "matches": true,
+        "sha256": "e4a861ab56908db5a025c527c27c72b63211329cbad0fcb08149dc7a997c95f0"
+      },
+      {
+        "path": "cat/necklace.html",
+        "expectedSHA256": "5d03612790a0e53f4b3742034c39fda40a49edee3348d56f5d37af61ea491229",
+        "status": 200,
+        "matches": true,
+        "sha256": "5d03612790a0e53f4b3742034c39fda40a49edee3348d56f5d37af61ea491229"
+      },
+      {
+        "path": "cat/scarves.html",
+        "expectedSHA256": "9ef37d47201b38513fd4868df24ac045aa77fcb1bab39a3362d083e7d13ad179",
+        "status": 200,
+        "matches": true,
+        "sha256": "9ef37d47201b38513fd4868df24ac045aa77fcb1bab39a3362d083e7d13ad179"
+      },
+      {
+        "path": "cat/watches.html",
+        "expectedSHA256": "0c2631020eb63a8e18dd5133a7598702a8cc87398698685704137af584ee0c30",
+        "status": 200,
+        "matches": true,
+        "sha256": "0c2631020eb63a8e18dd5133a7598702a8cc87398698685704137af584ee0c30"
+      },
+      {
+        "path": "index.html",
+        "expectedSHA256": "7dc327f2943aa8b0a0222371e6b9e96797d1a74a38d81c98d11167c8478016f7",
+        "status": 200,
+        "matches": true,
+        "sha256": "7dc327f2943aa8b0a0222371e6b9e96797d1a74a38d81c98d11167c8478016f7"
+      },
+      {
+        "path": "item/alaia-le-teckel-medium-black-aa1s06033i061999u.html",
+        "expectedSHA256": "f204819024487962297df15f1995410e32f88dcdbacc61bd4af5459d5c875b75",
+        "status": 200,
+        "matches": true,
+        "sha256": "f204819024487962297df15f1995410e32f88dcdbacc61bd4af5459d5c875b75"
+      },
+      {
+        "path": "item/alhambra.html",
+        "expectedSHA256": "57c87df525d3a944158133f36d72da5b14a46a982c22683a7754680e676ecb14",
+        "status": 200,
+        "matches": true,
+        "sha256": "57c87df525d3a944158133f36d72da5b14a46a982c22683a7754680e676ecb14"
+      },
+      {
+        "path": "item/bag-2022-balenciaga-le-cagole-small.html",
+        "expectedSHA256": "067db3a0d5dd222120225b90933f8e14af773b49f2203fe0a537aadc895079b8",
+        "status": 200,
+        "matches": true,
+        "sha256": "067db3a0d5dd222120225b90933f8e14af773b49f2203fe0a537aadc895079b8"
+      },
+      {
+        "path": "item/bag-2022-diesel-1dr.html",
+        "expectedSHA256": "a3c369c0a36be37b8c3e448f67f2dba27d820da034a64fc8ab6e4d5b4db9f56b",
+        "status": 200,
+        "matches": true,
+        "sha256": "a3c369c0a36be37b8c3e448f67f2dba27d820da034a64fc8ab6e4d5b4db9f56b"
+      },
+      {
+        "path": "item/bag-2022-gucci-adidas-large-duffle.html",
+        "expectedSHA256": "9d88e8f76123e6fdd01b5c0a21500da2f8994dfbbefd2e6e65d1b575d9fc4316",
+        "status": 200,
+        "matches": true,
+        "sha256": "9d88e8f76123e6fdd01b5c0a21500da2f8994dfbbefd2e6e65d1b575d9fc4316"
+      },
+      {
+        "path": "item/bag-2022-loewe-spirited-away-susuwatari-mini-puzzle.html",
+        "expectedSHA256": "0d3a0a6d02e7a5d7abbe89b21e0d812e629f061d9e38dac57542c047cd098b08",
+        "status": 200,
+        "matches": true,
+        "sha256": "0d3a0a6d02e7a5d7abbe89b21e0d812e629f061d9e38dac57542c047cd098b08"
+      },
+      {
+        "path": "item/bag-2022-miu-miu-wander.html",
+        "expectedSHA256": "e6bcb05d9c4cced6326e0859455260232e42b84548daa0aaddeb85da3125908b",
+        "status": 200,
+        "matches": true,
+        "sha256": "e6bcb05d9c4cced6326e0859455260232e42b84548daa0aaddeb85da3125908b"
+      },
+      {
+        "path": "item/bag-2022-prada-re-edition-2000.html",
+        "expectedSHA256": "8bcf9f409ed956aa19b0e3e8bdad02426bbcf4c59742269cfb78673fc78fd2e4",
+        "status": 200,
+        "matches": true,
+        "sha256": "8bcf9f409ed956aa19b0e3e8bdad02426bbcf4c59742269cfb78673fc78fd2e4"
+      },
+      {
+        "path": "item/bag-2023-bottega-andiamo-small.html",
+        "expectedSHA256": "1244a48527e1384fd627dda1c5b11d8447532aebda6f8908f0a6ca6449f850ec",
+        "status": 200,
+        "matches": true,
+        "sha256": "1244a48527e1384fd627dda1c5b11d8447532aebda6f8908f0a6ca6449f850ec"
+      },
+      {
+        "path": "item/bag-2023-loewe-calcifer-mini-puzzle.html",
+        "expectedSHA256": "1d8241a9ae84767a83f9cb0224ccf3250b1d727adfcf46a84305c0d5271ffd29",
+        "status": 200,
+        "matches": true,
+        "sha256": "1d8241a9ae84767a83f9cb0224ccf3250b1d727adfcf46a84305c0d5271ffd29"
+      },
+      {
+        "path": "item/bag-2023-loewe-font-tote.html",
+        "expectedSHA256": "ad7f1dafae20cc5183c83eb846f08ff8d53c5f2d15a899cb808ea456493101c7",
+        "status": 200,
+        "matches": true,
+        "sha256": "ad7f1dafae20cc5183c83eb846f08ff8d53c5f2d15a899cb808ea456493101c7"
+      },
+      {
+        "path": "item/bag-2023-lv-yayoi-kusama-neverfull.html",
+        "expectedSHA256": "b0912dcffac5f07948f45e17ed955586cfc146f42081e2b8cffe5495cb51037f",
+        "status": 200,
+        "matches": true,
+        "sha256": "b0912dcffac5f07948f45e17ed955586cfc146f42081e2b8cffe5495cb51037f"
+      },
+      {
+        "path": "item/bag-2023-miu-miu-arcadie.html",
+        "expectedSHA256": "a3deda6e83ac1f71c936bad10c60280f26e1815d679c0f99c7e6970d658d7139",
+        "status": 200,
+        "matches": true,
+        "sha256": "a3deda6e83ac1f71c936bad10c60280f26e1815d679c0f99c7e6970d658d7139"
+      },
+      {
+        "path": "item/bag-2023-the-row-margaux-15.html",
+        "expectedSHA256": "063f254e6224a699743e3721af7a5e3525436fdb9d1bacececd0c7112280af7c",
+        "status": 200,
+        "matches": true,
+        "sha256": "063f254e6224a699743e3721af7a5e3525436fdb9d1bacececd0c7112280af7c"
+      },
+      {
+        "path": "item/bag-2024-alaia-le-teckel-medium.html",
+        "expectedSHA256": "4dffca453c12b334bd698f6460f8a30388baeb73b4be7aea75dd887861c00d77",
+        "status": 200,
+        "matches": true,
+        "sha256": "4dffca453c12b334bd698f6460f8a30388baeb73b4be7aea75dd887861c00d77"
+      },
+      {
+        "path": "item/bag-2024-balenciaga-rodeo-medium.html",
+        "expectedSHA256": "d172193f960908c0f606e733de47852a0c2657bed4f93f797bf39f60826ac4af",
+        "status": 200,
+        "matches": true,
+        "sha256": "d172193f960908c0f606e733de47852a0c2657bed4f93f797bf39f60826ac4af"
+      },
+      {
+        "path": "item/bag-2024-fendi-frgmt-pokemon-beaded-baguette.html",
+        "expectedSHA256": "7afa1efeec9b0ed3f0c12f3aad54cd8ef14713df3e11e2391fb5c6f2ba74c114",
+        "status": 200,
+        "matches": true,
+        "sha256": "7afa1efeec9b0ed3f0c12f3aad54cd8ef14713df3e11e2391fb5c6f2ba74c114"
+      },
+      {
+        "path": "item/bag-2024-loewe-puzzle-fold-medium.html",
+        "expectedSHA256": "9b2a4a4d55bb8b9b409be9a088a6f1c24fa856da249664402b868f373c19e199",
+        "status": 200,
+        "matches": true,
+        "sha256": "9b2a4a4d55bb8b9b409be9a088a6f1c24fa856da249664402b868f373c19e199"
+      },
+      {
+        "path": "item/bag-2024-louis-vuitton-tyler-keepall25.html",
+        "expectedSHA256": "7afd2f713a1299b9fc6d09f1a9ee5ee98423efef3272ee9fa21e4b14144f2224",
+        "status": 200,
+        "matches": true,
+        "sha256": "7afd2f713a1299b9fc6d09f1a9ee5ee98423efef3272ee9fa21e4b14144f2224"
+      },
+      {
+        "path": "item/bag-2024-miu-miu-arcadie-suede.html",
+        "expectedSHA256": "8725e6afb9b4a3705d5eda32b42aa0d1bef18032fb2e450994c717f50e5e4626",
+        "status": 200,
+        "matches": true,
+        "sha256": "8725e6afb9b4a3705d5eda32b42aa0d1bef18032fb2e450994c717f50e5e4626"
+      },
+      {
+        "path": "item/bag-2025-chloe-paddington-grained.html",
+        "expectedSHA256": "815113424655d12394c236a4d7200fca50e9cfaf7b327c658d515054e3826c73",
+        "status": 200,
+        "matches": true,
+        "sha256": "815113424655d12394c236a4d7200fca50e9cfaf7b327c658d515054e3826c73"
+      },
+      {
+        "path": "item/bag-2025-loewe-puzzle10-confetti.html",
+        "expectedSHA256": "aea7bc37d31ad23357f534fa1962c0d3e5b01579a6e3fabde333ba0dbdc0210e",
+        "status": 200,
+        "matches": true,
+        "sha256": "aea7bc37d31ad23357f534fa1962c0d3e5b01579a6e3fabde333ba0dbdc0210e"
+      },
+      {
+        "path": "item/bag-2025-loewe-puzzle10-plumeria.html",
+        "expectedSHA256": "7a6f124417fa92239ff1c2e2d39de6f665bdfa840cefd8f0eeb53f68247971bd",
+        "status": 200,
+        "matches": true,
+        "sha256": "7a6f124417fa92239ff1c2e2d39de6f665bdfa840cefd8f0eeb53f68247971bd"
+      },
+      {
+        "path": "item/bag-2025-miu-miu-suede-pouch.html",
+        "expectedSHA256": "52c21b89ee73d055d647b91abda8f5bad279c8521e21f8a1a8b6b2749e653098",
+        "status": 200,
+        "matches": true,
+        "sha256": "52c21b89ee73d055d647b91abda8f5bad279c8521e21f8a1a8b6b2749e653098"
+      },
+      {
+        "path": "item/bag-2025-prada-dada-small.html",
+        "expectedSHA256": "39fd03736ba29f109f7d5e1e36d29daa8ac8e0d9ad409fe7142456825290fe21",
+        "status": 200,
+        "matches": true,
+        "sha256": "39fd03736ba29f109f7d5e1e36d29daa8ac8e0d9ad409fe7142456825290fe21"
+      },
+      {
+        "path": "item/bag-2025-saint-laurent-gaby-vanity.html",
+        "expectedSHA256": "93f2f7755d466c7e7b5f9ac611c8bca5f78ae9098b794d16eef8e41def381cdb",
+        "status": 200,
+        "matches": true,
+        "sha256": "93f2f7755d466c7e7b5f9ac611c8bca5f78ae9098b794d16eef8e41def381cdb"
+      },
+      {
+        "path": "item/bag-2026-chanel-maxi-flap-camel.html",
+        "expectedSHA256": "b724cb3a4a45f36e3348644b38cdc10c2f6a63f5940a4f35d1d17edd10b68852",
+        "status": 200,
+        "matches": true,
+        "sha256": "b724cb3a4a45f36e3348644b38cdc10c2f6a63f5940a4f35d1d17edd10b68852"
+      },
+      {
+        "path": "item/bag-2026-dior-toujours-hobo-small-black.html",
+        "expectedSHA256": "2e762735135a9fdd00297d68193dff5fe32f1594ca994c4c87656a25056b33f4",
+        "status": 200,
+        "matches": true,
+        "sha256": "2e762735135a9fdd00297d68193dff5fe32f1594ca994c4c87656a25056b33f4"
+      },
+      {
+        "path": "item/bag-2026-loewe-amazona180-large-black.html",
+        "expectedSHA256": "975c09de0ef3e24fbc3c840ca32b12f22c384f8a4662a821959173304f8adc0d",
+        "status": 200,
+        "matches": true,
+        "sha256": "975c09de0ef3e24fbc3c840ca32b12f22c384f8a4662a821959173304f8adc0d"
+      },
+      {
+        "path": "item/bag-2026-loewe-amazona180-lazy-crab.html",
+        "expectedSHA256": "48fa053dd7201b58792f442410206056e81677f9d210816f3d685f38330f8fde",
+        "status": 200,
+        "matches": true,
+        "sha256": "48fa053dd7201b58792f442410206056e81677f9d210816f3d685f38330f8fde"
+      },
+      {
+        "path": "item/bag-2026-lv-speedy20-monogram-origine-green.html",
+        "expectedSHA256": "40e88cc19bbfa1c5e273baaa21af3aa3e5553ba40e6a851f90892fbaca6fabba",
+        "status": 200,
+        "matches": true,
+        "sha256": "40e88cc19bbfa1c5e273baaa21af3aa3e5553ba40e6a851f90892fbaca6fabba"
+      },
+      {
+        "path": "item/bag-2026-prada-bonnie-medium-black.html",
+        "expectedSHA256": "55cc7f76eae187c91316cd4826c4771a229c93bf3d55db0cb00a201c8f783bd8",
+        "status": 200,
+        "matches": true,
+        "sha256": "55cc7f76eae187c91316cd4826c4771a229c93bf3d55db0cb00a201c8f783bd8"
+      },
+      {
+        "path": "item/baguette.html",
+        "expectedSHA256": "a8bb19217f7847e6b30355d17fc3beca6e2f9ae95a321c1f2ba790f8a251e6f6",
+        "status": 200,
+        "matches": true,
+        "sha256": "a8bb19217f7847e6b30355d17fc3beca6e2f9ae95a321c1f2ba790f8a251e6f6"
+      },
+      {
+        "path": "item/balenciaga-rodeo-medium-black-7897722aa4u1000.html",
+        "expectedSHA256": "c4d9993f373ce18461cd694811416bd0ad3801b51f31342779040a80ba00bc02",
+        "status": 200,
+        "matches": true,
+        "sha256": "c4d9993f373ce18461cd694811416bd0ad3801b51f31342779040a80ba00bc02"
+      },
+      {
+        "path": "item/birkin.html",
+        "expectedSHA256": "1ed216519c55b7e816553683aee4f2ed289f7554156d503f8fe165b1c4bcdccf",
+        "status": 200,
+        "matches": true,
+        "sha256": "1ed216519c55b7e816553683aee4f2ed289f7554156d503f8fe165b1c4bcdccf"
+      },
+      {
+        "path": "item/bottega-small-andiamo-black-766014vcpp11249.html",
+        "expectedSHA256": "aa080635cae5f0587fcd5edca0a26745278afd981d9a5312125ac61d8b67dd71",
+        "status": 200,
+        "matches": true,
+        "sha256": "aa080635cae5f0587fcd5edca0a26745278afd981d9a5312125ac61d8b67dd71"
+      },
+      {
+        "path": "item/boy.html",
+        "expectedSHA256": "4511a48a2f8d6471e4daddd98c6f1817d0ba35c2b2ad2e6274d2b1cc502b855a",
+        "status": 200,
+        "matches": true,
+        "sha256": "4511a48a2f8d6471e4daddd98c6f1817d0ba35c2b2ad2e6274d2b1cc502b855a"
+      },
+      {
+        "path": "item/bulgari-bzero1-necklace-white-gold-352815.html",
+        "expectedSHA256": "26d149f37c340c7c34ddd84b3da35ba7bb33cdf4e5c247e1e7c1d5e00873905a",
+        "status": 200,
+        "matches": true,
+        "sha256": "26d149f37c340c7c34ddd84b3da35ba7bb33cdf4e5c247e1e7c1d5e00873905a"
+      },
+      {
+        "path": "item/bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+        "expectedSHA256": "22a6f0a4338846f0ab4ca8f2ae18ce40ae867f4e16d76cdacbc5105e4c01bcb1",
+        "status": 200,
+        "matches": true,
+        "sha256": "22a6f0a4338846f0ab4ca8f2ae18ce40ae867f4e16d76cdacbc5105e4c01bcb1"
+      },
+      {
+        "path": "item/byredo-bal-dafrique-edp-100ml-0065204863.html",
+        "expectedSHA256": "d55d553d00b1e2f0bf61b9c44b28af2edaee59e90c83283ad80aa52b533ee542",
+        "status": 200,
+        "matches": true,
+        "sha256": "d55d553d00b1e2f0bf61b9c44b28af2edaee59e90c83283ad80aa52b533ee542"
+      },
+      {
+        "path": "item/bzero1.html",
+        "expectedSHA256": "09ea63396d56e0cfcd778a7d17ed5d8b22523de5ad401f79a4e27e6f0d970a12",
+        "status": 200,
+        "matches": true,
+        "sha256": "09ea63396d56e0cfcd778a7d17ed5d8b22523de5ad401f79a4e27e6f0d970a12"
+      },
+      {
+        "path": "item/carre90.html",
+        "expectedSHA256": "b9e280fd06af928a7c8a36fef79952f8323449556ddcd0cab8d61ac6611ec62a",
+        "status": 200,
+        "matches": true,
+        "sha256": "b9e280fd06af928a7c8a36fef79952f8323449556ddcd0cab8d61ac6611ec62a"
+      },
+      {
+        "path": "item/cartier-love-pendant-yellow-gold-b7014200.html",
+        "expectedSHA256": "63ffd3c95a98f8fbc4ffde299978761b464f31495cff4d62741d451a189dbc8b",
+        "status": 200,
+        "matches": true,
+        "sha256": "63ffd3c95a98f8fbc4ffde299978761b464f31495cff4d62741d451a189dbc8b"
+      },
+      {
+        "path": "item/cartier-santos-medium-wssa0029.html",
+        "expectedSHA256": "489bf81bc101189f8e6edfed6ad859016e3a99143b641361eed47f233c85e460",
+        "status": 200,
+        "matches": true,
+        "sha256": "489bf81bc101189f8e6edfed6ad859016e3a99143b641361eed47f233c85e460"
+      },
+      {
+        "path": "item/cartier-tank-must-small-wsta0135.html",
+        "expectedSHA256": "bec60f96c4cc95671935ae2eeee604b1e83965f7ec763b366295763beb12bb3e",
+        "status": 200,
+        "matches": true,
+        "sha256": "bec60f96c4cc95671935ae2eeee604b1e83965f7ec763b366295763beb12bb3e"
+      },
+      {
+        "path": "item/cartier-trinity-classic-ring-size53-b4234253.html",
+        "expectedSHA256": "e965a9b8381cd02d4ff0f5638d2fd6087eea8e021c869fa0ece4265feeab7248",
+        "status": 200,
+        "matches": true,
+        "sha256": "e965a9b8381cd02d4ff0f5638d2fd6087eea8e021c869fa0ece4265feeab7248"
+      },
+      {
+        "path": "item/chanel-255.html",
+        "expectedSHA256": "241b454be0d87e6c916ea4d648f5dcf2b516a6eb5138a253fe6b4fbcfc679a73",
+        "status": 200,
+        "matches": true,
+        "sha256": "241b454be0d87e6c916ea4d648f5dcf2b516a6eb5138a253fe6b4fbcfc679a73"
+      },
+      {
+        "path": "item/chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+        "expectedSHA256": "801950a6d870cd80f0bc15d48058de646f8d7d8fb02b9a999ef17d2a758ee5bb",
+        "status": 200,
+        "matches": true,
+        "sha256": "801950a6d870cd80f0bc15d48058de646f8d7d8fb02b9a999ef17d2a758ee5bb"
+      },
+      {
+        "path": "item/chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+        "expectedSHA256": "0ec0f991cec09e9c31d2749cf0f74938e6faadc15ef5a854c71c89ebceaf6b18",
+        "status": 200,
+        "matches": true,
+        "sha256": "0ec0f991cec09e9c31d2749cf0f74938e6faadc15ef5a854c71c89ebceaf6b18"
+      },
+      {
+        "path": "item/chanel-symboles-medal-mother-of-pearl-j13863.html",
+        "expectedSHA256": "6d00f3ee81df966d28f1d6049e8454f71f231e2962f5e8d2b276f59d6073137d",
+        "status": 200,
+        "matches": true,
+        "sha256": "6d00f3ee81df966d28f1d6049e8454f71f231e2962f5e8d2b276f59d6073137d"
+      },
+      {
+        "path": "item/chrome-hearts-baby-fat-silver-jr-10417229988154.html",
+        "expectedSHA256": "e7f7d24d6da70f4ff1135514fe245754307c98b56a4f7fbcff3fe66573254094",
+        "status": 200,
+        "matches": true,
+        "sha256": "e7f7d24d6da70f4ff1135514fe245754307c98b56a4f7fbcff3fe66573254094"
+      },
+      {
+        "path": "item/chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167.html",
+        "expectedSHA256": "47047a48aac6a36469b2bac1c86644ce26f5928fe99047ad132536b69f0831c8",
+        "status": 200,
+        "matches": true,
+        "sha256": "47047a48aac6a36469b2bac1c86644ce26f5928fe99047ad132536b69f0831c8"
+      },
+      {
+        "path": "item/chrome-hearts-ch-forever-ring-us11-justin-reed-5263256526.html",
+        "expectedSHA256": "14d417584efe8c22e03a3ed047d77f8091707507d9806e37212dc5d94f939b1c",
+        "status": 200,
+        "matches": true,
+        "sha256": "14d417584efe8c22e03a3ed047d77f8091707507d9806e37212dc5d94f939b1c"
+      },
+      {
+        "path": "item/chrome-hearts-dagger-silver-jr-15409514479930.html",
+        "expectedSHA256": "9852effde2a4af4064c7f71bae82a440278f53f5d7ea95ac1b94b234b9761ab2",
+        "status": 200,
+        "matches": true,
+        "sha256": "9852effde2a4af4064c7f71bae82a440278f53f5d7ea95ac1b94b234b9761ab2"
+      },
+      {
+        "path": "item/chrome-hearts-paper-chain-bracelet-7in-justin-reed-64684684.html",
+        "expectedSHA256": "82369615ac1439eac5da61c2e7e93dfc1316dfc60cbb3e1afe2b6eca6e907761",
+        "status": 200,
+        "matches": true,
+        "sha256": "82369615ac1439eac5da61c2e7e93dfc1316dfc60cbb3e1afe2b6eca6e907761"
+      },
+      {
+        "path": "item/chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522.html",
+        "expectedSHA256": "2b322269d22a7383ac93106615b33d54fa53c5adc003b741ddbb3e35238c9fe7",
+        "status": 200,
+        "matches": true,
+        "sha256": "2b322269d22a7383ac93106615b33d54fa53c5adc003b741ddbb3e35238c9fe7"
+      },
+      {
+        "path": "item/classic-box.html",
+        "expectedSHA256": "0add07e68d027f54f220b4db412623efe846676996df1abf208cda603ad85f83",
+        "status": 200,
+        "matches": true,
+        "sha256": "0add07e68d027f54f220b4db412623efe846676996df1abf208cda603ad85f83"
+      },
+      {
+        "path": "item/classic-flap.html",
+        "expectedSHA256": "c72e792573f652986916a4845848df7ca2785c92ff82b33d0a43241c7b6c6712",
+        "status": 200,
+        "matches": true,
+        "sha256": "c72e792573f652986916a4845848df7ca2785c92ff82b33d0a43241c7b6c6712"
+      },
+      {
+        "path": "item/coco-crush.html",
+        "expectedSHA256": "91fb8a27b654b826a6cafc4a0035aad55fff16afc3b0e826a7a813e167301a5b",
+        "status": 200,
+        "matches": true,
+        "sha256": "91fb8a27b654b826a6cafc4a0035aad55fff16afc3b0e826a7a813e167301a5b"
+      },
+      {
+        "path": "item/dior-jadore-edp-100ml-c099800246.html",
+        "expectedSHA256": "2b89afbc4d4f0bb862beea700847a0ce36260160f8c27b6bdcb32fb638f39c03",
+        "status": 200,
+        "matches": true,
+        "sha256": "2b89afbc4d4f0bb862beea700847a0ce36260160f8c27b6bdcb32fb638f39c03"
+      },
+      {
+        "path": "item/dior-oblique-mitzah-navy-us.html",
+        "expectedSHA256": "edc4f19debe99fd9d3c7cb22bd4e61d5956bbcb3eac125db0355dad6790bd0c1",
+        "status": 200,
+        "matches": true,
+        "sha256": "edc4f19debe99fd9d3c7cb22bd4e61d5956bbcb3eac125db0355dad6790bd0c1"
+      },
+      {
+        "path": "item/dior-small-lady-dior-black-us.html",
+        "expectedSHA256": "b716584549988daab1193d2ae16a390f358a0940fe7adad18276ba5ecff53d9b",
+        "status": 200,
+        "matches": true,
+        "sha256": "b716584549988daab1193d2ae16a390f358a0940fe7adad18276ba5ecff53d9b"
+      },
+      {
+        "path": "item/diptyque-tam-dao-edp-75ml-tamdaop75cv1.html",
+        "expectedSHA256": "7a321fa9140696c331fc0743f4debc9fc0118cc72816b313708021fca418bde7",
+        "status": 200,
+        "matches": true,
+        "sha256": "7a321fa9140696c331fc0743f4debc9fc0118cc72816b313708021fca418bde7"
+      },
+      {
+        "path": "item/fendi-baguette-tobacco-ff-us.html",
+        "expectedSHA256": "2e89c96d9ecdb8342555e2b92886e2febdbbc93821657c0a1fb355bdef437c09",
+        "status": 200,
+        "matches": true,
+        "sha256": "2e89c96d9ecdb8342555e2b92886e2febdbbc93821657c0a1fb355bdef437c09"
+      },
+      {
+        "path": "item/galleria.html",
+        "expectedSHA256": "fc727c8a70ef3990af170a04ef5a2b800dbb137bd6597ff2407c676f45d315bd",
+        "status": 200,
+        "matches": true,
+        "sha256": "fc727c8a70ef3990af170a04ef5a2b800dbb137bd6597ff2407c676f45d315bd"
+      },
+      {
+        "path": "item/gucci-bloom-edp-100ml-488830.html",
+        "expectedSHA256": "248ad95f2d996c2d6161006f71cac7da57f78186bb522274be27ac1586fb7510",
+        "status": 200,
+        "matches": true,
+        "sha256": "248ad95f2d996c2d6161006f71cac7da57f78186bb522274be27ac1586fb7510"
+      },
+      {
+        "path": "item/gucci-flora-silk-carre-pink-us.html",
+        "expectedSHA256": "42272e7ec0b43f352237376829b5961cb68ff2e499c5e024b6d22d07a1a33769",
+        "status": 200,
+        "matches": true,
+        "sha256": "42272e7ec0b43f352237376829b5961cb68ff2e499c5e024b6d22d07a1a33769"
+      },
+      {
+        "path": "item/gucci-jackie-small-black-gg-us.html",
+        "expectedSHA256": "f227074e2168ce2b94b9d85f7523b820145feb8b2494c09c2b3b14c52e5d0a0f",
+        "status": 200,
+        "matches": true,
+        "sha256": "f227074e2168ce2b94b9d85f7523b820145feb8b2494c09c2b3b14c52e5d0a0f"
+      },
+      {
+        "path": "item/hermes-cape-cod-41-etoupe-w044350ww00.html",
+        "expectedSHA256": "ef93f1f441ca6f98f4e93f3f432678f16f6b0bf7795de807fa1ca82cf25d9704",
+        "status": 200,
+        "matches": true,
+        "sha256": "ef93f1f441ca6f98f4e93f3f432678f16f6b0bf7795de807fa1ca82cf25d9704"
+      },
+      {
+        "path": "item/hermes-heure-h-medium-etoupe-w404223ww00.html",
+        "expectedSHA256": "385ab7afb7e6ab800dcc73f3615368143b8210b7562ec04e67ac5adf1dceb1b1",
+        "status": 200,
+        "matches": true,
+        "sha256": "385ab7afb7e6ab800dcc73f3615368143b8210b7562ec04e67ac5adf1dceb1b1"
+      },
+      {
+        "path": "item/hermes-please-hold-line-90-blue-us.html",
+        "expectedSHA256": "dd842077389921fb896e061350017e118acbece889cab0b6818779d74b3d1521",
+        "status": 200,
+        "matches": true,
+        "sha256": "dd842077389921fb896e061350017e118acbece889cab0b6818779d74b3d1521"
+      },
+      {
+        "path": "item/hermes-terre-edt-338oz-v107188v0.html",
+        "expectedSHA256": "f10929485a44c36fcb820ab1935dbb984df2593eacaefb1e49d003c5926ed537",
+        "status": 200,
+        "matches": true,
+        "sha256": "f10929485a44c36fcb820ab1935dbb984df2593eacaefb1e49d003c5926ed537"
+      },
+      {
+        "path": "item/horsebit-loafer.html",
+        "expectedSHA256": "de726161cb01f93664bc7ba75e1ffbade0a999c411f4fe2e3a6afde7538e8275",
+        "status": 200,
+        "matches": true,
+        "sha256": "de726161cb01f93664bc7ba75e1ffbade0a999c411f4fe2e3a6afde7538e8275"
+      },
+      {
+        "path": "item/hublot-tributo-white-gold-38-262-wx-6870-rx-mdm.html",
+        "expectedSHA256": "b85cbd549dcf6fd6200e0b5fadb119640c5022ceed5815c216b4c6e2c261efe1",
+        "status": 200,
+        "matches": true,
+        "sha256": "b85cbd549dcf6fd6200e0b5fadb119640c5022ceed5815c216b4c6e2c261efe1"
+      },
+      {
+        "path": "item/jackie.html",
+        "expectedSHA256": "32c5a9e53d34bde16d4059da72b15c4bfa9868d2634fa564b5bbd45421def0be",
+        "status": 200,
+        "matches": true,
+        "sha256": "32c5a9e53d34bde16d4059da72b15c4bfa9868d2634fa564b5bbd45421def0be"
+      },
+      {
+        "path": "item/jewelry-2022-cartier-love-classic-bracelet.html",
+        "expectedSHA256": "450e4129a6a9d28ea2ca44cc7ed42344a2f2ae0810a5e5cb1bf8f6923d81cae1",
+        "status": 200,
+        "matches": true,
+        "sha256": "450e4129a6a9d28ea2ca44cc7ed42344a2f2ae0810a5e5cb1bf8f6923d81cae1"
+      },
+      {
+        "path": "item/jewelry-2022-david-yurman-classic-cable.html",
+        "expectedSHA256": "7c7521fcb5edfdc3b3c2644121ed5ec8e9630a088b095cf869c358a05e7730f8",
+        "status": 200,
+        "matches": true,
+        "sha256": "7c7521fcb5edfdc3b3c2644121ed5ec8e9630a088b095cf869c358a05e7730f8"
+      },
+      {
+        "path": "item/jewelry-2022-fendace-hoop-earrings.html",
+        "expectedSHA256": "07bfa332c9484d9839924e2a35c2bdd3750a52a7ad426b86b0c2997ae307facf",
+        "status": 200,
+        "matches": true,
+        "sha256": "07bfa332c9484d9839924e2a35c2bdd3750a52a7ad426b86b0c2997ae307facf"
+      },
+      {
+        "path": "item/jewelry-2022-tiffany-arsham-lock-ensemble.html",
+        "expectedSHA256": "4cb9be30ddc196a89111c9f6787a74ae2f01087be9f155b3c7d6f46efbf04b26",
+        "status": 200,
+        "matches": true,
+        "sha256": "4cb9be30ddc196a89111c9f6787a74ae2f01087be9f155b3c7d6f46efbf04b26"
+      },
+      {
+        "path": "item/jewelry-2022-tiffany-hardwear-bracelet.html",
+        "expectedSHA256": "cc2b738ca04514b1ec1050595891640d46b1fa5af69b04d6a7c14978413edfc1",
+        "status": 200,
+        "matches": true,
+        "sha256": "cc2b738ca04514b1ec1050595891640d46b1fa5af69b04d6a7c14978413edfc1"
+      },
+      {
+        "path": "item/jewelry-2022-vca-alhambra-mother-pearl-bracelet.html",
+        "expectedSHA256": "0736101dc702776c39e4511fa6938fc3035ad3e85e986af779423938d2fb32e8",
+        "status": 200,
+        "matches": true,
+        "sha256": "0736101dc702776c39e4511fa6938fc3035ad3e85e986af779423938d2fb32e8"
+      },
+      {
+        "path": "item/jewelry-2023-cartier-juste-un-clou-small.html",
+        "expectedSHA256": "9a0f4aa34699eae7e875744cab6b06758b7df522bc107f118d86b15923bff747",
+        "status": 200,
+        "matches": true,
+        "sha256": "9a0f4aa34699eae7e875744cab6b06758b7df522bc107f118d86b15923bff747"
+      },
+      {
+        "path": "item/jewelry-2023-cartier-love-small-ring.html",
+        "expectedSHA256": "aed648e9b621fbd14e12ab52cfc8819a3c4a053b28f1997a2e848a4e2f0d5d03",
+        "status": 200,
+        "matches": true,
+        "sha256": "aed648e9b621fbd14e12ab52cfc8819a3c4a053b28f1997a2e848a4e2f0d5d03"
+      },
+      {
+        "path": "item/jewelry-2023-chanel-coco-crush-ring.html",
+        "expectedSHA256": "14f5bf5507d68590c82dd14c83924e944c07312f1d49337b9b11a6ee1c3bd992",
+        "status": 200,
+        "matches": true,
+        "sha256": "14f5bf5507d68590c82dd14c83924e944c07312f1d49337b9b11a6ee1c3bd992"
+      },
+      {
+        "path": "item/jewelry-2023-lv-kusama-pumpkin-bracelet.html",
+        "expectedSHA256": "6e5386054f0dc911cd6c11d2e7b0daf18e7200c6543ef0da38d8b531b6e943fa",
+        "status": 200,
+        "matches": true,
+        "sha256": "6e5386054f0dc911cd6c11d2e7b0daf18e7200c6543ef0da38d8b531b6e943fa"
+      },
+      {
+        "path": "item/jewelry-2023-tiffany-lock-rose-bangle.html",
+        "expectedSHA256": "ae1f005be38f6f40af1d40861f5ee2b37fb6870bf315d5009eb538508f841f83",
+        "status": 200,
+        "matches": true,
+        "sha256": "ae1f005be38f6f40af1d40861f5ee2b37fb6870bf315d5009eb538508f841f83"
+      },
+      {
+        "path": "item/jewelry-2023-tiffany-rose-lock-bangle.html",
+        "expectedSHA256": "8f849a8284df2933763c02d1f006e2894a43abbac10c08f2634a115896eb4fbd",
+        "status": 200,
+        "matches": true,
+        "sha256": "8f849a8284df2933763c02d1f006e2894a43abbac10c08f2634a115896eb4fbd"
+      },
+      {
+        "path": "item/jewelry-2024-bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+        "expectedSHA256": "3d99044a6d51c8cabf9e78956f12be2bf7e268ac123967c92e600dc66670e4dd",
+        "status": 200,
+        "matches": true,
+        "sha256": "3d99044a6d51c8cabf9e78956f12be2bf7e268ac123967c92e600dc66670e4dd"
+      },
+      {
+        "path": "item/jewelry-2024-cartier-trinity-classic-ring-size53-b4234253.html",
+        "expectedSHA256": "e7e86656c684d940b67e25c1f43cbf0308d6e3fc62c77968200323a20029fb1b",
+        "status": 200,
+        "matches": true,
+        "sha256": "e7e86656c684d940b67e25c1f43cbf0308d6e3fc62c77968200323a20029fb1b"
+      },
+      {
+        "path": "item/jewelry-2024-chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+        "expectedSHA256": "b7ae16499dfa1b47c8789a1165f18b873c7be76cd5e0f8fbea2fc24bb6ea2bfe",
+        "status": 200,
+        "matches": true,
+        "sha256": "b7ae16499dfa1b47c8789a1165f18b873c7be76cd5e0f8fbea2fc24bb6ea2bfe"
+      },
+      {
+        "path": "item/jewelry-2024-fendi-frgmt-pokemon-earrings-gold.html",
+        "expectedSHA256": "db155e8f098548d710178f8f19891f679eede704c2ac04296b40cbcd47b8c9ce",
+        "status": 200,
+        "matches": true,
+        "sha256": "db155e8f098548d710178f8f19891f679eede704c2ac04296b40cbcd47b8c9ce"
+      },
+      {
+        "path": "item/jewelry-2024-fendi-frgmt-ring-gold.html",
+        "expectedSHA256": "9a8824c696c49a66dc75dc00eaa28c838ec6cc29376456e4f9e41be5312fa91e",
+        "status": 200,
+        "matches": true,
+        "sha256": "9a8824c696c49a66dc75dc00eaa28c838ec6cc29376456e4f9e41be5312fa91e"
+      },
+      {
+        "path": "item/jewelry-2024-tiffany-hardwear-small-link-medium-silver-60153085.html",
+        "expectedSHA256": "3f6cbc0433d12700a283c09203fdccbd1046868562a44b5072ad9f63de0b341f",
+        "status": 200,
+        "matches": true,
+        "sha256": "3f6cbc0433d12700a283c09203fdccbd1046868562a44b5072ad9f63de0b341f"
+      },
+      {
+        "path": "item/jewelry-2025-cartier-love-small-yellow-gold-size17.html",
+        "expectedSHA256": "7feb49d971639ec587f8ad0c157aab21b9ae252f9dd7fb4bdf9110e7f8df0768",
+        "status": 200,
+        "matches": true,
+        "sha256": "7feb49d971639ec587f8ad0c157aab21b9ae252f9dd7fb4bdf9110e7f8df0768"
+      },
+      {
+        "path": "item/jewelry-2025-david-yurman-classic-cable-blue-topaz-diamonds.html",
+        "expectedSHA256": "c989be07291f90d86e0f318828e56826fc1548580819efafc63ac4f8acedd956",
+        "status": 200,
+        "matches": true,
+        "sha256": "c989be07291f90d86e0f318828e56826fc1548580819efafc63ac4f8acedd956"
+      },
+      {
+        "path": "item/jewelry-2025-hermes-clic-clac-h-blanc-rose-gold.html",
+        "expectedSHA256": "1e51338f380e9db761e47382961fcc23518eac82529670d31029faf536a4f50a",
+        "status": 200,
+        "matches": true,
+        "sha256": "1e51338f380e9db761e47382961fcc23518eac82529670d31029faf536a4f50a"
+      },
+      {
+        "path": "item/jewelry-2025-louis-vuitton-murakami-superflat-earrings.html",
+        "expectedSHA256": "0110a59ce064502791516be1672b2f0876d825d5b3bfa6cf1c1e9c6766b6b4f6",
+        "status": 200,
+        "matches": true,
+        "sha256": "0110a59ce064502791516be1672b2f0876d825d5b3bfa6cf1c1e9c6766b6b4f6"
+      },
+      {
+        "path": "item/jewelry-2025-swarovski-ariana-grande-heart-bracelet.html",
+        "expectedSHA256": "4f82b7be5288dd98ee11ae36a2eb5744995e127f504b935dfd489eca2c11bfa6",
+        "status": 200,
+        "matches": true,
+        "sha256": "4f82b7be5288dd98ee11ae36a2eb5744995e127f504b935dfd489eca2c11bfa6"
+      },
+      {
+        "path": "item/jewelry-2025-van-cleef-vintage-alhambra-five-motifs-mother-of-pearl.html",
+        "expectedSHA256": "95d852f19029643295d220b8f5cc595c3f0bbc2e674471286bfa307eec24bae3",
+        "status": 200,
+        "matches": true,
+        "sha256": "95d852f19029643295d220b8f5cc595c3f0bbc2e674471286bfa307eec24bae3"
+      },
+      {
+        "path": "item/jewelry-2026-boucheron-quatre-classique-xs.html",
+        "expectedSHA256": "8150e53eacd484d28783042758eb5082913021730e5f74603006612ccd343ca7",
+        "status": 200,
+        "matches": true,
+        "sha256": "8150e53eacd484d28783042758eb5082913021730e5f74603006612ccd343ca7"
+      },
+      {
+        "path": "item/jewelry-2026-pomellato-together-triple-band.html",
+        "expectedSHA256": "e87b7a5546046810905ff8f2b11d52cbfd6b2ecd27e9bcf87ebf50fb2cabce08",
+        "status": 200,
+        "matches": true,
+        "sha256": "e87b7a5546046810905ff8f2b11d52cbfd6b2ecd27e9bcf87ebf50fb2cabce08"
+      },
+      {
+        "path": "item/jewelry-2026-swarovski-ariana-dragonfly-bangle.html",
+        "expectedSHA256": "91efa103b5cb6357e6260008129f243f11ea9d23f86734fbeba8e54f70081452",
+        "status": 200,
+        "matches": true,
+        "sha256": "91efa103b5cb6357e6260008129f243f11ea9d23f86734fbeba8e54f70081452"
+      },
+      {
+        "path": "item/jewelry-2026-swarovski-ariana-dragonfly-earrings.html",
+        "expectedSHA256": "4c55aa19231eff0f7fa672dffcda105058f6946151c9e5ba68bb471e89ef2707",
+        "status": 200,
+        "matches": true,
+        "sha256": "4c55aa19231eff0f7fa672dffcda105058f6946151c9e5ba68bb471e89ef2707"
+      },
+      {
+        "path": "item/jewelry-2026-tiffany-hardwear-medium-earrings-yellow-gold.html",
+        "expectedSHA256": "c876e83a586dfcd0026ffe1e2d142bedeffa82b122322527de7f9f8ddbdc0d4c",
+        "status": 200,
+        "matches": true,
+        "sha256": "c876e83a586dfcd0026ffe1e2d142bedeffa82b122322527de7f9f8ddbdc0d4c"
+      },
+      {
+        "path": "item/jewelry-2026-tiffany-hardwear-micro-yellow-gold.html",
+        "expectedSHA256": "5b9052c33253c90822d4266bd29cf11e712be01534a948019ba6c7dc4e3d1252",
+        "status": 200,
+        "matches": true,
+        "sha256": "5b9052c33253c90822d4266bd29cf11e712be01534a948019ba6c7dc4e3d1252"
+      },
+      {
+        "path": "item/jo-malone-wood-sage-sea-salt-cologne-100ml-l41501.html",
+        "expectedSHA256": "525c87f1e3631fd2d48b5270b953df500ea4e192a0ef36e7cb2e165a0700d16a",
+        "status": 200,
+        "matches": true,
+        "sha256": "525c87f1e3631fd2d48b5270b953df500ea4e192a0ef36e7cb2e165a0700d16a"
+      },
+      {
+        "path": "item/jodie.html",
+        "expectedSHA256": "37a9de5d057d83c657c902ad768d7508f941d1a02abbfb41934c782e28eacb12",
+        "status": 200,
+        "matches": true,
+        "sha256": "37a9de5d057d83c657c902ad768d7508f941d1a02abbfb41934c782e28eacb12"
+      },
+      {
+        "path": "item/juste-un-clou.html",
+        "expectedSHA256": "3ac0838591e91a7910299ffa25a448260a6940a5c89abdf28d3346f26ec99e69",
+        "status": 200,
+        "matches": true,
+        "sha256": "3ac0838591e91a7910299ffa25a448260a6940a5c89abdf28d3346f26ec99e69"
+      },
+      {
+        "path": "item/kelly.html",
+        "expectedSHA256": "52dcfbb0631ac26ff7b3e57b96445a405e38be7145e66dd58d15610e7857a134",
+        "status": 200,
+        "matches": true,
+        "sha256": "52dcfbb0631ac26ff7b3e57b96445a405e38be7145e66dd58d15610e7857a134"
+      },
+      {
+        "path": "item/lady-dior.html",
+        "expectedSHA256": "9b3713c8e67a866caa18b148b78cf7b7bad1269ad9485376252df854e58e2a0d",
+        "status": 200,
+        "matches": true,
+        "sha256": "9b3713c8e67a866caa18b148b78cf7b7bad1269ad9485376252df854e58e2a0d"
+      },
+      {
+        "path": "item/le-labo-santal-33-edp-100ml-100ps33100.html",
+        "expectedSHA256": "42a4f79f9aee3856ea30152985075febeba2e79d9eb5b45e8f3ba1121e673f9a",
+        "status": 200,
+        "matches": true,
+        "sha256": "42a4f79f9aee3856ea30152985075febeba2e79d9eb5b45e8f3ba1121e673f9a"
+      },
+      {
+        "path": "item/loewe-amazona180-large-black-a039asrx02.html",
+        "expectedSHA256": "8ce1a84a08740847b5ba0090769efd95451902a3ec267076d055e2b07036528e",
+        "status": 200,
+        "matches": true,
+        "sha256": "8ce1a84a08740847b5ba0090769efd95451902a3ec267076d055e2b07036528e"
+      },
+      {
+        "path": "item/louis-vuitton-speedy20-green-m27530.html",
+        "expectedSHA256": "49bf988554858ba4fa51ecb24ce4e658e062f990ff539b4a7c050bb6cffe7a03",
+        "status": 200,
+        "matches": true,
+        "sha256": "49bf988554858ba4fa51ecb24ce4e658e062f990ff539b4a7c050bb6cffe7a03"
+      },
+      {
+        "path": "item/love.html",
+        "expectedSHA256": "99863c8453bb894dbafb8bced490beb301dfbe9ef629a6248c70a15c41321246",
+        "status": 200,
+        "matches": true,
+        "sha256": "99863c8453bb894dbafb8bced490beb301dfbe9ef629a6248c70a15c41321246"
+      },
+      {
+        "path": "item/mfk-baccarat-rouge-540-edp-70ml-ra12232.html",
+        "expectedSHA256": "40700ef4ed63e4d2fd208f20eeaca5293f8e77dba387fcb0cab5d9b18c08c5b5",
+        "status": 200,
+        "matches": true,
+        "sha256": "40700ef4ed63e4d2fd208f20eeaca5293f8e77dba387fcb0cab5d9b18c08c5b5"
+      },
+      {
+        "path": "item/miu-miu-wander-black-5bc125-an88.html",
+        "expectedSHA256": "cd0867b4f25afe63f6355e0c810adf404cb1692565f83b94d8b0d54bfb971456",
+        "status": 200,
+        "matches": true,
+        "sha256": "cd0867b4f25afe63f6355e0c810adf404cb1692565f83b94d8b0d54bfb971456"
+      },
+      {
+        "path": "item/moynat-hotel-hobo-brown-ci3625-0760.html",
+        "expectedSHA256": "2cc1d3636c485691e2561cc0fc419ae45eb4ab3e37af356f80ab49aef74ed80a",
+        "status": 200,
+        "matches": true,
+        "sha256": "2cc1d3636c485691e2561cc0fc419ae45eb4ab3e37af356f80ab49aef74ed80a"
+      },
+      {
+        "path": "item/moynat-hotel-silk-scarf-70-multicolor-us.html",
+        "expectedSHA256": "a77f6a63b67989f986b9115e88cf4cd2b32ffa43c5713117c140b3a4b8f3349b",
+        "status": 200,
+        "matches": true,
+        "sha256": "a77f6a63b67989f986b9115e88cf4cd2b32ffa43c5713117c140b3a4b8f3349b"
+      },
+      {
+        "path": "item/necklace-2022-adidas-gucci-gourmette.html",
+        "expectedSHA256": "989cb6746f27bcb4b5806403b03b0c3f893cfee224e1e6d5c21736a1a2b83cad",
+        "status": 200,
+        "matches": true,
+        "sha256": "989cb6746f27bcb4b5806403b03b0c3f893cfee224e1e6d5c21736a1a2b83cad"
+      },
+      {
+        "path": "item/necklace-2022-cartier-love-pendant.html",
+        "expectedSHA256": "9c90fba19633c974bfe1a27f774dce18c6792a0881aad8833c201574a470a620",
+        "status": 200,
+        "matches": true,
+        "sha256": "9c90fba19633c974bfe1a27f774dce18c6792a0881aad8833c201574a470a620"
+      },
+      {
+        "path": "item/necklace-2022-david-yurman-cable-linked.html",
+        "expectedSHA256": "629210d9283980476fa1cc9fcb3933feeb04c76949213a5be9e5020d12709b36",
+        "status": 200,
+        "matches": true,
+        "sha256": "629210d9283980476fa1cc9fcb3933feeb04c76949213a5be9e5020d12709b36"
+      },
+      {
+        "path": "item/necklace-2022-fendace-chain-necklace.html",
+        "expectedSHA256": "6671ea6d06ff2a141c1c9af44ef1907c4dfe10eba89f06cce052d31c7ea11acf",
+        "status": 200,
+        "matches": true,
+        "sha256": "6671ea6d06ff2a141c1c9af44ef1907c4dfe10eba89f06cce052d31c7ea11acf"
+      },
+      {
+        "path": "item/necklace-2022-tiffany-hardwear-necklace.html",
+        "expectedSHA256": "ff0ff9e2ffff18e9b10b919e844383cbf5442cb5d8569784d0a4d235a2418831",
+        "status": 200,
+        "matches": true,
+        "sha256": "ff0ff9e2ffff18e9b10b919e844383cbf5442cb5d8569784d0a4d235a2418831"
+      },
+      {
+        "path": "item/necklace-2022-vca-alhambra-mother-pearl.html",
+        "expectedSHA256": "71fa1e3a5afdcd845d7651e9bb72a2b3f26dcef86ebe699a64c6675261c8d268",
+        "status": 200,
+        "matches": true,
+        "sha256": "71fa1e3a5afdcd845d7651e9bb72a2b3f26dcef86ebe699a64c6675261c8d268"
+      },
+      {
+        "path": "item/necklace-2023-chanel-coco-crush-pendant.html",
+        "expectedSHA256": "a2bd6f61adce278fb07114c9821c101aadaa9ceac18a8d94fad91e331a24c791",
+        "status": 200,
+        "matches": true,
+        "sha256": "a2bd6f61adce278fb07114c9821c101aadaa9ceac18a8d94fad91e331a24c791"
+      },
+      {
+        "path": "item/necklace-2023-tiffany-arsham-pokemon-pikachu.html",
+        "expectedSHA256": "b77d99f4bd4b37b61fd6f97cc9125eb0b06b10061883d751547c41e19ed5f2b9",
+        "status": 200,
+        "matches": true,
+        "sha256": "b77d99f4bd4b37b61fd6f97cc9125eb0b06b10061883d751547c41e19ed5f2b9"
+      },
+      {
+        "path": "item/necklace-2023-tiffany-lock-rose-diamond.html",
+        "expectedSHA256": "88f387ef916588dffb4acfce18cb96470e0e8ad15829e0ea035ff48149e6cc2a",
+        "status": 200,
+        "matches": true,
+        "sha256": "88f387ef916588dffb4acfce18cb96470e0e8ad15829e0ea035ff48149e6cc2a"
+      },
+      {
+        "path": "item/necklace-2023-tiffany-rose-lock-pendant.html",
+        "expectedSHA256": "4a397b2514189c645b65defa537ea50908e91eda33766e1208c3a0364200a6d5",
+        "status": 200,
+        "matches": true,
+        "sha256": "4a397b2514189c645b65defa537ea50908e91eda33766e1208c3a0364200a6d5"
+      },
+      {
+        "path": "item/necklace-2023-tiffany-t-smile.html",
+        "expectedSHA256": "c9b1bab0c6474657335ab2e4cb2791342cebc1f135297ec3ea5642603d3768f7",
+        "status": 200,
+        "matches": true,
+        "sha256": "c9b1bab0c6474657335ab2e4cb2791342cebc1f135297ec3ea5642603d3768f7"
+      },
+      {
+        "path": "item/necklace-2023-vca-alhambra-onyx.html",
+        "expectedSHA256": "0e7afc21ceb4137247ab096e72492ca1e5cc07e23e45571852ac5347e1529fd7",
+        "status": 200,
+        "matches": true,
+        "sha256": "0e7afc21ceb4137247ab096e72492ca1e5cc07e23e45571852ac5347e1529fd7"
+      },
+      {
+        "path": "item/necklace-2024-bulgari-bzero1-necklace-white-gold-352815.html",
+        "expectedSHA256": "51da8869e5d01623783fdda81f28bfba603053d1f0d0b051902d4c4d5d09330e",
+        "status": 200,
+        "matches": true,
+        "sha256": "51da8869e5d01623783fdda81f28bfba603053d1f0d0b051902d4c4d5d09330e"
+      },
+      {
+        "path": "item/necklace-2024-chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+        "expectedSHA256": "534ec0dd4db89c40d52c5d44fbd61361ce7e6cab8b2edc105d4eab2c9e4b2f5d",
+        "status": 200,
+        "matches": true,
+        "sha256": "534ec0dd4db89c40d52c5d44fbd61361ce7e6cab8b2edc105d4eab2c9e4b2f5d"
+      },
+      {
+        "path": "item/necklace-2024-fendi-frgmt-pokemon-pokeball-necklace.html",
+        "expectedSHA256": "29d0ed9357ed390232e20d809afe870aa76445a5e1b0561412e297a679d4144f",
+        "status": 200,
+        "matches": true,
+        "sha256": "29d0ed9357ed390232e20d809afe870aa76445a5e1b0561412e297a679d4144f"
+      },
+      {
+        "path": "item/necklace-2024-tiffany-t-smile-small-yellow-gold-60011679.html",
+        "expectedSHA256": "055481b598186c29216f5d7e0aa70391b78b623d1051db0fc716500d17edae81",
+        "status": 200,
+        "matches": true,
+        "sha256": "055481b598186c29216f5d7e0aa70391b78b623d1051db0fc716500d17edae81"
+      },
+      {
+        "path": "item/necklace-2024-van-cleef-holiday-guilloche-rose-white-gold.html",
+        "expectedSHA256": "b423633df15ecbc0d14a1c45306475b9f265a61ea7f4cacbd90f97c272889647",
+        "status": 200,
+        "matches": true,
+        "sha256": "b423633df15ecbc0d14a1c45306475b9f265a61ea7f4cacbd90f97c272889647"
+      },
+      {
+        "path": "item/necklace-2024-van-cleef-vintage-alhambra-mother-of-pearl.html",
+        "expectedSHA256": "a8185c6d1aa28d03540ce9dc71323eb76f8e23660476087869d065e878e395e3",
+        "status": 200,
+        "matches": true,
+        "sha256": "a8185c6d1aa28d03540ce9dc71323eb76f8e23660476087869d065e878e395e3"
+      },
+      {
+        "path": "item/necklace-2025-bulgari-divas-dream-mother-of-pearl-diamonds.html",
+        "expectedSHA256": "aa70a02cacb6e565ce8157bcc8de7bd7a4c3033341461f2a89b8826c29d08f2e",
+        "status": 200,
+        "matches": true,
+        "sha256": "aa70a02cacb6e565ce8157bcc8de7bd7a4c3033341461f2a89b8826c29d08f2e"
+      },
+      {
+        "path": "item/necklace-2025-chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+        "expectedSHA256": "ef347a71aeb6c1afa7033c321fbeddb442fb67e1f0b6ade97dafb3f0b67ba5e5",
+        "status": 200,
+        "matches": true,
+        "sha256": "ef347a71aeb6c1afa7033c321fbeddb442fb67e1f0b6ade97dafb3f0b67ba5e5"
+      },
+      {
+        "path": "item/necklace-2025-gucci-trademark-heart-silver.html",
+        "expectedSHA256": "93fed699572d92af5b6361e5e2d3908d061faf6eed89479e55d4c1706707deb1",
+        "status": 200,
+        "matches": true,
+        "sha256": "93fed699572d92af5b6361e5e2d3908d061faf6eed89479e55d4c1706707deb1"
+      },
+      {
+        "path": "item/necklace-2025-louis-vuitton-murakami-superflat-necklace.html",
+        "expectedSHA256": "0f36ea90cac47271ddb07adcaaba3f55bc97a7727cc0b181b976bbf6972bd649",
+        "status": 200,
+        "matches": true,
+        "sha256": "0f36ea90cac47271ddb07adcaaba3f55bc97a7727cc0b181b976bbf6972bd649"
+      },
+      {
+        "path": "item/necklace-2025-swarovski-ariana-grande-heart-necklace.html",
+        "expectedSHA256": "1a4f0bf02a9a8dbd8f637e2905cf082565184f9143e24537645885222149d2de",
+        "status": 200,
+        "matches": true,
+        "sha256": "1a4f0bf02a9a8dbd8f637e2905cf082565184f9143e24537645885222149d2de"
+      },
+      {
+        "path": "item/necklace-2025-tiffany-t-smile-small-yellow-gold-60011679.html",
+        "expectedSHA256": "215dbb884a3d8b62d1e06c24d798ddf7def89d79433d16093b0d6b695dadad29",
+        "status": 200,
+        "matches": true,
+        "sha256": "215dbb884a3d8b62d1e06c24d798ddf7def89d79433d16093b0d6b695dadad29"
+      },
+      {
+        "path": "item/necklace-2026-bulgari-serpenti-viper-yellow-gold.html",
+        "expectedSHA256": "68f4dd3e660cc9510e06c9cfcbaf64c8ade7e0e9bd52fcbb5e268675362ae09b",
+        "status": 200,
+        "matches": true,
+        "sha256": "68f4dd3e660cc9510e06c9cfcbaf64c8ade7e0e9bd52fcbb5e268675362ae09b"
+      },
+      {
+        "path": "item/necklace-2026-fred-force10-rise-yellow-gold.html",
+        "expectedSHA256": "82b1dab146575b9d8dae00407ddad72f70b584ec6b5cebc69736dfc5d65dc6ff",
+        "status": 200,
+        "matches": true,
+        "sha256": "82b1dab146575b9d8dae00407ddad72f70b584ec6b5cebc69736dfc5d65dc6ff"
+      },
+      {
+        "path": "item/necklace-2026-swarovski-ariana-dragonfly-pendant.html",
+        "expectedSHA256": "cc8cff98e97878ecf3709191de866d1a3bc3afc0d71e67fea244b6d3e713d916",
+        "status": 200,
+        "matches": true,
+        "sha256": "cc8cff98e97878ecf3709191de866d1a3bc3afc0d71e67fea244b6d3e713d916"
+      },
+      {
+        "path": "item/necklace-2026-swarovski-ariana-dragonfly-y.html",
+        "expectedSHA256": "6a22cf871006ea79910fb849b511038064698947ad3058d9799ec433e4da1e05",
+        "status": 200,
+        "matches": true,
+        "sha256": "6a22cf871006ea79910fb849b511038064698947ad3058d9799ec433e4da1e05"
+      },
+      {
+        "path": "item/necklace-2026-tiffany-hardwear-double-link-yellow-gold.html",
+        "expectedSHA256": "0b14450b8252c781caee509e111c66200f15e9b6376e4a7685159ea6ed6518c4",
+        "status": 200,
+        "matches": true,
+        "sha256": "0b14450b8252c781caee509e111c66200f15e9b6376e4a7685159ea6ed6518c4"
+      },
+      {
+        "path": "item/necklace-2026-tiffany-hardwear-medium-yellow-gold.html",
+        "expectedSHA256": "72afb1988fcb1c674deede1136ad4c3b1f0e134023581553f45a7d0af4ad89b6",
+        "status": 200,
+        "matches": true,
+        "sha256": "72afb1988fcb1c674deede1136ad4c3b1f0e134023581553f45a7d0af4ad89b6"
+      },
+      {
+        "path": "item/no5.html",
+        "expectedSHA256": "f21c8976f06f2a60b7c9bf0134c78c0bc7bfad463101ad6c53269f10cc1cad64",
+        "status": 200,
+        "matches": true,
+        "sha256": "f21c8976f06f2a60b7c9bf0134c78c0bc7bfad463101ad6c53269f10cc1cad64"
+      },
+      {
+        "path": "item/prada-galleria-small-black-leather-us.html",
+        "expectedSHA256": "bd5565a9f20ccb79e5a0163a74bab6e60f89022844b022165e8924b2f814b9ce",
+        "status": 200,
+        "matches": true,
+        "sha256": "bd5565a9f20ccb79e5a0163a74bab6e60f89022844b022165e8924b2f814b9ce"
+      },
+      {
+        "path": "item/prada-paradoxe-edp-90ml-1a1351.html",
+        "expectedSHA256": "63d29daf51420973cb3a2413fdf12a5cc6a3f15862f2e92ef4d08cee8c2460cf",
+        "status": 200,
+        "matches": true,
+        "sha256": "63d29daf51420973cb3a2413fdf12a5cc6a3f15862f2e92ef4d08cee8c2460cf"
+      },
+      {
+        "path": "item/prada-triangle-silk-scarf-55-alabaster-us.html",
+        "expectedSHA256": "e6c653d85818481d9318cc849244a05e7498947aa723df0ab3d035d8577ed349",
+        "status": 200,
+        "matches": true,
+        "sha256": "e6c653d85818481d9318cc849244a05e7498947aa723df0ab3d035d8577ed349"
+      },
+      {
+        "path": "item/serpenti.html",
+        "expectedSHA256": "db1f815869d27bd9ddf822a0c21abcd39a425d9c547d80c197b05465e8095ad5",
+        "status": 200,
+        "matches": true,
+        "sha256": "db1f815869d27bd9ddf822a0c21abcd39a425d9c547d80c197b05465e8095ad5"
+      },
+      {
+        "path": "item/speedmaster.html",
+        "expectedSHA256": "611973386596904868ede0916a5a2be2b9c7410be6d342703f0c144e77f1d196",
+        "status": 200,
+        "matches": true,
+        "sha256": "611973386596904868ede0916a5a2be2b9c7410be6d342703f0c144e77f1d196"
+      },
+      {
+        "path": "item/speedy.html",
+        "expectedSHA256": "377176d90c276de9a016067d7a12ce330d74b97d94f3412296b89faabb9f52cd",
+        "status": 200,
+        "matches": true,
+        "sha256": "377176d90c276de9a016067d7a12ce330d74b97d94f3412296b89faabb9f52cd"
+      },
+      {
+        "path": "item/submariner.html",
+        "expectedSHA256": "9e075d7107290bf59b139dd8707bcb7c43592d53143195afa2a0d008b1f068df",
+        "status": 200,
+        "matches": true,
+        "sha256": "9e075d7107290bf59b139dd8707bcb7c43592d53143195afa2a0d008b1f068df"
+      },
+      {
+        "path": "item/tank.html",
+        "expectedSHA256": "98647811b8ba81f27227b50f072e6e963d21ebccdd71bf627bd77b4dcd5c83b8",
+        "status": 200,
+        "matches": true,
+        "sha256": "98647811b8ba81f27227b50f072e6e963d21ebccdd71bf627bd77b4dcd5c83b8"
+      },
+      {
+        "path": "item/the-row-soft-margaux15-black-w1255l133blpl.html",
+        "expectedSHA256": "693a255c204558dd2a8f686506eac0ac35207ff9a4fe128c69662a25535deb7f",
+        "status": 200,
+        "matches": true,
+        "sha256": "693a255c204558dd2a8f686506eac0ac35207ff9a4fe128c69662a25535deb7f"
+      },
+      {
+        "path": "item/tiffany-hardwear-small-link-medium-silver-60153085.html",
+        "expectedSHA256": "7c7140dd7db0d313f35660e5637d2f9676af3350cfe40056ffdfbc0d9ec70610",
+        "status": 200,
+        "matches": true,
+        "sha256": "7c7140dd7db0d313f35660e5637d2f9676af3350cfe40056ffdfbc0d9ec70610"
+      },
+      {
+        "path": "item/tiffany-keys.html",
+        "expectedSHA256": "7a1888ea7c5bab8c1863c14d8607a11b46ca64479d572a68e52e2576f52f2299",
+        "status": 200,
+        "matches": true,
+        "sha256": "7a1888ea7c5bab8c1863c14d8607a11b46ca64479d572a68e52e2576f52f2299"
+      },
+      {
+        "path": "item/tiffany-t-smile-small-yellow-gold-60011679.html",
+        "expectedSHA256": "7cd77af412a491905d0fc065fd667b706cc5b03769557023d26e4b64ef249bd3",
+        "status": 200,
+        "matches": true,
+        "sha256": "7cd77af412a491905d0fc065fd667b706cc5b03769557023d26e4b64ef249bd3"
+      },
+      {
+        "path": "item/tiffany-t.html",
+        "expectedSHA256": "95d51012494fe29a92a721d169f087b8e21bff079db333e56baa6a7a19fb0ad9",
+        "status": 200,
+        "matches": true,
+        "sha256": "95d51012494fe29a92a721d169f087b8e21bff079db333e56baa6a7a19fb0ad9"
+      },
+      {
+        "path": "item/trinity.html",
+        "expectedSHA256": "0683bbab4b6555f2f54fe9b4dd656607dce31e4fce0554b0e4567aa898b7b6a1",
+        "status": 200,
+        "matches": true,
+        "sha256": "0683bbab4b6555f2f54fe9b4dd656607dce31e4fce0554b0e4567aa898b7b6a1"
+      },
+      {
+        "path": "item/triomphe-sunglasses.html",
+        "expectedSHA256": "faeda1cd1e4743c1196bc688cfca9baf2d70b58745fe88d67d4186ab51de3117",
+        "status": 200,
+        "matches": true,
+        "sha256": "faeda1cd1e4743c1196bc688cfca9baf2d70b58745fe88d67d4186ab51de3117"
+      },
+      {
+        "path": "jewelry-by-year.html",
+        "expectedSHA256": "7996a2bfc3b98f598fab1299311cdc5e5322e7decfb83617643dbae73f2e0a20",
+        "status": 200,
+        "matches": true,
+        "sha256": "7996a2bfc3b98f598fab1299311cdc5e5322e7decfb83617643dbae73f2e0a20"
+      },
+      {
+        "path": "jewelry.html",
+        "expectedSHA256": "e74befa574ded8023cc3e279917d19de4e2c04ebafb64471f27ddecd36b7e61f",
+        "status": 200,
+        "matches": true,
+        "sha256": "e74befa574ded8023cc3e279917d19de4e2c04ebafb64471f27ddecd36b7e61f"
+      },
+      {
+        "path": "mag/mag-01.html",
+        "expectedSHA256": "fe8f56bef2166f31d794ac2642726a61934467eea813e6ca4d66e881b9c97c60",
+        "status": 200,
+        "matches": true,
+        "sha256": "fe8f56bef2166f31d794ac2642726a61934467eea813e6ca4d66e881b9c97c60"
+      },
+      {
+        "path": "mag/mag-02.html",
+        "expectedSHA256": "b32c793bad17ff63849d8fc175462bc418d18a9ebed4497d65b54ab883b3b8b1",
+        "status": 200,
+        "matches": true,
+        "sha256": "b32c793bad17ff63849d8fc175462bc418d18a9ebed4497d65b54ab883b3b8b1"
+      },
+      {
+        "path": "mag/mag-03.html",
+        "expectedSHA256": "bcae561af1cf7684233ae5992425c79a346ff1e1a99c7d5799c240fe6d249d14",
+        "status": 200,
+        "matches": true,
+        "sha256": "bcae561af1cf7684233ae5992425c79a346ff1e1a99c7d5799c240fe6d249d14"
+      },
+      {
+        "path": "mag/mag-04.html",
+        "expectedSHA256": "831eb3497afe5ec2adc63d6ad2a8b3ea956d26855c00101afefc89ef971cc2ee",
+        "status": 200,
+        "matches": true,
+        "sha256": "831eb3497afe5ec2adc63d6ad2a8b3ea956d26855c00101afefc89ef971cc2ee"
+      },
+      {
+        "path": "mag/mag-05.html",
+        "expectedSHA256": "1911e57c5f30006a225d473522ad173f7c8c0a6057283f470777f7d9fc8e3e73",
+        "status": 200,
+        "matches": true,
+        "sha256": "1911e57c5f30006a225d473522ad173f7c8c0a6057283f470777f7d9fc8e3e73"
+      },
+      {
+        "path": "mag/mag-06.html",
+        "expectedSHA256": "9c1dc303fb2758d21c48b96fdf5103f71fbc26c6b8a5201cabd8ebf9eae37558",
+        "status": 200,
+        "matches": true,
+        "sha256": "9c1dc303fb2758d21c48b96fdf5103f71fbc26c6b8a5201cabd8ebf9eae37558"
+      },
+      {
+        "path": "mag/mag-07.html",
+        "expectedSHA256": "a445deb96a56e5ca1dc79bd8d678246412f2c935aeef9d5cc6d058a028d3a742",
+        "status": 200,
+        "matches": true,
+        "sha256": "a445deb96a56e5ca1dc79bd8d678246412f2c935aeef9d5cc6d058a028d3a742"
+      },
+      {
+        "path": "mag/mag-08.html",
+        "expectedSHA256": "aba74489e6288ee446af0fc37cea714e823900b0a23ce35049b5656ad39b26af",
+        "status": 200,
+        "matches": true,
+        "sha256": "aba74489e6288ee446af0fc37cea714e823900b0a23ce35049b5656ad39b26af"
+      },
+      {
+        "path": "mag/mag-09.html",
+        "expectedSHA256": "3e36f8e494ba038431e9c2e92d4d6baa0ec4a09a33fa4d315e3aa499027ca799",
+        "status": 200,
+        "matches": true,
+        "sha256": "3e36f8e494ba038431e9c2e92d4d6baa0ec4a09a33fa4d315e3aa499027ca799"
+      },
+      {
+        "path": "mag/mag-10.html",
+        "expectedSHA256": "fdb03ced0469cdf7447a8988ee30f15b6b592b42c4eeea82126eb1adf3d86457",
+        "status": 200,
+        "matches": true,
+        "sha256": "fdb03ced0469cdf7447a8988ee30f15b6b592b42c4eeea82126eb1adf3d86457"
+      },
+      {
+        "path": "mag/mag-11.html",
+        "expectedSHA256": "d772f456b51d4211247f3b1746150a42229b488e9bdf52d16171081d315e4215",
+        "status": 200,
+        "matches": true,
+        "sha256": "d772f456b51d4211247f3b1746150a42229b488e9bdf52d16171081d315e4215"
+      },
+      {
+        "path": "mag/mag-12.html",
+        "expectedSHA256": "bbdc1d9b1de8f703feb1ada78ff27260a15c794e7010b2528810ae93b6da4ab1",
+        "status": 200,
+        "matches": true,
+        "sha256": "bbdc1d9b1de8f703feb1ada78ff27260a15c794e7010b2528810ae93b6da4ab1"
+      },
+      {
+        "path": "necklaces-by-year.html",
+        "expectedSHA256": "fb9a17b30f91b8118cb240f94fc4b239826eea42fdfb377c0dcfeeeb356b8d84",
+        "status": 200,
+        "matches": true,
+        "sha256": "fb9a17b30f91b8118cb240f94fc4b239826eea42fdfb377c0dcfeeeb356b8d84"
+      },
+      {
+        "path": "perfumery.html",
+        "expectedSHA256": "e94c9feed95ae8fa532d5222e4cc37fabfbdce55f8b9a3bd83ecd42896548be3",
+        "status": 200,
+        "matches": true,
+        "sha256": "e94c9feed95ae8fa532d5222e4cc37fabfbdce55f8b9a3bd83ecd42896548be3"
+      },
+      {
+        "path": "reports/code-check-validation.json",
+        "expectedSHA256": "44967cd37de217c7d878f6daa60c225b6b18fa882a2c980edeb9fdcdb158f5ee",
+        "status": 200,
+        "matches": true,
+        "sha256": "44967cd37de217c7d878f6daa60c225b6b18fa882a2c980edeb9fdcdb158f5ee"
+      },
+      {
+        "path": "reports/frontend-code-validation.json",
+        "expectedSHA256": "9dc207266434d028133ffb809b77afa141a58610144709824b6b070b21267e80",
+        "status": 200,
+        "matches": true,
+        "sha256": "9dc207266434d028133ffb809b77afa141a58610144709824b6b070b21267e80"
+      },
+      {
+        "path": "reports/product-sources.json",
+        "expectedSHA256": "adb062ba1a8c6f82be05fda351f88c4487d0f1bd56f3b572f8f7b88af7aa4578",
+        "status": 200,
+        "matches": true,
+        "sha256": "adb062ba1a8c6f82be05fda351f88c4487d0f1bd56f3b572f8f7b88af7aa4578"
+      },
+      {
+        "path": "reports/static-validation.json",
+        "expectedSHA256": "5e134a8d670a4835fa86a506285756c49e067b07681599c654dcdd3ccb2f1a12",
+        "status": 200,
+        "matches": true,
+        "sha256": "5e134a8d670a4835fa86a506285756c49e067b07681599c654dcdd3ccb2f1a12"
+      },
+      {
+        "path": "search.html",
+        "expectedSHA256": "7fe81f4ba7f785f66ac0b277f1b82810ec623b6c5baf4a48ffcfe8358a221458",
+        "status": 200,
+        "matches": true,
+        "sha256": "7fe81f4ba7f785f66ac0b277f1b82810ec623b6c5baf4a48ffcfe8358a221458"
+      },
+      {
+        "path": "style/heiress.html",
+        "expectedSHA256": "4908f54f5b0de86fee79b307661458cffec114497bd28cd6df84f8ee672b3d2e",
+        "status": 200,
+        "matches": true,
+        "sha256": "4908f54f5b0de86fee79b307661458cffec114497bd28cd6df84f8ee672b3d2e"
+      },
+      {
+        "path": "style/mob-wife.html",
+        "expectedSHA256": "47d03473a1eaa1d862e9d5515211cce530f65506f8157b680daa30c903a8cdb1",
+        "status": 200,
+        "matches": true,
+        "sha256": "47d03473a1eaa1d862e9d5515211cce530f65506f8157b680daa30c903a8cdb1"
+      },
+      {
+        "path": "style/napoleon-core.html",
+        "expectedSHA256": "40f457fb80e89e1e04a014b8d518132417dcbd09c55fd92990b4653a63d74892",
+        "status": 200,
+        "matches": true,
+        "sha256": "40f457fb80e89e1e04a014b8d518132417dcbd09c55fd92990b4653a63d74892"
+      },
+      {
+        "path": "tools/apply_style_edit.py",
+        "expectedSHA256": "ac0f0a6f3cb6c69db8ca5fc79cc15b07ce7e4f6a2013f052077e3bd999df06f9",
+        "status": 200,
+        "matches": true,
+        "sha256": "ac0f0a6f3cb6c69db8ca5fc79cc15b07ce7e4f6a2013f052077e3bd999df06f9"
+      },
+      {
+        "path": "tools/content.json",
+        "expectedSHA256": "0d1ab00a67bf72c58856c3986145d38ad26c5541ec8d60dc0b9f485efaa66fbb",
+        "status": 200,
+        "matches": true,
+        "sha256": "0d1ab00a67bf72c58856c3986145d38ad26c5541ec8d60dc0b9f485efaa66fbb"
+      },
+      {
+        "path": "tools/research/chrome-hearts-products.json",
+        "expectedSHA256": "0ed84f5f92407a87c4ba2331b3ccd552d5107347cec329508a304f87fd5cb5a7",
+        "status": 200,
+        "matches": true,
+        "sha256": "0ed84f5f92407a87c4ba2331b3ccd552d5107347cec329508a304f87fd5cb5a7"
+      },
+      {
+        "path": "tools/test_maintenance.py",
+        "expectedSHA256": "114a71bb30b2b9b7de78223ba8d94198f3d56d328d4f476f6cf35cb8d922c268",
+        "status": 200,
+        "matches": true,
+        "sha256": "114a71bb30b2b9b7de78223ba8d94198f3d56d328d4f476f6cf35cb8d922c268"
+      },
+      {
+        "path": "womens-style.html",
+        "expectedSHA256": "e3277f322e22bcab109790db6a66a86b8273ed2bdfb569fdf84d753b2f3dc577",
+        "status": 200,
+        "matches": true,
+        "sha256": "e3277f322e22bcab109790db6a66a86b8273ed2bdfb569fdf84d753b2f3dc577"
+      },
+      {
+        "path": "tools/research/price-review-2026-11-30.json",
+        "expectedSHA256": "5629d96f5a3c960e460e4e3ca7c2f68e59b04441b23d0b5f456c69c152b706f9",
+        "status": 200,
+        "matches": true,
+        "sha256": "5629d96f5a3c960e460e4e3ca7c2f68e59b04441b23d0b5f456c69c152b706f9"
+      },
+      {
+        "path": "reports/maintenance-2026-11-30.json",
+        "expectedSHA256": "ae76f30f649eb9075c525072c7cc1282c3cc088ff71b38dcb22de34637073d78",
+        "status": 200,
+        "matches": true,
+        "sha256": "ae76f30f649eb9075c525072c7cc1282c3cc088ff71b38dcb22de34637073d78"
+      }
+    ]
+  }
 }
