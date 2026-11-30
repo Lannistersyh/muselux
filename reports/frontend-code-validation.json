@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-11-22",
+  "checkedAt": "2026-12-01",
   "timezone": "Asia/Shanghai",
   "method": "Node VM executing actual generated HTML and data.js/render.js/main.js using a dependency-free minimal DOM fixture",
   "scope": "Behavior and offline URL checks only; no browser engine, layout, CSS or assistive-technology verification. No network calls.",
@@ -138,28 +138,28 @@
     "Desktop resize closes mobile menu"
   ],
   "sourceHashes": {
-    "assets/js/data.js": "b36d8a3d7fbf9aad230ebfa92b528b561e1aac33c6b294d8ce297daede8011b7",
+    "assets/js/data.js": "184ac8efbe3e4d2f4db812bd1d5a1a61bff7176a933083ada4cd93dc25095a4d",
     "assets/js/render.js": "f26a3430dcb621c108f66457a3d17272d682959d4d544896338a9a642c0066dd",
     "assets/js/main.js": "57effd484f7bb73005024fd63985f6edb0519fed645d9339262618084a10a3e9"
   },
-  "contentHash": "0b6296eed33d0b647d30b5b6bd538582527f4878c328b834dc0f4e2cfc662336",
+  "contentHash": "0d1ab00a67bf72c58856c3986145d38ad26c5541ec8d60dc0b9f485efaa66fbb",
   "fixtureHashes": {
-    "search.html": "e4cecad2e41330868ad07b50f5e6390ced21af4247fddde30bb1a6e0e6837ff2",
-    "perfumery.html": "532cd08fd1f95e8151e57d8b923a3df07a59b328de3fb3e4a3e2b93abfc62125",
-    "womens-style.html": "a328544f53f4ce8c17447893038b743585fa74f446bdf736b2ca654e7dbc5db3",
-    "style/mob-wife.html": "841b0fe63efda973b3ba8d1ae302b043b3414b233eb3a7d8466b6a915a355954",
-    "style/napoleon-core.html": "02b1a10f60b15578ee0ec255ecf39d3cf5e7ac4ca049760e9aad1f6a251d893b",
-    "style/heiress.html": "1b58267bb95cbc0321e2f12ade417284e9c1cd0a03fe17f72db47190e72f03d1",
-    "brands.html": "c2ce01440ae6c1ff576b4ab1083d85af1a5478ac2b59b08920eec6de142731e2",
-    "bags-by-year.html": "ef8cd781e7a5a6a03807f443466f09e3d324ac774f23844ac20b50b2ace65976",
-    "item/dior-small-lady-dior-black-us.html": "3d9fa06c351663f2ef0807c6bdd8c70c772a0beaabc74b5f9d915f8a443f4cd6",
-    "item/bag-2022-prada-re-edition-2000.html": "2b0e26dbc649a2f5a0005cbe06e3cdb7de47ae104052655ae5b081fb966984a6",
-    "item/birkin.html": "2cc93c9c05cf1a120f875d983817c89938b74085ec43e223d75820f6c01410e0",
-    "jewelry.html": "8c48e6881e018c7d3b20718ae4b2a2650a6ec63943c9ea48287a675e84e0c92d",
-    "cat/necklace.html": "6b6cb9b7d093158ddbb224010fa3f06a4a05aa424785300b93b433fba0ec422b",
-    "cat/jewelry.html": "af3117015c888a4bb75bcf7b6d79e0949cf684d43f8647bce53f957d23367289",
-    "necklaces-by-year.html": "0cc245c262fed5bd69d9ea1005f9d38882bffc7be788fdcd1284e91830f3873a",
-    "item/cartier-trinity-classic-ring-size53-b4234253.html": "2297d022e1406cb263cd367780f162a6d1b8d2325bceb399bd03b3f987a6317f",
-    "index.html": "546637136ba29a73c17207291854696262564d83ebb174b7d3b9647e54c5e25a"
+    "search.html": "7fe81f4ba7f785f66ac0b277f1b82810ec623b6c5baf4a48ffcfe8358a221458",
+    "perfumery.html": "e94c9feed95ae8fa532d5222e4cc37fabfbdce55f8b9a3bd83ecd42896548be3",
+    "womens-style.html": "e3277f322e22bcab109790db6a66a86b8273ed2bdfb569fdf84d753b2f3dc577",
+    "style/mob-wife.html": "47d03473a1eaa1d862e9d5515211cce530f65506f8157b680daa30c903a8cdb1",
+    "style/napoleon-core.html": "40f457fb80e89e1e04a014b8d518132417dcbd09c55fd92990b4653a63d74892",
+    "style/heiress.html": "4908f54f5b0de86fee79b307661458cffec114497bd28cd6df84f8ee672b3d2e",
+    "brands.html": "0ba00b7e99b2d0e124e1a4bf59ca23db6da945e484231ee0fc0fde11e7b55879",
+    "bags-by-year.html": "ffd63b615304c9aedfa0754390948196519cb9501aee55767ea35917200e1540",
+    "item/dior-small-lady-dior-black-us.html": "b716584549988daab1193d2ae16a390f358a0940fe7adad18276ba5ecff53d9b",
+    "item/bag-2022-prada-re-edition-2000.html": "8bcf9f409ed956aa19b0e3e8bdad02426bbcf4c59742269cfb78673fc78fd2e4",
+    "item/birkin.html": "1ed216519c55b7e816553683aee4f2ed289f7554156d503f8fe165b1c4bcdccf",
+    "jewelry.html": "e74befa574ded8023cc3e279917d19de4e2c04ebafb64471f27ddecd36b7e61f",
+    "cat/necklace.html": "5d03612790a0e53f4b3742034c39fda40a49edee3348d56f5d37af61ea491229",
+    "cat/jewelry.html": "e4a861ab56908db5a025c527c27c72b63211329cbad0fcb08149dc7a997c95f0",
+    "necklaces-by-year.html": "fb9a17b30f91b8118cb240f94fc4b239826eea42fdfb377c0dcfeeeb356b8d84",
+    "item/cartier-trinity-classic-ring-size53-b4234253.html": "e965a9b8381cd02d4ff0f5638d2fd6087eea8e021c869fa0ece4265feeab7248",
+    "index.html": "7dc327f2943aa8b0a0222371e6b9e96797d1a74a38d81c98d11167c8478016f7"
   }
 }

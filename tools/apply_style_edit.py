@@ -27,7 +27,9 @@ def validate_price_dates(product):
 def price_context(product):
     reviewed=checked_date(product).strftime('%d %B %Y').lstrip('0')
     if is_resale(product):
-        return 'Resale listing · '+product['sellerName']+' · reviewed '+reviewed
+        context='Resale listing · '+product['sellerName']+' · reviewed '+reviewed
+        qualification=product.get('priceQualificationEn','')
+        return context+(' · '+qualification if qualification else '')
     if product['priceStatus']=='live':
         return 'Official U.S. product page · checked '+reviewed
     note=product.get('sourceSnapshotNote','').lower()

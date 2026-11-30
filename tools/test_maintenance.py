@@ -171,6 +171,29 @@ class MaintenanceTests(unittest.TestCase):
         missing=copy.deepcopy(product);missing.pop('sellerName')
         with self.assertRaisesRegex(AssertionError,'missing resale sellerName'):style.validate_resale(missing)
 
+    def test_resale_promotion_note_survives_merge_and_render(self):
+        root=self.fixture()
+        note='CYBER10 advertised; confirm eligibility & final checkout price.'
+        def qualify(data):
+            product=next(x for x in data['products'] if x.get('priceStatus')=='resale-ask')
+            product.update(priceUSD=2655,priceQualificationEn=note)
+        self.research(root,'chrome-hearts-products.json',qualify)
+        self.run_merge(style,root)
+        product=next(x for x in json.loads((root/'tools/content.json').read_text())['items'] if x.get('priceQualificationEn')==note)
+        self.assertEqual(product['priceUSD'],2655)
+        self.assertIn(note,product['priceContextEn'])
+        self.assertIn(note,womens_styles.price_context(product))
+        card=generate.stylecard(product)
+        captured={}
+        with patch.object(generate,'page',lambda path,title,desc,content,*args,**kw:captured.update({path:content})):
+            generate.productpage(product)
+        for markup in (card,captured['item/'+product['id']+'.html']):
+            self.assertIn('US$2,655',markup)
+            self.assertIn(html.escape(note),markup)
+            self.assertNotIn(note,markup)
+        plain=copy.deepcopy(product);plain.pop('priceQualificationEn')
+        self.assertNotIn('CYBER10',style.price_context(plain))
+
     def test_new_yearbook_cutoff_is_kept(self):
         root=self.fixture()
         def change(data):

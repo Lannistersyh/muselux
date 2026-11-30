@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-11-30",
+  "heartbeatUTC": "2026-11-30T17:04:46.787Z",
+  "productId": "chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167",
+  "merchant": "FASHIONPHILE",
+  "listingReference": "1962167",
+  "source": "https://www.fashionphile.com/products/chrome-hearts-sterling-silver-cemetery-cross-ring-65-11-1962167",
+  "method": "Exact U.S. merchant listing reader snapshot reported crawled today. Displayed amount, CYBER10 advertisement, comparison amount, exact listing identity, condition and size are visible together.",
+  "previous": {
+    "priceUSD": 2800,
+    "priceStatus": "resale-ask",
+    "priceAsOf": "2026-11-11",
+    "checkedAt": "2026-11-11",
+    "source": "https://www.fashionphile.com/products/chrome-hearts-sterling-silver-cemetery-cross-ring-65-11-1962167",
+    "availabilityEn": "The merchant page snapshot reviewed on 11 November 2026 displays Add to Bag for this exact piece. Confirm the current price and availability with the seller.",
+    "priceEvidence": "FASHIONPHILE US product-page snapshot reviewed on 11 November 2026 identifies item1962167 with a USD2,800 resale asking price and a struck-through USD2,950 comparison price. It states Excellent condition, faint scratches and Add to Bag. The direct product JSON request returned429 and was not retried; no live checkout quote is asserted. This is the merchant resale ask for one pre-owned piece, not an official Chrome Hearts retail price.",
+    "priceLabel": "Seller resale asking price (USD)",
+    "sourceSnapshotNote": "FASHIONPHILE US listing reader snapshot reviewed on 11 November 2026: USD2,800 current resale ask versus USD2,950 comparison price, item1962167. Original sourceSnapshots hashes refer to the direct HTML and product JSON retrieved on 26 October 2026; that USD2,950 observation is retained in priceHistory. A current direct JSON request was rate-limited and not retried. No live checkout, official brand MSRP, release date or limited-edition claim is inferred.",
+    "latestPriceEvidence": "tools/research/price-review-2026-11-11.json"
+  },
+  "observed": {
+    "priceUSD": 2655,
+    "comparisonPriceUSD": 2950,
+    "currency": "USD",
+    "displayedDiscount": "10% off",
+    "advertisedPromotionCode": "CYBER10",
+    "condition": "Excellent",
+    "conditionDetail": "Faint scratches",
+    "size": "US11 / EU65",
+    "availabilityCue": "Add to Bag"
+  },
+  "snapshotReceipt": {
+    "sha256": "4c83e642ff1c18a4e286cfc86d9c9c5a7a6e3936abe7374b9b070ecce3a0ad25",
+    "scope": "Complete reader response stored outside repository; concise facts and canonical source retained here."
+  },
+  "directJSON": {
+    "attemptedToday": false,
+    "reason": "Earlier JSON requests were rate-limited; the qualified reader snapshot supplies the displayed amount. No retry or checkout request today."
+  },
+  "priceStatus": "resale-ask",
+  "limitations": [
+    "The displayed amount accompanies an advertised CYBER10 promotion; eligibility and final checkout price are not confirmed.",
+    "No additional10% reduction is calculated.",
+    "This is a merchant resale reference for one identified piece, not Chrome Hearts MSRP."
+  ],
+  "preservation": "Both prior dated observations, all other products, original photo bytes, brand histories and all2022-2026 annual entries/cutoffs are preserved."
+}
