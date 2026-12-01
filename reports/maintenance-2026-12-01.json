@@ -209,9 +209,144 @@
         1.8411865234375
       ],
       "needsReview": false,
-      "sourceHash": "3dabc88529964b5e01b55d8d10fcf51007874d6a0d210289e5cdf8a348de3b0e"
+      "sourceHash": "3dabc88529964b5e01b55d8d10fcf51007874d6a0d210289e5cdf8a348de3b0e",
+      "visualReview": {
+        "checkedAt": "2026-12-01",
+        "method": "Side-by-side comparison of the published local photograph and the currently retrieved official source.",
+        "result": "Same two-watch composition and model finishes: white-gold watch left, yellow-gold watch right. Original local photograph retained."
+      }
     }
   ],
   "browserTabsOpened": 0,
-  "publicationStatus": "All local checks passed; public deployment/file verification pending."
+  "publicationStatus": "Content published and all changed public files matched the content commit. This verification receipt is committed separately.",
+  "contentCommit": "a067b3c632eb1996b44b7a5ed8ad3bdbc27fee4b",
+  "pagesWorkflow": "https://github.com/Lannistersyh/muselux/actions/runs/46699171248",
+  "pagesBuild": "completed/success",
+  "publicVerification": {
+    "commit": "a067b3c632eb1996b44b7a5ed8ad3bdbc27fee4b",
+    "passed": true,
+    "verifiedFiles": 17,
+    "totalFiles": 17,
+    "files": [
+      {
+        "path": "README.md",
+        "expectedSHA256": "0e3c750e93376a61227346fd8e1ca4a1f5d308f05fa2be526fe6d5ff05aab13c",
+        "status": 200,
+        "matches": true,
+        "sha256": "0e3c750e93376a61227346fd8e1ca4a1f5d308f05fa2be526fe6d5ff05aab13c"
+      },
+      {
+        "path": "brand/chrome-hearts.html",
+        "expectedSHA256": "98d2b0c6e41b163fd128abe2da62e723df7fffa2871e7da55ec283d86956e2ad",
+        "status": 200,
+        "matches": true,
+        "sha256": "98d2b0c6e41b163fd128abe2da62e723df7fffa2871e7da55ec283d86956e2ad"
+      },
+      {
+        "path": "cat/jewelry.html",
+        "expectedSHA256": "cf92df26d6ef1f13e08606ede533e4852647d7c5e8b1ce8b3a8cfc6cf5d3e3ba",
+        "status": 200,
+        "matches": true,
+        "sha256": "cf92df26d6ef1f13e08606ede533e4852647d7c5e8b1ce8b3a8cfc6cf5d3e3ba"
+      },
+      {
+        "path": "index.html",
+        "expectedSHA256": "141b18fcd1e8f0a986437547a1a71cb02afecdaa9143477526d33b6c2a8e838a",
+        "status": 200,
+        "matches": true,
+        "sha256": "141b18fcd1e8f0a986437547a1a71cb02afecdaa9143477526d33b6c2a8e838a"
+      },
+      {
+        "path": "item/bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+        "expectedSHA256": "b0b1c20a1e853e100c7f843da5288d64e4e05a3dd14ae704aefaabb3b07640a6",
+        "status": 200,
+        "matches": true,
+        "sha256": "b0b1c20a1e853e100c7f843da5288d64e4e05a3dd14ae704aefaabb3b07640a6"
+      },
+      {
+        "path": "item/cartier-trinity-classic-ring-size53-b4234253.html",
+        "expectedSHA256": "e236df96406b1164733d980d5e902de091edf20edb3bc35b3ffaaf9119ec2062",
+        "status": 200,
+        "matches": true,
+        "sha256": "e236df96406b1164733d980d5e902de091edf20edb3bc35b3ffaaf9119ec2062"
+      },
+      {
+        "path": "item/chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+        "expectedSHA256": "65e197f169a8a6f0006512d33e93636439fce0883abc559a0f3bba10bc7f9810",
+        "status": 200,
+        "matches": true,
+        "sha256": "65e197f169a8a6f0006512d33e93636439fce0883abc559a0f3bba10bc7f9810"
+      },
+      {
+        "path": "item/chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167.html",
+        "expectedSHA256": "9031fa74574077bcbff13be3e37866d4b03b9b9c1c7c52bbe41c0a397fd0b2f9",
+        "status": 200,
+        "matches": true,
+        "sha256": "9031fa74574077bcbff13be3e37866d4b03b9b9c1c7c52bbe41c0a397fd0b2f9"
+      },
+      {
+        "path": "item/chrome-hearts-ch-forever-ring-us11-justin-reed-5263256526.html",
+        "expectedSHA256": "d7e7e391d120ddfcacb48908bb001e6fab552de81e1790af07c8b433fee5d7cb",
+        "status": 200,
+        "matches": true,
+        "sha256": "d7e7e391d120ddfcacb48908bb001e6fab552de81e1790af07c8b433fee5d7cb"
+      },
+      {
+        "path": "item/chrome-hearts-paper-chain-bracelet-7in-justin-reed-64684684.html",
+        "expectedSHA256": "93ea9cf4cbb1d09769f43b4b6fe9a4635e4508eff5248dd2355b2e7a3a535b41",
+        "status": 200,
+        "matches": true,
+        "sha256": "93ea9cf4cbb1d09769f43b4b6fe9a4635e4508eff5248dd2355b2e7a3a535b41"
+      },
+      {
+        "path": "item/tiffany-hardwear-small-link-medium-silver-60153085.html",
+        "expectedSHA256": "3bcbd8acc49239649af61ff63519e643b91a8a5366fd8d11bf0ff220697cc0f7",
+        "status": 200,
+        "matches": true,
+        "sha256": "3bcbd8acc49239649af61ff63519e643b91a8a5366fd8d11bf0ff220697cc0f7"
+      },
+      {
+        "path": "reports/frontend-code-validation.json",
+        "expectedSHA256": "f5afeea9f670142b9d90d3c008b87203171485751578e18174b55083337b9d02",
+        "status": 200,
+        "matches": true,
+        "sha256": "f5afeea9f670142b9d90d3c008b87203171485751578e18174b55083337b9d02"
+      },
+      {
+        "path": "reports/product-sources.json",
+        "expectedSHA256": "d188734d946f9a3d29b9f75f759219ff94241babc0687917c18f42b927717dc0",
+        "status": 200,
+        "matches": true,
+        "sha256": "d188734d946f9a3d29b9f75f759219ff94241babc0687917c18f42b927717dc0"
+      },
+      {
+        "path": "tools/content.json",
+        "expectedSHA256": "e8b3201c9d73be639c9f47ac16808973808a8dcc6f3104e88e64b613f61b0906",
+        "status": 200,
+        "matches": true,
+        "sha256": "e8b3201c9d73be639c9f47ac16808973808a8dcc6f3104e88e64b613f61b0906"
+      },
+      {
+        "path": "tools/research/chrome-hearts-products.json",
+        "expectedSHA256": "27953ae32f64e210d7cf3beb7aa17e6ff1c61879e29b2366fda4ddc20e8e1c8f",
+        "status": 200,
+        "matches": true,
+        "sha256": "27953ae32f64e210d7cf3beb7aa17e6ff1c61879e29b2366fda4ddc20e8e1c8f"
+      },
+      {
+        "path": "tools/research/price-review-2026-12-01.json",
+        "expectedSHA256": "49c1bb45cd8e62eb46b5c0cbb268394c76c4989b2ad8af4e0245979fac6f4a79",
+        "status": 200,
+        "matches": true,
+        "sha256": "49c1bb45cd8e62eb46b5c0cbb268394c76c4989b2ad8af4e0245979fac6f4a79"
+      },
+      {
+        "path": "reports/maintenance-2026-12-01.json",
+        "expectedSHA256": "b8dc4ca532e52261eddf41ad089c58373c46d1d5dffe34c6389ada874531a1f8",
+        "status": 200,
+        "matches": true,
+        "sha256": "b8dc4ca532e52261eddf41ad089c58373c46d1d5dffe34c6389ada874531a1f8"
+      }
+    ]
+  }
 }
