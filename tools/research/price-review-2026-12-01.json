@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-01",
+  "heartbeatUTC": "2026-12-01T16:56:41.406Z",
+  "changeType": "promotion-context",
+  "productId": "chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167",
+  "merchant": "FASHIONPHILE",
+  "listingReference": "1962167",
+  "source": "https://www.fashionphile.com/products/chrome-hearts-sterling-silver-cemetery-cross-ring-65-11-1962167",
+  "method": "Exact merchant listing main product section plus a full readable-text search for CYBER10; both reader results reported crawled today.",
+  "previous": {
+    "priceUSD": 2655,
+    "priceStatus": "resale-ask",
+    "priceAsOf": "2026-11-30",
+    "checkedAt": "2026-11-30",
+    "source": "https://www.fashionphile.com/products/chrome-hearts-sterling-silver-cemetery-cross-ring-65-11-1962167",
+    "availabilityEn": "The merchant page snapshot reviewed on 30 November 2026 displays US$2,655 and Add to Bag for this exact piece, with CYBER10 promotion advertised. Confirm eligibility, final price and availability with the seller; no additional coupon reduction is assumed.",
+    "priceEvidence": "FASHIONPHILE U.S. product-page reader snapshot reviewed on 30 November 2026, reported crawled today, identifies item1962167 with a displayed USD2,655 resale reference and a struck-through USD2,950 comparison amount, marked10% off. The same product section advertises code CYBER10, states Excellent condition with faint scratches, US11/EU65 and Add to Bag. The displayed amount is recorded without applying another coupon reduction. Promotion eligibility, checkout price and current inventory were not verified. This is the merchant promotional resale reference for one pre-owned piece, not an official Chrome Hearts retail price.",
+    "priceLabel": "Seller promotional resale asking reference (USD)",
+    "priceQualificationEn": "Promotional reference; CYBER10 advertised. Confirm seller eligibility and final checkout price.",
+    "sourceSnapshotNote": "FASHIONPHILE U.S. listing reader reviewed on 30 November 2026, reported crawled today: displayed promotional resale reference USD2,655 versus USD2,950 comparison amount, item1962167, with CYBER10 advertised. Original sourceSnapshots hashes remain the direct HTML/product JSON retrieved on 26 October 2026. The USD2,950 observation from26October and USD2,800 observation from11November are retained in priceHistory. No fresh direct JSON or checkout confirmation was obtained; earlier JSON rate limiting was not retried today. No official brand MSRP, release date or limited-edition identity is inferred.",
+    "latestPriceEvidence": "tools/research/price-review-2026-11-30.json"
+  },
+  "observed": {
+    "priceUSD": 2655,
+    "comparisonPriceUSD": 2950,
+    "currency": "USD",
+    "displayedDiscount": "10% off",
+    "CYBER10InReadableText": false,
+    "condition": "Excellent",
+    "conditionDetail": "Faint scratches",
+    "size": "US11 / EU65",
+    "availabilityCue": "Add to Bag"
+  },
+  "snapshotReceipt": {
+    "sha256": "458cd4f2757fc249f1acdcf4b73a2627b893c4d5f2d5664d4df052e9f42bd401",
+    "scope": "Complete reader response stored outside repository; concise facts and source URL retained here."
+  },
+  "priceStatus": "resale-ask",
+  "limitations": [
+    "Absence from the readable listing text is not proof that a coupon is invalid at checkout.",
+    "No new amount or extra discount is calculated; the displayed USD2655 reference is unchanged.",
+    "No fresh direct product JSON or checkout confirmation was requested."
+  ],
+  "preservation": "The30November code-qualified observation is retained in history; all other product records, code, photo bytes, brand histories and annual entries/cutoffs are unchanged."
+}
