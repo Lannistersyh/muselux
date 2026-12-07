@@ -155,10 +155,10 @@
         "Jacquard fabric lining",
         "Gold-finish metalware"
       ],
-      "priceUSD": 3900,
+      "priceUSD": 4000,
       "priceLabel": "U.S. retail reference, before tax; official cached page",
-      "checkedAt": "2026-10-19",
-      "priceEvidence": "The exact official U.S. product page showed $3,900.00 for code 8BR600AFPMF1GL7 in the web reader. That reader labeled its snapshot crawled two weeks earlier; direct local HTML was restricted.",
+      "checkedAt": "2026-12-06",
+      "priceEvidence": "Official U.S. product-page reader snapshot reviewed on 6 December 2026 shows USD4,000.00 for product code 8BR600AFPMF1GL7, the tobacco-brown FF jacquard Baguette. The reader reported its snapshot crawled today. A direct HTML request timed out and was not retried; this remains an official-page snapshot reference, with no checkout or inventory confirmation.",
       "priceStatus": "official-snapshot",
       "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
       "image": "assets/img/products/bags-fendi-baguette-tobacco.jpg",
@@ -177,10 +177,28 @@
       "born": "1997 (Baguette family)",
       "designer": "House design studio",
       "verificationLimitations": [
-        "The official price snapshot was labeled crawled two weeks before checking; it has not been represented as a live price.",
-        "No availability or delivery estimate is carried over from the cached page."
+        "The amount is an official U.S. product-page snapshot reference before tax, not a checkout quote; the date the brand changed its price is unknown.",
+        "No availability or delivery estimate is carried over from the page snapshot."
       ],
-      "sourceSnapshotNote": "Official product-page reader labeled the source snapshot crawled two weeks earlier when checked on 2026-10-19. Direct local HTML access was restricted; the price was not verified at checkout."
+      "sourceSnapshotNote": "Official U.S. product-page snapshot reviewed on 2026-12-06; the reader reported it crawled today and showed USD4,000 for code 8BR600AFPMF1GL7. The earlier 2026-10-19 USD3,900 observation and its snapshot limitations are retained in priceHistory. No checkout, stock or delivery confirmation is inferred.",
+      "priceHistory": [
+        {
+          "priceUSD": 3900,
+          "priceLabel": "U.S. retail reference, before tax; official cached page",
+          "checkedAt": "2026-10-19",
+          "priceStatus": "official-snapshot",
+          "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+          "priceEvidence": "The exact official U.S. product page showed $3,900.00 for code 8BR600AFPMF1GL7 in the web reader. That reader labeled its snapshot crawled two weeks earlier; direct local HTML was restricted.",
+          "sourceSnapshotNote": "Official product-page reader labeled the source snapshot crawled two weeks earlier when checked on 2026-10-19. Direct local HTML access was restricted; the price was not verified at checkout.",
+          "verificationLimitations": [
+            "The official price snapshot was labeled crawled two weeks before checking; it has not been represented as a live price.",
+            "No availability or delivery estimate is carried over from the cached page."
+          ],
+          "priceAsOf": "2026-10-19"
+        }
+      ],
+      "priceAsOf": "2026-12-06",
+      "latestPriceEvidence": "tools/research/price-review-2026-12-06.json"
     },
     {
       "id": "hermes-please-hold-line-90-blue-us",

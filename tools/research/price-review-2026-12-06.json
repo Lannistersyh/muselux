@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-12-06",
+  "heartbeatUTC": "2026-12-07T00:53:23.143Z",
+  "clientTimezone": "America/Los_Angeles",
+  "productId": "fendi-baguette-tobacco-ff-us",
+  "brand": "Fendi",
+  "reference": "8BR600AFPMF1GL7",
+  "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+  "resolvedSource": "https://www.fendi.com/us-en/woman/bags/shoulder-crossbody-bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+  "method": "Exact official U.S. product-page reader snapshot: product name, tobacco-brown FF jacquard, product code and displayed USD amount were checked in the same page. This is a snapshot, not a fresh direct-HTML or checkout quote.",
+  "previous": {
+    "priceUSD": 3900,
+    "priceLabel": "U.S. retail reference, before tax; official cached page",
+    "checkedAt": "2026-10-19",
+    "priceStatus": "official-snapshot",
+    "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+    "priceEvidence": "The exact official U.S. product page showed $3,900.00 for code 8BR600AFPMF1GL7 in the web reader. That reader labeled its snapshot crawled two weeks earlier; direct local HTML was restricted.",
+    "sourceSnapshotNote": "Official product-page reader labeled the source snapshot crawled two weeks earlier when checked on 2026-10-19. Direct local HTML access was restricted; the price was not verified at checkout.",
+    "verificationLimitations": [
+      "The official price snapshot was labeled crawled two weeks before checking; it has not been represented as a live price.",
+      "No availability or delivery estimate is carried over from the cached page."
+    ],
+    "priceAsOf": "2026-10-19"
+  },
+  "observed": {
+    "priceUSD": 4000,
+    "currency": "USD",
+    "reference": "8BR600AFPMF1GL7",
+    "name": "Baguette",
+    "color": "Tobacco brown",
+    "material": "FF jacquard fabric",
+    "productCodeLine": "Product Code: 8BR600AFPMF1GL7",
+    "displayedPrice": "$4,000.00"
+  },
+  "readerSnapshot": {
+    "reportedCrawled": "today / same day",
+    "completeResponseSHA256": "0adfb6deb5b81556a7e07f1727ce69bef84c45809df43ed42c0ba7e483edcc22",
+    "scope": "Complete reader response retained outside the repository; concise product facts and original source URL retained here."
+  },
+  "directHTML": {
+    "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+    "retrievedAtUTC": "2026-12-07T00:55:53.648682+00:00",
+    "error": "timeout: The read operation timed out"
+  },
+  "priceStatus": "official-snapshot",
+  "limitations": [
+    "The actual brand price-change date is unknown; 6 December 2026 is the local observation date (UTC capture 7 December).",
+    "The reader snapshot is labeled crawled today; a direct request timed out once, with no retry.",
+    "Simultaneously present stock, preorder and sold-out controls do not establish availability. No inventory or delivery estimate is transferred.",
+    "The USD4,000 reference applies only to this exact current tobacco-brown FF jacquard style; no other variant or archived price is changed."
+  ],
+  "preservation": "The complete earlier USD3,900 observation is kept in priceHistory. Other product records/dates, local images, brand histories, 2022–2025 archives and all yearbook cutoffs remain unchanged."
+}
