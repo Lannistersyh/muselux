@@ -122,10 +122,10 @@ function parse(html, owner) {
   return wrapper;
 }
 
-async function fixture(file, href) {
+async function fixture(file, href, baseURI) {
   fixturePaths.add(file);
   const html = fs.readFileSync(path.join(root, file), 'utf8');
-  const document = { events: {}, activeElement: null };
+  const document = { events: {}, activeElement: null, baseURI };
   const dom = parse(html, document);
   document.querySelector = selector => dom.querySelector(selector);
   document.querySelectorAll = selector => dom.querySelectorAll(selector);
@@ -296,6 +296,14 @@ async function run() {
     controls.events.keydown({key: 'ArrowLeft', preventDefault() {}});
     check(!views.at(-1).hidden && site.document.activeElement === buttons.at(-1), 'Arrow key wraps gallery focus: ' + id);
     check(gallery.querySelector('[data-gallery-status]').textContent.startsWith('View ' + views.length + ' of ' + views.length), 'Gallery announces active view: ' + id);
+  }
+
+  for (const language of ['en', 'zh']) {
+    const prefix = language === 'zh' ? 'zh/' : '';
+    const alternate = language === 'zh' ? '' : 'zh/';
+    site = await fixture(prefix + '404.html', 'https://muselux.test/missing/deep/page?q=example#section', 'https://muselux.test/' + prefix);
+    const link = new URL(site.get('[data-language-switch]').getAttribute('href'));
+    check(link.pathname === '/' + alternate + '404.html' && link.search === '?q=example' && link.hash === '#section', 'Hosted nested 404 uses its document base for locale links: ' + language);
   }
 
   // Paired language routes retain the current search and year position.

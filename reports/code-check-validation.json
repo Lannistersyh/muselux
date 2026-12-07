@@ -5,7 +5,7 @@
   "brands": 44,
   "searchableItems": 164,
   "pythonRegressionTests": 25,
-  "frontendAssertions": 148,
+  "frontendAssertions": 150,
   "localeContractTests": 7,
   "method": "Python regression tests, actual JavaScript in Node VM with DOM stubs, syntax, exact manifest/runtime/asset checks; no browser layout test",
   "sourceHashes": {
@@ -34,12 +34,12 @@
     "tools/womens_styles.py": "375edb9f2d09510bc96c0f20ff76431b322e3b05dd474396c014148167a134ba",
     "assets/js/data.zh.js": "87f08b32808217008f6cde23ff945dc50e0ee20d0ca19aaf5301509adddf576a",
     "assets/js/render.js": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
-    "assets/js/main.js": "2acaaa4159b9993f5ddacc887db7e51a5180730e3f9500716ca93abe0b2345c6",
+    "assets/js/main.js": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
     "assets/js/data.js": "1eacc9a0ab7b83ef6e65b50315aae8b634cebb55e18638d9398173af67cb2562",
     "tools/locales/zh.json": "19227d832769fc33a8a2bdb5460aa687ea404a2760499a3fb0bfd308cb531f5a",
     "tools/locales/en.json": "65b6635f414c398ec0a5c52ca67a23998201855ec05908f3f3d49d15eabfc1e7",
     "tools/locales/interface.en.json": "48f9646220c28f34089216c8b6b8380b867e07e7eacd780784092631d789bbc5",
     "tools/locales/products.zh.json": "8ec06a1d4c601ee0df483f05e53cc481ae4f748f55fb05cd7cbd1e2c31bcf31c",
-    "tools/test_frontend.cjs": "a2cc6634425157bf966439ecf73bc57c8d3913ebaff57b03c837045530beae37"
+    "tools/test_frontend.cjs": "0ac57b152bec3ab1a68f56cab2cffb8fd658136fc11f289a67de1ccc52a49a98"
   }
 }

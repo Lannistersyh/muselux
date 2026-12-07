@@ -31,7 +31,8 @@
     "preservesQueryAndHash": true,
     "worksWithoutJavaScript": true,
     "localizedSearchResults": true,
-    "chineseSearchAliasesInEnglish": true
+    "chineseSearchAliasesInEnglish": true,
+    "hostedNested404BaseURI": true
   },
   "sourceFacts": {
     "canonicalContentUnchanged": true,
@@ -540,7 +541,7 @@
     "brands": 44,
     "searchableItems": 164,
     "pythonRegressionTests": 25,
-    "frontendAssertions": 148,
+    "frontendAssertions": 150,
     "localeContractTests": 7,
     "method": "Python regression tests, actual JavaScript in Node VM with DOM stubs, syntax, exact manifest/runtime/asset checks; no browser layout test"
   },
@@ -572,17 +573,20 @@
     "This release changes localization and verified layout behavior; no new product-market evidence or dates are claimed."
   ],
   "deployment": {
-    "status": "published and byte verified",
-    "contentCommit": "6b5ceb8af9bd18116e709788fe2e4ce72a272af7",
-    "workflow": {
-      "id": 47878921094,
-      "head_sha": "6b5ceb8af9bd18116e709788fe2e4ce72a272af7",
-      "status": "completed",
-      "conclusion": "success",
-      "html_url": "https://github.com/Lannistersyh/muselux/actions/runs/47878921094"
-    },
-    "verifiedChangedPublicFiles": 502,
-    "allChangedPublicFilesMatchCommit": true,
-    "verificationMethod": "HTTPS response bytes compared with git show for every changed file; no browser cookies or credentials"
+    "status": "awaiting final 404 locale fix publication",
+    "initialVerifiedDeployment": {
+      "status": "published and byte verified",
+      "contentCommit": "6b5ceb8af9bd18116e709788fe2e4ce72a272af7",
+      "workflow": {
+        "id": 47878921094,
+        "head_sha": "6b5ceb8af9bd18116e709788fe2e4ce72a272af7",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/Lannistersyh/muselux/actions/runs/47878921094"
+      },
+      "verifiedChangedPublicFiles": 502,
+      "allChangedPublicFilesMatchCommit": true,
+      "verificationMethod": "HTTPS response bytes compared with git show for every changed file; no browser cookies or credentials"
+    }
   }
 }
