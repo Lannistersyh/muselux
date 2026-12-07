@@ -12,10 +12,12 @@ import classic_covers
 import perfumery
 import color_balms
 import womens_styles
+import localization
 from style_policy import PRICE_STATUSES, valid_category_counts, is_resale, validate_resale
 
 ROOT=Path(__file__).resolve().parents[1]
 D=json.loads((ROOT/'tools/content.json').read_text())
+localization.configure(D)
 CATALOG=enrich(D)
 LIPSTICKS=perfumery.annotate_lipstick_brands(D)
 LIP_BALMS=perfumery.lip_balms.annotate_brands(D)
@@ -91,8 +93,8 @@ for f in sorted(ROOT.rglob('*.html')):
     check(doc.h1==1,f'{f.relative_to(ROOT)}: expected one h1, got {doc.h1}')
     check(doc.titles==1,f'{f.relative_to(ROOT)}: expected one title')
     check(doc.footer==1,f'{f.relative_to(ROOT)}: missing footer')
-    check('所有品牌名称与产品名称的权利归其权利人所有' in source,f'{f}: missing disclaimer')
-    check(0<len(doc.meta.get('description',''))<=110,f'{f}: invalid meta description')
+    check(('所有品牌名称与产品名称的权利归其权利人所有' if f.relative_to(ROOT).parts[0]=='zh' else 'Brand and product names belong to their respective owners') in source,f'{f}: missing disclaimer')
+    check(0<len(doc.meta.get('description',''))<=(110 if f.relative_to(ROOT).parts[0]=='zh' else 160),f'{f}: invalid meta description')
     for k in ('og:title','og:description','og:type'):check(k in doc.meta,f'{f}: missing {k}')
     check(len(doc.jsonld)==1 and doc.jsonld[0].get('@context')=='https://schema.org',f'{f}: invalid structured data')
     check('lorem ipsum' not in source.lower(),f'{f}: placeholder text')
@@ -104,7 +106,7 @@ for f in sorted(ROOT.rglob('*.html')):
         target=(f.parent/unquote(u.path)).resolve() if u.path else f.resolve()
         check(target.exists(),f'{f.relative_to(ROOT)}: missing {ref}')
         relative=target.relative_to(ROOT).as_posix() if target.is_relative_to(ROOT) else ''
-        if relative in ('assets/css/main.css','assets/js/data.js','assets/js/render.js','assets/js/main.js') and target.is_file():
+        if relative in ('assets/css/main.css','assets/js/data.js','assets/js/data.zh.js','assets/js/render.js','assets/js/main.js') and target.is_file():
             check(u.query=='v='+hashlib.sha256(target.read_bytes()).hexdigest()[:12],f'{f}: stale asset digest for '+relative)
 manifest=json.loads((ROOT/'reports/page-manifest.json').read_text())
 check(len(manifest)==len(set(manifest)),'Duplicate manifest page')
@@ -151,7 +153,7 @@ for b in D['brands']:
         linked={Path(urlsplit(ref).path).stem for ref in doc.refs if urlsplit(ref).path.startswith('../item/')}
         check(linked==set(b['itemIds']),b['id']+': brand page omits or misattributes catalog products')
         source=target.read_text()
-        if b['itemCount']:check(f'本站收录 <strong>{b["itemCount"]}</strong> 项' in source,b['id']+': wrong catalog count')
+        if b['itemCount']:check(f'In This Atlas <strong>{b["itemCount"]}</strong> entries' in source,b['id']+': wrong catalog count')
         if b['lipstickCount']:
             check('catalog-lipstick' in doc.ids,b['id']+': lipstick section missing')
             for lipstick,_ in LIPSTICKS:
@@ -167,7 +169,7 @@ for b in D['brands']:
         for category in {PRODUCTS[k]['category'] for k in b['itemIds']}:
             check(category in b['categories'],b['id']+': represented category absent')
             check('catalog-'+category in doc.ids,b['id']+': category catalog section absent')
-        if b.get('role')=='collaborator':check('联名品牌' in source,b['id']+': collaboration role not labelled')
+        if b.get('role')=='collaborator':check('Collaboration partner' in source,b['id']+': collaboration role not labelled')
     if b.get('sources'):
         for t in b['timeline']:
             check(urlsplit(t.get('source','')).scheme=='https',b['id']+': sourced history node missing citation')
@@ -216,7 +218,7 @@ for x in D['items']:
             if price_date and reviewed:check(price_date<=reviewed,x['id']+': asking price date after review')
         if reviewed:check(date_label(x['checkedAt']) in source,x['id']+': review date absent from detail page')
         check('Design notes' in source and 'Three details to notice' in source,x['id']+': English description absent')
-        check(html.escape(x['imageCredit']) in source,x['id']+': image credit absent')
+        check(html.escape(localization.translate(x['imageCredit']),quote=False) in source,x['id']+': image credit absent')
         check('<html lang="en">' in source,x['id']+': product page language missing')
 style_products=[x for x in D['items'] if x.get('styleEdit')]
 style_counts=Counter(x['category'] for x in style_products)
@@ -256,7 +258,7 @@ try:
             check(photo['reference']==entry['reference'] and photo['path']==entry['image'],entry['id']+': color-adaptive balm photo identity differs')
             check(hashlib.sha256((ROOT/entry['image']).read_bytes()).hexdigest()==photo['sha256'],entry['id']+': color-adaptive balm photo digest differs')
         for value in (entry['descriptionZh'],entry['introEn'],entry['finishZh'],entry['mechanismZh'],entry['availabilityZh'],entry['checkedAt'],price_text(entry)):
-            check(html.escape(value) in source,entry['id']+': color-adaptive balm description/price/provenance missing')
+            check(html.escape(localization.translate(value)) in source,entry['id']+': color-adaptive balm description/price/provenance missing')
     balm_config=json.loads((ROOT/'tools/research/lip-balms.json').read_text())
     balm_photos=json.loads((ROOT/balm_config['photoEvidence']).read_text())['images']
     check(len(balm_photos)==len(LIP_BALMS) and len({p['id'] for p in balm_photos})==len(LIP_BALMS),'Lip care photo ledger count differs')
@@ -272,7 +274,7 @@ try:
         check(photo['reference']==entry['reference'] and photo['path']==entry['image'],entry['id']+': lip care photo identity differs')
         check(hashlib.sha256((ROOT/entry['image']).read_bytes()).hexdigest()==photo['sha256'],entry['id']+': lip care photo digest differs')
         for value in (entry['descriptionZh'],entry['introEn'],entry['finishZh'],entry['availabilityZh'],entry['checkedAt'],price_text(entry)):
-            check(html.escape(value) in source,entry['id']+': lip care description/price/provenance missing')
+            check(html.escape(localization.translate(value)) in source,entry['id']+': lip care description/price/provenance missing')
     lip_config=json.loads((ROOT/'tools/research/lipstick-prices.json').read_text())
     lip_photos=json.loads((ROOT/lip_config['photoEvidence']).read_text())['images']
     check(len(lip_photos)==20 and len({p['id'] for p in lip_photos})==20,'Expected twenty uniquely identified lipstick photograph records')
@@ -285,7 +287,7 @@ try:
         check(entry['image'] in doc.refs,brand['id']+': lipstick photograph missing')
         check(image_size(ROOT/entry['image'])==(entry['imageWidth'],entry['imageHeight']),brand['id']+': lipstick photograph dimensions differ')
         check(entry['imageSourcePage'] in doc.refs,brand['id']+': lipstick photo credit missing')
-        check(entry['descriptionZh'] in source,brand['id']+': lipstick style description missing')
+        check(html.escape(localization.translate(entry['descriptionZh'])) in source,brand['id']+': lipstick style description missing')
         photo=lip_photo_by_id[entry['id']]
         check(photo['reference']==entry['reference'] and photo['path']==entry['image'],brand['id']+': lipstick photo reference mismatch')
         check(hashlib.sha256((ROOT/entry['image']).read_bytes()).hexdigest()==photo['sha256'],brand['id']+': lipstick photograph digest differs')
@@ -294,7 +296,7 @@ try:
             check(price_text(offer) in source,offer['reference']+': lipstick price missing')
             check(offer['checkedAt'] in source,offer['reference']+': lipstick date missing')
     for path,document in pages.items():
-        prefix='../' if path.parent!=ROOT else ''
+        prefix='../' if path.parent not in (ROOT,ROOT/'zh') else ''
         check(prefix+'perfumery.html' in document.refs,str(path.relative_to(ROOT))+': perfumery navigation missing')
 except (ValueError,KeyError,OSError) as error:
     check(False,'Invalid perfumery selection: '+str(error))
@@ -346,7 +348,7 @@ for category,annual_years in annual_books.items():
             check(target.is_file(),x['id']+': annual detail page absent')
             if target.is_file():
                 source=target.read_text()
-                check(html.escape(x['imageCredit']) in source,x['id']+': annual photo credit absent')
+                check(html.escape(localization.translate(x['imageCredit']),quote=False) in source,x['id']+': annual photo credit absent')
                 check('WHY IT BELONGS IN '+str(year['year']) in source,x['id']+': dated selection context absent')
                 check(html.escape(x['priceLabelEn']) in source,x['id']+': price basis label absent')
                 check('<html lang="en">' in source,x['id']+': annual page language absent')
@@ -388,7 +390,8 @@ for a in D['articles']:
 for svg in (ROOT/'assets/img').rglob('*.svg'):
     try:ET.parse(svg)
     except Exception as ex:issues.append(str(svg)+': '+str(ex))
-jsbytes=sum(f.stat().st_size for f in (ROOT/'assets/js').glob('*.js'))
+shared_js=sum((ROOT/'assets/js'/name).stat().st_size for name in ('render.js','main.js'))
+jsbytes=max((ROOT/'assets/js'/name).stat().st_size+shared_js for name in ('data.js','data.zh.js'))
 check(jsbytes<=80*1024,'JavaScript exceeds 80 KiB')
 for f in (ROOT/'assets/js').glob('*.js'):
     source=f.read_text()
@@ -404,7 +407,7 @@ try:
     check(len(runtime_brands)==len(runtime['brands']) and set(runtime_brands)==set(BRANDS),'Runtime brand index differs from content')
     check({a['id'] for a in runtime['articles']}=={a['id'] for a in D['articles']},'Runtime journal index differs from content')
     atlas=womens_styles.load(D)
-    check(runtime.get('styles')==womens_styles.runtime(atlas),'Runtime style guide index differs from its source')
+    check(runtime.get('styles')==localization.runtime({'styles':womens_styles.runtime(atlas)},'en')['styles'],'Runtime style guide index differs from its source')
     for brand_id,b in runtime_brands.items():
         check(b['itemCount']==BRANDS[brand_id]['itemCount'] and b.get('lipstickCount')==BRANDS[brand_id]['lipstickCount'] and b.get('lipBalmCount')==BRANDS[brand_id]['lipBalmCount'] and b.get('colorBalmCount')==BRANDS[brand_id]['colorBalmCount'],brand_id+': runtime brand count mismatch')
     for product_id,x in runtime_items.items():
@@ -438,8 +441,8 @@ try:
             file=ROOT/variant['path']
             check(image_size(file)==(variant['width'],variant['height']),style['id']+': responsive frame size differs')
             check(hashlib.sha256(file.read_bytes()).hexdigest()==variant['sha256'],style['id']+': responsive frame hash differs')
-        check(html.escape(frame['credit']) in source,style['id']+': missing creator credit')
-        check('非已确认视频同款' in source,style['id']+': recommendation provenance absent')
+        check(html.escape(localization.translate(frame['credit'])) in source,style['id']+': missing creator credit')
+        check('not an identified piece from the video' in source,style['id']+': recommendation provenance absent')
         check(config['sourceVideo']['source'] in source,style['id']+': original video link absent')
         for selection in style['products']:
             product=PRODUCTS[selection['id']]
@@ -463,7 +466,7 @@ try:
     for creator in config.get('photography',{}).get('creators',[]):
         check(creator['source'] in pages[style_hub].refs,creator['id']+': creator original work absent')
     for path,doc in pages.items():
-        prefix='../' if path.parent!=ROOT else ''
+        prefix='../' if path.parent not in (ROOT,ROOT/'zh') else ''
         check(prefix+'womens-style.html' in doc.refs,str(path.relative_to(ROOT))+': style navigation absent')
 except (ValueError,KeyError,OSError) as error:
     issues.append('Cannot verify style atlas: '+str(error))

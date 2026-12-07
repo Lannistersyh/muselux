@@ -11,12 +11,14 @@ import navigation
 import lip_balms
 import color_balms
 import womens_styles
+import localization
 from style_policy import is_resale, price_heading, card_price_label
 from datetime import date
 ROOT=Path(__file__).resolve().parents[1]
 SITE=json.loads((ROOT/'tools/site.json').read_text()) if (ROOT/'tools/site.json').exists() else {}
 SITE_URL=SITE.get('url','').rstrip('/')+'/' if SITE.get('url') else ''
 D=json.loads((ROOT/'tools/content.json').read_text())
+localization.configure(D)
 GALLERIES=product_gallery.load()
 CLASSIC_COVERS=classic_covers.selection(D,GALLERIES)
 CATALOG=brand_catalog.enrich(D)
@@ -185,7 +187,7 @@ def page(path,title,desc,content,pagekind='generic',pageid='',article=None,produ
     footer=f'''<footer class="site-footer" lang="zh-CN"><div class="container footer-grid"><div><a class="footer-logo" href="{prefix}index.html">{LOGO}</a><p>{ABOUT}</p><span class="eyebrow">A LITTLE KNOWLEDGE. A LONG AFFECTION.</span></div><div><h2>慢慢探索</h2><div class="footer-links">{''.join(f'<a href="{prefix}cat/{c["id"]}.html">{c["nameZh"]}</a>' for c in D['categories'])}<a href="{prefix}bags-by-year.html">包袋年份 · 2022–26</a><a href="{prefix}necklaces-by-year.html">项链年份 · 2022–26</a><a href="{prefix}jewelry-by-year.html">首饰年份 · 2022–26</a><a href="{prefix}womens-style.html">{e(STYLE_ATLAS['config']['title'])}</a><a href="{prefix}perfumery.html">{perfumery.TITLE_ZH}</a><a href="{prefix}brands.html">品牌索引</a><a href="{prefix}search.html">站内搜索</a><a href="{prefix}about.html">关于本站</a><a href="{prefix}about.html#sources">资料与来源</a></div></div><div><h2>一份小小的说明</h2><p>{DISCLAIMER}</p><p>实物图来源与署名见各款详情；概念插画另有标注。<br>在这里，先了解，再慢慢喜欢。</p></div></div><div class="container footer-bottom"><span>© 2026 MUSELUX · AN INDEPENDENT JOURNAL</span><span>用好奇心，收藏日常的美。</span></div></footer>'''
     urls={'css':asset_url(prefix,'assets/css/main.css'),**{name:asset_url(prefix,'assets/js/'+name) for name in ('data.js','render.js','main.js')}}
     out=f'''<!doctype html>
-<html lang="{'en' if product or pagekind=='yearbook' else 'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f5"><title>{e(title)}｜MuseLux</title><meta name="description" content="{e(desc[:110])}"><meta property="og:title" content="{e(title)}｜MuseLux"><meta property="og:description" content="{e(desc[:110])}"><meta property="og:type" content="{'article' if article or style else 'website'}"><meta property="og:image" content="{e(og_image)}">{hosting_meta}{fallback_base}<link rel="icon" href="{prefix}assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{urls['css']}"><script type="application/ld+json">{json_script(structured)}</script><script src="{urls['data.js']}" defer></script><script src="{urls['render.js']}" defer></script><script src="{urls['main.js']}" defer></script></head>
+<html lang="{'en' if product or pagekind=='yearbook' else 'zh-CN'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf8f5"><title>{e(title)}｜MuseLux</title><meta name="description" content="{e(desc)}"><meta property="og:title" content="{e(title)}｜MuseLux"><meta property="og:description" content="{e(desc)}"><meta property="og:type" content="{'article' if article or style else 'website'}"><meta property="og:image" content="{e(og_image)}">{hosting_meta}{fallback_base}<link rel="icon" href="{prefix}assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="{urls['css']}"><script type="application/ld+json">{json_script(structured)}</script><script src="{urls['data.js']}" defer></script><script src="{urls['render.js']}" defer></script><script src="{urls['main.js']}" defer></script></head>
 <body data-page="{pagekind}" data-id="{pageid}" data-root="{prefix}"><a class="skip-link" href="#main">跳至正文</a><div class="topline"><div class="container"><span>AN INDEPENDENT JOURNAL OF BEAUTIFUL THINGS</span><span>VOL. 01 — OCTOBER 2026</span></div></div><header class="site-header" lang="zh-CN"><div class="container header-inner"><a class="logo-link" href="{prefix}index.html">{LOGO}</a><nav id="main-nav" class="main-nav" aria-label="主导航">{nav}<a class="nav-womens-style {'active' if current in ('styles','style') else ''}" href="{prefix}womens-style.html">{e(STYLE_ATLAS['config']['title'])}</a><a class="nav-perfumery {'active' if current=='perfumery' else ''}" href="{prefix}perfumery.html">{perfumery.TITLE_ZH}</a><a class="nav-brand {'active' if current in ['brands','brand'] else ''}" href="{prefix}brands.html">品牌图鉴</a><a class="nav-about {'active' if current=='about' else ''}" href="{prefix}about.html">关于</a></nav><div class="header-actions"><a class="search-link" href="{prefix}search.html" aria-label="搜索品牌、单品、穿搭与文章">{icon('search')}</a><button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="打开导航菜单">{icon('menu')}</button></div></div><div class="reading-progress" aria-hidden="true"></div></header><main id="main">{collection_trail}{content}{womens_styles.product_links(STYLE_ATLAS,product["id"],prefix) if product else ""}</main>{footer}<button class="back-top" aria-label="返回顶部" type="button">{icon('up')}</button><noscript><p class="noscript-note">全部文章可直接阅读；搜索、筛选与订阅演示需要启用 JavaScript。</p></noscript></body></html>'''
     if pagekind=='404':
         # Error documents can be served at arbitrary nested URLs. Build resource
@@ -197,9 +199,7 @@ def page(path,title,desc,content,pagekind='generic',pageid='',article=None,produ
             out=out.replace(f'<script src="{urls[script]}" defer></script>','')
         loader='''<script>(function(){var root=document.baseURI;function link(rel,path,type){var l=document.createElement('link');l.rel=rel;l.href=new URL(path,root).href;if(type)l.type=type;document.head.appendChild(l)}link('stylesheet','assets/css/main.css');link('icon','assets/img/favicon.svg','image/svg+xml');function scripts(){['data.js','render.js','main.js'].forEach(function(name){var s=document.createElement('script');s.async=false;s.src=new URL('assets/js/'+name,root).href;document.head.appendChild(s)})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',scripts,{once:true});else scripts()})();</script>'''
         out=out.replace('</head>',loader+'</head>')
-    (ROOT/path).parent.mkdir(parents=True,exist_ok=True)
-    (ROOT/path).write_text(out)
-    pages.append(path)
+    localization.write_pages(ROOT,path,out,pages,SITE_URL)
 
 def home():
     cats=''.join(f'<a class="hero-pill" href="cat/{c["id"]}.html">{c["nameZh"]}</a>' for c in D['categories'])
@@ -359,14 +359,8 @@ def data_script():
         row={k:x[k] for k in annual_fields if k in x}
         row['yearbookTitle']=bag_yearbook.BOOKS[x['category']]['title']
         runtime['items'].append(row)
-    raw=json.dumps(runtime,ensure_ascii=False,separators=(',',':')).encode()
-    packed=base64.b64encode(gzip.compress(raw,compresslevel=9,mtime=0)).decode()
-    # DecompressionStream is available in the target browsers. No fetch, imports,
-    # server or local-file CORS access is used. Pages are fully pre-rendered too.
-    script='''/* Canonical editable data: tools/content.json. Rebuild: python3 tools/generate.py. */
-window.MUSELUX_READY=(async function(){var b=atob("'''+packed+'''"),a=Uint8Array.from(b,function(c){return c.charCodeAt(0)}),s=new Blob([a]).stream().pipeThrough(new DecompressionStream("gzip"));window.MUSELUX_DATA=JSON.parse(await new Response(s).text());return window.MUSELUX_DATA})();
-'''
-    (ROOT/'assets/js/data.js').write_text(script)
+    for locale,name in [('en','data.js'),('zh','data.zh.js')]:
+        (ROOT/'assets/js'/name).write_text(localization.script_payload(localization.runtime(runtime,locale)))
 
 def retire_pages(previous,current,root=ROOT):
     retired=[]
@@ -389,9 +383,10 @@ if __name__=='__main__':
     perfumery.render(D,page,usd,review_span)
     womens_styles.render(STYLE_ATLAS,page)
     for category in bag_yearbook.BOOKS:bag_yearbook.render(D,page,B,category)
+    localization.finish()
     retire_pages(previous,pages)
     if SITE_URL:
-        sitemap='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+e(SITE_URL+('' if p=='index.html' else p))+'</loc></url>' for p in pages if p not in ['404.html','search.html'])+'</urlset>'
+        sitemap='<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+e(SITE_URL+('' if p=='index.html' else p))+'</loc></url>' for p in pages if p not in ['404.html','search.html','zh/404.html','zh/search.html'])+'</urlset>'
         (ROOT/'sitemap.xml').write_text(sitemap+'\n')
     (ROOT/'reports/page-manifest.json').write_text(json.dumps(pages,ensure_ascii=False,indent=2)+'\n')
     print('Generated',len(pages),'pages; data.js', (ROOT/'assets/js/data.js').stat().st_size,'bytes')

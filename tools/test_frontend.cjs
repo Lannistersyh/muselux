@@ -147,7 +147,7 @@ async function fixture(file, href) {
     URL, URLSearchParams, Blob, Response, DecompressionStream, atob, Uint8Array,
     requestAnimationFrame: callback => callback()
   });
-  sources.forEach((source, index) => vm.runInContext(source, context, { filename: sourcePaths[index] }));
+  sources.forEach((source, index) => vm.runInContext(index === 0 && file.startsWith('zh/') ? fs.readFileSync(path.join(root, 'assets/js/data.zh.js'), 'utf8') : source, context, { filename: sourcePaths[index] }));
   await window.MUSELUX_READY;
   await Promise.resolve();
   return {
@@ -171,12 +171,12 @@ async function run() {
     const markup = site.window.MuseLuxRender.result({ kind: 'item', value: item });
     return item.archiveImage && markup.includes(item.archiveImage) && !markup.includes('assets/img/' + item.id + '.svg');
   }), 'All classic designs use their own photographic search thumbnails offline');
-  check(site.get('#search-count').textContent === `找到 ${expectedRecords} 条内容`, 'Global search includes every brand, product and article');
+  check(site.get('#search-count').textContent === `${expectedRecords} results`, 'Global search includes every brand, product and article');
   check(site.get('#search-results').querySelectorAll('a').length === Math.min(8, expectedRecords), 'First search page renders eight results');
   for (const query of ['罗意威', '缪缪', '施华洛世奇', 'FRGMT', '阿迪达斯', 'Birkin', '摩奈', '克罗心']) {
     site.get('#search-query').value = query;
     site.get('#search-query').events.input();
-    check(!site.get('#search-count').textContent.endsWith('找到 0 条内容'), 'Search lookup: ' + query);
+    check(site.get('#search-count').textContent !== '0 results', 'Search lookup: ' + query);
   }
   site.get('#search-query').value = '<img src=x onerror=alert(1)>';
   site.get('#search-query').events.input();
@@ -184,26 +184,26 @@ async function run() {
 
   const cartierNecklaces = catalog.filter(item => item.brand === 'cartier' && item.category === 'necklace');
   site = await fixture('search.html', 'https://muselux.test/search.html?type=item&cat=necklace&q=cartier');
-  check(site.get('#search-count').textContent.endsWith(`找到 ${cartierNecklaces.length} 条内容`), 'URL query, type and category filters combine');
+  check(site.get('#search-count').textContent.endsWith(`${cartierNecklaces.length} results`), 'URL query, type and category filters combine');
   const fragmentItems = catalog.filter(item => (item.collaboratorBrands || []).includes('fragment-design'));
   site = await fixture('search.html', 'file:///tmp/muselux/search.html?q=FRGMT&type=item');
-  check(site.get('#search-count').textContent.endsWith(`找到 ${fragmentItems.length} 条内容`), 'Offline file URL searches collaboration products');
+  check(site.get('#search-count').textContent.endsWith(`${fragmentItems.length} results`), 'Offline file URL searches collaboration products');
   site = await fixture('search.html', 'https://muselux.test/search.html?type=invalid&cat=invalid');
-  check(site.get('#search-count').textContent === `找到 ${expectedRecords} 条内容`, 'Invalid URL filters fall back to all records');
+  check(site.get('#search-count').textContent === `${expectedRecords} results`, 'Invalid URL filters fall back to all records');
 
   const moynatItems = catalog.filter(item => item.brand === 'moynat');
   site = await fixture('search.html', 'https://muselux.test/search.html?q=Hotel%20Moynat&type=item');
-  check(moynatItems.length === 2 && site.get('#search-count').textContent.endsWith(`找到 ${moynatItems.length} 条内容`), 'Unaccented Hotel Moynat search finds both new capsule products');
+  check(moynatItems.length === 2 && site.get('#search-count').textContent.endsWith(`${moynatItems.length} results`), 'Unaccented Hotel Moynat search finds both new capsule products');
 
   const chromeItems = catalog.filter(item => item.brand === 'chrome-hearts');
   site = await fixture('search.html', 'file:///tmp/muselux/search.html?q=ChromeHearts&type=item');
-  check(chromeItems.length > 0 && site.get('#search-count').textContent.endsWith(`找到 ${chromeItems.length} 条内容`), 'Compact ChromeHearts alias finds every silver selection offline');
+  check(chromeItems.length > 0 && site.get('#search-count').textContent.endsWith(`${chromeItems.length} results`), 'Compact ChromeHearts alias finds every silver selection offline');
   check(site.get('#search-results').innerHTML.includes('Resale asking price'), 'Chrome Hearts search labels secondary-market asking prices');
   check(!site.get('#search-results').innerHTML.includes('U.S. reference'), 'Chrome Hearts resale results never claim a U.S. retail reference');
   for (const category of ['necklace', 'jewelry']) {
     const expected = chromeItems.filter(item => item.category === category).length;
     site = await fixture('search.html', `https://muselux.test/search.html?q=克罗心&type=item&cat=${category}`);
-    check(expected > 0 && site.get('#search-count').textContent.endsWith(`找到 ${expected} 条内容`), 'Chrome Hearts category filter: ' + category);
+    check(expected > 0 && site.get('#search-count').textContent.endsWith(`${expected} results`), 'Chrome Hearts category filter: ' + category);
   }
 
   const perfumery = JSON.parse(fs.readFileSync(path.join(root, 'tools/perfumery.json'), 'utf8'));
@@ -214,7 +214,7 @@ async function run() {
     const product = catalog.find(item => item.id === entry.product);
     const brand = content.brands.find(brand => brand.id === product.brand);
     site = await fixture('search.html', 'file:///tmp/muselux/search.html?cat=fragrance&type=item&q=' + encodeURIComponent(brand.nameZh));
-    check(site.get('#search-count').textContent.endsWith('找到 1 条内容'), 'Fragrance house finds its representative offline: ' + brand.name);
+    check(site.get('#search-count').textContent.endsWith('1 results'), 'Fragrance house finds its representative offline: ' + brand.name);
     check(site.get('#search-results').innerHTML.includes(product.id + '.html'), 'Search links to the selected bottle: ' + brand.name);
   }
 
@@ -227,9 +227,9 @@ async function run() {
   check(photoLinks.length === 18 && photoLinks.every(link => link.querySelector('img')?.getAttribute('srcset').includes('1280w')), 'Photography has responsive high-resolution image sources');
   for (const style of styleConfig.styles) {
     site = await fixture('search.html', 'file:///tmp/muselux/search.html?type=style&q=' + encodeURIComponent(style.nameZh));
-    check(site.get('#search-count').textContent.endsWith('找到 1 条内容'), 'Offline search finds the style: ' + style.id);
+    check(site.get('#search-count').textContent.endsWith('1 results'), 'Offline search finds the style: ' + style.id);
     check(site.get('#search-results').innerHTML.includes('style/' + style.id + '.html'), 'Search opens the correct style guide: ' + style.id);
-    check(site.get('#search-results').innerHTML.includes('穿搭灵感'), 'Style search result is labelled editorial: ' + style.id);
+    check(site.get('#search-results').innerHTML.includes('Style Inspiration'), 'Style search result is labelled editorial: ' + style.id);
     site = await fixture('style/' + style.id + '.html', 'file:///tmp/muselux/style/' + style.id + '.html');
     check(site.document.querySelectorAll('.style-brand-match').length === 3, 'Style has three sourced brand matches: ' + style.id);
     check(site.document.querySelectorAll('.style-suggestion').length === 3, 'Style has three catalog suggestions: ' + style.id);
@@ -238,20 +238,20 @@ async function run() {
     check(site.get('.style-frame-image').querySelector('img').getAttribute('width') === '2880', 'Source frame retains its native captured width: ' + style.id);
   }
   site = await fixture('search.html', 'https://muselux.test/search.html?type=style&cat=scarves&q=' + encodeURIComponent('拿破仑'));
-  check(site.get('#search-count').textContent.endsWith('找到 1 条内容'), 'Style type combines with a relevant category');
+  check(site.get('#search-count').textContent.endsWith('1 results'), 'Style type combines with a relevant category');
   site = await fixture('search.html', 'https://muselux.test/search.html?type=style&cat=fragrance');
-  check(site.get('#search-count').textContent.endsWith('找到 0 条内容'), 'Style filtering does not imply an unsupported category');
+  check(site.get('#search-count').textContent.endsWith('0 results'), 'Style filtering does not imply an unsupported category');
 
   site = await fixture('brands.html');
   for (const query of ['FRGMT', 'Alaïa', '罗意威', '摩奈', '克罗心']) {
     site.get('#brand-query').value = query;
     site.get('#brand-query').events.input();
-    check(site.get('#brand-count').textContent === '1 个品牌', 'Brand lookup: ' + query);
+    check(site.get('#brand-count').textContent === '1 brands', 'Brand lookup: ' + query);
     check(!site.get('#brand-results').innerHTML.includes('undefined'), 'Brand card has complete fields: ' + query);
   }
   site.get('#brand-query').value = 'Prada';
   site.get('#brand-query').events.input();
-  check(site.get('#brand-results').innerHTML.includes('润唇膏 1 款') && site.get('#brand-results').innerHTML.includes('变色润唇 1 款'), 'Filtering preserves clear and color-adaptive balm coverage');
+  check(site.get('#brand-results').innerHTML.includes('1 clear lip balms') && site.get('#brand-results').innerHTML.includes('1 colour-adaptive balms'), 'Filtering preserves clear and color-adaptive balm coverage');
   const renderer = site.window.MuseLuxRender;
   const hostile = renderer.result({kind:'item', value:{name:'Example', id:'example', annualEdit:true, brandName:'Brand', year:2026, priceUSD:42, yearbookTitle:'<img src=x onerror=alert(1)>', priceLabelEn:'<b>snapshot</b>'}});
   check(hostile.includes('&lt;img src=x onerror=alert(1)&gt;') && hostile.includes('&lt;b&gt;snapshot&lt;/b&gt;'), 'Search escapes annual labels without double-escaping price provenance');
@@ -296,6 +296,35 @@ async function run() {
     controls.events.keydown({key: 'ArrowLeft', preventDefault() {}});
     check(!views.at(-1).hidden && site.document.activeElement === buttons.at(-1), 'Arrow key wraps gallery focus: ' + id);
     check(gallery.querySelector('[data-gallery-status]').textContent.startsWith('View ' + views.length + ' of ' + views.length), 'Gallery announces active view: ' + id);
+  }
+
+  // Paired language routes retain the current search and year position.
+  for (const language of ['en', 'zh']) {
+    const prefix = language === 'zh' ? 'zh/' : '';
+    const opposite = language === 'zh' ? '' : 'zh/';
+    const route = prefix + 'search.html';
+    site = await fixture(route, 'https://muselux.test/' + route + '?q=' + encodeURIComponent('罗意威') + '&type=item&cat=bags#results');
+    check(site.document.body.dataset.locale === language && site.window.MUSELUX_DATA.locale === language, 'Page and offline data share locale: ' + language);
+    const link = new URL(site.get('[data-language-switch]').getAttribute('href'));
+    check(link.pathname === '/' + opposite + 'search.html' && link.hash === '#results', 'Switch preserves page and anchor: ' + language);
+    check(link.searchParams.get('q') === '罗意威' && link.searchParams.get('type') === 'item' && link.searchParams.get('cat') === 'bags', 'Switch preserves combined search filters: ' + language);
+    const results = site.get('#search-results');
+    check(results.querySelectorAll('a').length > 0, 'Chinese input finds products in both languages: ' + language);
+    check(results.querySelectorAll('a').every(a => a.getAttribute('href').startsWith('item/')), 'Search stays within locale directory: ' + language);
+    check(language === 'en' ? !/[\u3400-\u9fff]/.test(results.innerHTML) : /[\u3400-\u9fff]/.test(results.innerHTML), 'Search displays selected content language: ' + language);
+    site.get('#search-query').value = 'nonexistentzzzz';
+    site.get('#search-query').events.input();
+    check(language === 'en' ? results.innerHTML.includes('No matches') : results.innerHTML.includes('没有找到'), 'Localized search empty state: ' + language);
+    site = await fixture(prefix + 'bags-by-year.html', 'file:///tmp/muselux/' + prefix + 'bags-by-year.html#year-2024');
+    check(site.get('[data-language-switch]').getAttribute('href').endsWith('bags-by-year.html#year-2024'), 'Year anchor survives offline language switch: ' + language);
+    site = await fixture(prefix + 'brands.html');
+    site.get('#brand-query').value = 'Prada';
+    site.get('#brand-query').events.input();
+    const brandMarkup = site.get('#brand-results').innerHTML;
+    check(language === 'en' ? !/[\u3400-\u9fff]/.test(brandMarkup) : /[\u3400-\u9fff]/.test(brandMarkup), 'Filtered brand cards keep locale: ' + language);
+    const menuControl = site.get('.menu-toggle');
+    menuControl.events.click();
+    check(menuControl.getAttribute('aria-label') === (language === 'en' ? 'Close navigation menu' : '关闭导航菜单'), 'Mobile menu announcement is localized: ' + language);
   }
 
   site = await fixture('jewelry.html');
