@@ -1,0 +1,81 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-13",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-14T05:59:01.368Z",
+  "focus": "necklace",
+  "update": {
+    "productId": "tiffany-return-mini-heart-tag-sterling-silver-1154188192",
+    "reference": "SKU 74114016 / 77691081",
+    "name": "Return to Tiffany® Mini Heart Tag Pendant in Sterling Silver",
+    "currentUSD": 250,
+    "priceStatus": "live",
+    "source": "https://www.tiffany.com/jewelry/necklaces-pendants/return-to-tiffany-sterling-silver-necklaces-pendants-1154188192.html",
+    "evidence": "tools/research/tiffany-return-mini-heart-tag-2026-12-13-evidence.json",
+    "imageGallery": "Official product packshot plus distinct on-body scale view; both 2000 × 2000."
+  },
+  "sourceReview": {
+    "reviewedClientDate": "2026-12-13",
+    "focus": "necklace",
+    "newOfficialListing": {
+      "source": "https://www.tiffany.com/jewelry/new-jewelry/",
+      "observation": "Official U.S. New Jewelry listing marks the Mini Heart Tag Pendant New and shows $250."
+    },
+    "exactProductFacts": [
+      "Sterling silver",
+      "Adjustable 16–18 in chain",
+      "Mini tag 0.5 in long",
+      "Page lists SKU 74114016 and 77691081 without assigning one to the pictured option",
+      "Page showed In Stock at review time; stock can change"
+    ],
+    "yearbookCutoffPreserved": "2026-10-19",
+    "yearbookSelectionPreserved": "2026 necklace yearbook remains four fine-jewelry selections plus two documented collaborations; no popularity or scarcity claim was inferred from a New label."
+  },
+  "preservation": {
+    "preExistingItemsUnchanged": 74,
+    "yearbookEntries": 90,
+    "brands": 44,
+    "allHistoricalYearbooksAndCutoffsUnchanged": true,
+    "userPromptFileRemainsUntracked": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 482,
+    "brands": 44,
+    "searchableItems": 165,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "Python regression tests, JavaScript syntax and VM behavior, localization contracts, static references/assets and exact reproducible build."
+  },
+  "targetedVerification": {
+    "englishProductPageDefault": "passed",
+    "pairedChineseProductPage": "passed",
+    "exactUSDPriceAndSpecs": "passed",
+    "twoDistinctOfficialPhotographs": "passed",
+    "gallerySourceAndAttribution": "passed",
+    "allYearbookCountsFourPlusTwoFor2022Through2026": "passed",
+    "yearbookEvidenceCutoffsUnchanged": "passed"
+  },
+  "sourceImageCheck": {
+    "retrieved": 2,
+    "deferred": 0,
+    "errors": 0,
+    "browserTabsOpened": 0,
+    "method": "Official Tiffany U.S. product page/gallery and media assets; both local WebP images visually inspected at 2000 × 2000. Copyright attribution and no-license-inference note retained."
+  },
+  "contentCommit": "ffd07037e19292afc4d0da5e9dc41d79bab65b6e",
+  "pagesWorkflow": "No Actions workflow run was returned for this push; live GitHub Pages deployment was confirmed by successful HTTP responses and exact file comparison.",
+  "pagesBuild": "Live deployment served the new exact product route and every changed public file with HTTP 200.",
+  "publicVerification": {
+    "commit": "ffd07037e19292afc4d0da5e9dc41d79bab65b6e",
+    "passed": true,
+    "verifiedFiles": 495,
+    "totalFiles": 495,
+    "method": "HTTPS GET plus SHA-256/byte-for-byte local comparison",
+    "evidence": "reports/public-verification-2026-12-13.json"
+  },
+  "publicationStatus": "Content commit pushed to existing main. All 495 changed public files matched the local committed bytes. Full-site archive and external acceptance sidecar to be generated after the receipt commit.",
+  "nextSuggestedFocus": "jewelry"
+}
