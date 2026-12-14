@@ -1,0 +1,77 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-14",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-14T17:04:29.666Z",
+  "focus": "jewelry",
+  "update": {
+    "productId": "bulgari-bzero1-gold-steel-ring-an860830",
+    "reference": "AN860830",
+    "name": "B.zero1 Gold & Steel Ring — four-band, 18 kt yellow gold and steel",
+    "currentUSD": 2060,
+    "priceStatus": "official-snapshot",
+    "priceBasis": "Official U.S. displayed price before tax; stock and checkout availability not asserted.",
+    "source": "https://www.bulgari.com/en-us/product/AN860830",
+    "evidence": "tools/research/bulgari-bzero1-gold-steel-ring-an860830-2026-12-14-evidence.json",
+    "imageGallery": "Official isolated 1800 × 1405 packshot plus a distinct 1800 × 2401 on-hand image; both downloaded from Bvlgari media."
+  },
+  "sourceReview": {
+    "reviewedClientDate": "2026-12-14",
+    "officialUSListing": "https://www.bulgari.com/en-us/jewelry",
+    "exactReferenceListing": "https://www.bulgari.com/en-us/jewelry/b-zero1",
+    "observations": [
+      "Both Bvlgari U.S. jewelry listings display reference AN860830 as B.zero1 Gold & Steel Ring, mark it New, and show $2,060 before tax.",
+      "Official product copy describes the four-band model as 18 kt yellow gold and stainless steel.",
+      "The brand states its steel alloy meets legal nickel-release limits but is not 100% nickel-free; this caution is recorded in the item detail.",
+      "New is not treated as an exact introduction date or limited-edition claim."
+    ],
+    "yearbookPreservation": "No annual selection or evidence cutoff advanced; the 2026 jewelry yearbook remains four hot selections plus two documented special editions/collaborations."
+  },
+  "preservation": {
+    "preExistingItemsUnchanged": 75,
+    "newProducts": 1,
+    "yearbookEntries": 90,
+    "brands": 44,
+    "allHistoricalYearbooksAndCutoffsUnchanged": true,
+    "userPromptFileRemainsUntracked": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 484,
+    "brands": 44,
+    "searchableItems": 166,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "Python regression tests, JavaScript VM behavior and syntax, localization contract, static link/asset/source checks, and exact reproducible build."
+  },
+  "targetedVerification": {
+    "englishProductPageDefault": "passed",
+    "pairedChineseProductPage": "passed",
+    "exactReferenceAndUSPrice": "passed",
+    "twoDistinctOfficialProductImages": "passed",
+    "galleryCreditsAndSourceLinks": "passed",
+    "yearbookCountsFourPlusTwoFor2022Through2026": "passed",
+    "yearbookSelectionsAndCutoffsUnchanged": "passed"
+  },
+  "sourceImageCheck": {
+    "retrieved": 2,
+    "deferred": 0,
+    "errors": 0,
+    "browserTabsOpened": 0,
+    "method": "Official U.S. Bvlgari jewelry listings, official exact-reference product details and official media assets; static retrieval, pixel dimension validation, and visual comparison."
+  },
+  "contentCommit": "b6ba53b6c027a0974eedde3de2e41f525c310e2d",
+  "pagesWorkflow": "No Actions workflow run was returned for the push; live GitHub Pages was verified directly.",
+  "pagesBuild": "Both new language routes and both jewelry category routes returned HTTP 200 with exact committed bytes.",
+  "publicVerification": {
+    "commit": "b6ba53b6c027a0974eedde3de2e41f525c310e2d",
+    "passed": true,
+    "verifiedFiles": 498,
+    "totalFiles": 498,
+    "method": "HTTPS GET plus SHA-256 and byte-for-byte local comparison.",
+    "evidence": "reports/public-verification-2026-12-14.json"
+  },
+  "publicationStatus": "Content commit pushed to main. All 498 changed paths returned HTTP 200 and matched the committed bytes exactly; the final ZIP and external acceptance sidecar are generated from the receipt commit after it is published."
+}
