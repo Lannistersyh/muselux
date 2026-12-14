@@ -432,6 +432,55 @@
       "designer": "Not individually credited on the product page",
       "relatedArticles": [],
       "styleEdit": true
+    },
+    {
+      "id": "bulgari-bzero1-gold-steel-ring-an860830",
+      "brand": "bulgari",
+      "category": "jewelry",
+      "name": "B.zero1 Gold & Steel Ring — four-band, 18 kt yellow gold and steel",
+      "nameZh": "B.zero1 四环黄金与精钢戒指",
+      "parentItem": null,
+      "reference": "AN860830",
+      "color": "18 kt yellow gold and stainless steel",
+      "sizes": [
+        "Four-band model; size options vary by current U.S. availability"
+      ],
+      "materials": [
+        "18 kt yellow gold",
+        "Stainless steel"
+      ],
+      "priceUSD": 2060,
+      "priceCurrency": "USD",
+      "priceLabel": "Official U.S. displayed price, excluding taxes",
+      "checkedAt": "2026-12-14",
+      "priceStatus": "official-snapshot",
+      "priceEvidence": "Bvlgari’s official U.S. jewelry listing displayed B.zero1 Gold & Steel Ring reference AN860830 at $2,060, marked New, when checked on 14 December 2026. The exact official product page describes the four-band ring as 18 kt yellow gold and stainless steel, excludes taxes, and notes that its steel alloy is not nickel-free. No first release date or stock status is inferred.",
+      "sourceSnapshotNote": "Official U.S. category and B.zero1 listings checked on 2026-12-14; the product list displayed New and $2,060. Price excludes taxes. Availability and stock can change.",
+      "source": "https://www.bulgari.com/en-us/product/AN860830",
+      "image": "assets/img/products/jewelry-bvlgari-bzero1-gold-steel-ring-an860830.png",
+      "imageSource": "https://media.bulgari.com/image/upload/q_auto/f_auto/1696933.png",
+      "imageCredit": "© Bulgari, official product imagery",
+      "imageRightsNote": "Official Bvlgari product photography. Copyright remains with the brand; public access and attribution do not establish a reuse license or brand affiliation.",
+      "imageWidth": 1800,
+      "imageHeight": 1405,
+      "imageMime": "image/png",
+      "introEn": "This four-band B.zero1 ring sets warm 18 kt yellow gold against polished stainless steel. The cylindrical spiral keeps the familiar collection profile, while the change in metal gives each band a distinct edge and reflection. Bvlgari describes the piece as drawing on Roman inspiration and the collection’s experimental design language. Its steel alloy meets applicable nickel-release limits, though the brand advises against it for people with severe nickel allergies. Viewed from the side or above, the alternating metals make the form read as a compact stack rather than a single smooth loop. B.zero1 dates to 1999; the current New label does not establish when this exact reference was introduced.",
+      "featuresEn": [
+        "Four-band B.zero1 ring in 18 kt yellow gold and stainless steel.",
+        "The gold-and-steel contrast follows the collection’s cylindrical spiral profile.",
+        "The brand says the steel alloy is not nickel-free and is not recommended for severe nickel allergies."
+      ],
+      "stylingEn": "Wear the mixed-metal bands as the main hand detail with a clean cuff or dark knit. If stacking, keep neighboring rings narrow so the four-band profile stays readable; confirm the available size and fit with the brand before ordering.",
+      "born": "Current U.S. product listing; exact introduction date not stated",
+      "designer": "Bvlgari design team",
+      "imageAlt": "Bvlgari B.zero1 AN860830 four-band ring in 18 kt yellow gold and steel, isolated product view.",
+      "imagePageURL": "https://www.bulgari.com/en-us/product/AN860830",
+      "editorialNote": "Original MuseLux design commentary based on Bvlgari’s official product description and photography; no hands-on test implied.",
+      "productLimitations": [
+        "The U.S. listing marks the exact reference New but does not state its first release date or stock status. It is not presented as a numbered or explicitly limited edition.",
+        "The displayed $2,060 U.S. price is before tax and may change.",
+        "The brand describes the steel as a hypoallergenic alloy but notes it is not 100% nickel-free."
+      ]
     }
   ],
   "limitations": [
@@ -467,6 +516,12 @@
       "checkedAt": "2026-12-13",
       "evidence": "tiffany-return-mini-heart-tag-2026-12-13-evidence.json",
       "update": "Added an exact current U.S. product listing marked New in Tiffany’s official new-jewelry catalogue; price, silver material, mini dimensions, adjustable chain and official product image were confirmed on the exact PDP."
+    },
+    {
+      "id": "bulgari-bzero1-gold-steel-ring-an860830",
+      "checkedAt": "2026-12-14",
+      "evidence": "bulgari-bzero1-gold-steel-ring-an860830-2026-12-14-evidence.json",
+      "update": "Added the official U.S. listing’s exact-reference New B.zero1 Gold & Steel Ring at $2,060 before tax, with the brand’s product details and two official gallery views."
     }
   ]
 }

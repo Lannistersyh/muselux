@@ -1,9 +1,9 @@
 {
   "passed": true,
   "reproducibleBuild": true,
-  "pages": 482,
+  "pages": 484,
   "brands": 44,
-  "searchableItems": 165,
+  "searchableItems": 166,
   "pythonRegressionTests": 25,
   "frontendAssertions": 150,
   "localeContractTests": 7,
@@ -32,14 +32,14 @@
     "tools/test_maintenance.py": "114a71bb30b2b9b7de78223ba8d94198f3d56d328d4f476f6cf35cb8d922c268",
     "tools/validate.py": "de94c495572059d01c60bd467959163429390a98bef63a5b243d932321bf7a40",
     "tools/womens_styles.py": "375edb9f2d09510bc96c0f20ff76431b322e3b05dd474396c014148167a134ba",
-    "assets/js/data.zh.js": "31d652dca9b05125a1b6594cc90bce2cf1887279877fb172de2c1830b5fc972f",
+    "assets/js/data.zh.js": "3c23d69a684449c78103bea25e3b18981946ecf0b178a8421a1c0dd60f5b55d1",
     "assets/js/render.js": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
     "assets/js/main.js": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
-    "assets/js/data.js": "a4f0b317bb68ee76901503697e5baabbd022fcae6f728d25e32033a29375c505",
+    "assets/js/data.js": "d0b7090340cb8e6d526fb5827f78c0fa9c3fe0104e2cbcaa60646cf3ca43f3d1",
     "tools/locales/zh.json": "19227d832769fc33a8a2bdb5460aa687ea404a2760499a3fb0bfd308cb531f5a",
     "tools/locales/en.json": "65b6635f414c398ec0a5c52ca67a23998201855ec05908f3f3d49d15eabfc1e7",
     "tools/locales/interface.en.json": "48f9646220c28f34089216c8b6b8380b867e07e7eacd780784092631d789bbc5",
-    "tools/locales/products.zh.json": "db7b278765cfcb573573257a1f1032c5879f6129a2a71e397e9bcfb275d7574d",
+    "tools/locales/products.zh.json": "e9a475a95b49d8ca0dcf7dc860473b9cc434a933f628417f10a0e57467b74708",
     "tools/test_frontend.cjs": "0ac57b152bec3ab1a68f56cab2cffb8fd658136fc11f289a67de1ccc52a49a98"
   }
 }

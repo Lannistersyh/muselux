@@ -828,6 +828,26 @@
           "evidence": "Exact reference 361342 official gallery worn photograph, verified by necklace researcher and visually compared with existing main photograph."
         }
       ]
+    },
+    {
+      "id": "bulgari-bzero1-gold-steel-ring-an860830",
+      "reference": "AN860830",
+      "note": "Bvlgari’s official product gallery shows the four-band ring in isolated and on-hand views. The alternate photograph is a distinct worn composition, not a crop of the packshot.",
+      "images": [
+        {
+          "path": "assets/img/views/jewelry-bvlgari-bzero1-gold-steel-ring-an860830-worn.jpg",
+          "source": "https://media.bulgari.com/image/upload/q_auto/f_auto/1696949.png",
+          "pageSource": "https://www.bulgari.com/en-us/product/AN860830",
+          "credit": "© Bulgari, official product imagery",
+          "alt": "Bvlgari B.zero1 AN860830 four-band gold-and-steel ring worn on a hand, official on-hand view.",
+          "viewLabel": "On-hand view",
+          "width": 1800,
+          "height": 2401,
+          "checkedAt": "2026-12-14",
+          "sha256": "8b9528d2b23675aab8039c7cb366c368f5bfc6b8f15f81eff61de8d9d73d380c",
+          "evidence": "Retrieved from Bvlgari’s official media host and visually checked against the exact AN860830 product page on 14 December 2026. Portrait on-hand composition is distinct from the isolated packshot."
+        }
+      ]
     }
   ],
   "unresolved": []

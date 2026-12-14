@@ -1,0 +1,44 @@
+{
+  "productId": "bulgari-bzero1-gold-steel-ring-an860830",
+  "checkedAt": "2026-12-14",
+  "sources": [
+    {
+      "url": "https://www.bulgari.com/en-us/jewelry",
+      "role": "Official U.S. jewelry listing",
+      "checkedAt": "2026-12-14",
+      "observed": "Official page displayed exact reference AN860830, its B.zero1 Gold & Steel Ring name, New label, yellow gold and steel, and $2,060 current displayed price.",
+      "price": "USD 2,060 before tax"
+    },
+    {
+      "url": "https://www.bulgari.com/en-us/product/AN860830",
+      "role": "Exact-reference product details",
+      "checkedAt": "2026-12-14",
+      "observed": "Official product description identifies the four-band ring, 18 kt yellow gold and stainless steel; it notes the steel alloy is not 100% nickel-free. Its page material remains publicly available through the official web index; direct fetches can be access-controlled."
+    },
+    {
+      "url": "https://www.bulgari.com/en-us/jewelry/b-zero1",
+      "role": "Official U.S. B.zero1 listing",
+      "checkedAt": "2026-12-14",
+      "observed": "Exact reference AN860830 is marked New and displayed at $2,060; adjacent product refs AN860829 have separate pricing and were not merged."
+    },
+    {
+      "url": "https://media.bulgari.com/image/upload/q_auto/f_auto/1696933.png",
+      "role": "Official main product image",
+      "checkedAt": "2026-12-14",
+      "observed": "Retrieved 1800 × 1405 PNG; transparent isolated view of four-band gold-and-steel ring. SHA256 5d349870ca2b2bfc42996d5ab0f83b2d40e2987e80c108b75a2839c158186014"
+    },
+    {
+      "url": "https://media.bulgari.com/image/upload/q_auto/f_auto/1696949.png",
+      "role": "Official alternate product image",
+      "checkedAt": "2026-12-14",
+      "observed": "Retrieved as original JPEG, 1800 × 2401 portrait on-hand view, visually distinct from the isolated packshot. SHA256 8b9528d2b23675aab8039c7cb366c368f5bfc6b8f15f81eff61de8d9d73d380c"
+    }
+  ],
+  "limitations": [
+    "The New badge is not treated as a release date or proof of scarcity.",
+    "Price is a U.S. before-tax displayed reference; no checkout or stock guarantee.",
+    "No public image reuse license is inferred.",
+    "No 2026 yearbook selection or evidence cutoff changed."
+  ],
+  "method": "Official U.S. category/product listings and official media assets; static retrieval, source inspection, and visual comparison of two different product-gallery frames."
+}
