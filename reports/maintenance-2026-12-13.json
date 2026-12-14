@@ -76,6 +76,6 @@
     "method": "HTTPS GET plus SHA-256/byte-for-byte local comparison",
     "evidence": "reports/public-verification-2026-12-13.json"
   },
-  "publicationStatus": "Content commit pushed to existing main. All 495 changed public files matched the local committed bytes. Full-site archive and external acceptance sidecar to be generated after the receipt commit.",
+  "publicationStatus": "Content commit ffd07037e19292afc4d0da5e9dc41d79bab65b6e was pushed to main; all 495 changed public files matched the committed bytes. This acceptance record is committed separately; the full-project ZIP and external checksum receipt are generated from the resulting final main head.",
   "nextSuggestedFocus": "jewelry"
 }
