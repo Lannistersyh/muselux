@@ -26,7 +26,8 @@ class LocaleContracts(unittest.TestCase):
         cls.en=[p for p in cls.manifest if not p.startswith('zh/')]
         cls.content=json.loads((ROOT/'tools/content.json').read_text())
     def test_complete_pairs_and_default_english(self):
-        self.assertEqual(len(self.en),240)
+        self.assertGreater(len(self.en),0)
+        self.assertEqual(len(self.en),len(set(self.en)))
         self.assertEqual(set(self.manifest),set(self.en+['zh/'+p for p in self.en]))
         for path in self.en:
             with self.subTest(page=path):

@@ -582,6 +582,7 @@
       ],
       "source": "https://www.tiffany.com/world-of-tiffany/heritage/the-world-of-tiffany-timeline.html",
       "classicItems": [
+        "tiffany-return-mini-heart-tag-sterling-silver-1154188192",
         "tiffany-hardwear-small-link-medium-silver-60153085",
         "tiffany-t-smile-small-yellow-gold-60011679",
         "tiffany-t",
@@ -5090,6 +5091,62 @@
       ]
     },
     {
+      "id": "tiffany-return-mini-heart-tag-sterling-silver-1154188192",
+      "brand": "tiffany",
+      "category": "necklace",
+      "name": "Return to Tiffany® Mini Heart Tag Pendant in Sterling Silver",
+      "nameZh": "Return to Tiffany 迷你心形牌纯银项链",
+      "parentItem": null,
+      "reference": "SKU 74114016 / 77691081",
+      "color": "Sterling silver",
+      "sizes": [
+        "Mini heart tag: 0.5 in long (1.27 cm)",
+        "Adjustable chain: 16–18 in (40.64–45.72 cm)"
+      ],
+      "materials": [
+        "Sterling silver"
+      ],
+      "priceUSD": 250,
+      "priceCurrency": "USD",
+      "priceLabel": "U.S. retail reference, before tax",
+      "priceRange": "US$250, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
+      "checkedAt": "2026-12-13",
+      "priceStatus": "live",
+      "priceContextEn": "Official U.S. product page · checked 13 December 2026",
+      "priceEvidence": "The exact Tiffany U.S. product page displays $250 and identifies sterling silver, an adjustable 16–18 in chain, a 0.5 in mini tag, and SKUs 74114016 and 77691081. The page showed in-stock status at review; inventory may change.",
+      "sourceSnapshotNote": "Exact U.S. product page reviewed on 2026-12-13. Its price and stock display are point-in-time observations.",
+      "source": "https://www.tiffany.com/jewelry/necklaces-pendants/return-to-tiffany-sterling-silver-necklaces-pendants-1154188192.html",
+      "image": "assets/img/products/necklace-tiffany-return-mini-heart-tag-sterling-silver-1154188192.webp",
+      "imageSource": "https://media.tiffany.com/is/image/tco/77691065_PDT_MAIN1X1-1?fmt=webp&hei=2000&wid=2000",
+      "imageCredit": "© Tiffany & Co., official product imagery",
+      "imageRightsNote": "Official Tiffany & Co. product imagery. The product page does not state a reuse license; no permission is inferred from public access. Copyright remains with the brand.",
+      "imageWidth": 2000,
+      "imageHeight": 2000,
+      "imageSHA256": "cab271b30a0704b68f75f812e99abfe8dce617aed07f5679192111a83f08123d",
+      "imageAlt": "Return to Tiffany mini heart tag pendant in sterling silver on its adjustable chain, shown with the engraved face.",
+      "introEn": "The Return to Tiffany mini heart tag turns a familiar house emblem into a compact sterling-silver pendant. Its small plaque carries the “Please Return to Tiffany & Co. New York” inscription on the face shown here, while the adjustable chain keeps the piece easy to place near a crewneck or layer beneath a longer pendant. At half an inch, the tag reads as a bright punctuation mark rather than a large centerpiece. The U.S. listing confirms sterling silver, a 16–18-inch adjustable chain and the mini scale; its two displayed SKU values are recorded together because the page lists both.",
+      "featuresEn": [
+        "Sterling-silver mini heart tag with the “Please Return” inscription.",
+        "Mini tag measures 0.5 in (1.27 cm) long.",
+        "Adjustable 16–18 in chain."
+      ],
+      "stylingEn": "Let the small tag sit close to an open collar, or layer it above a longer fine chain so the heart remains the first detail the eye meets. Its polished silver works naturally with a plain knit, denim, or a simple shirt.",
+      "oneLiner": "The Return to Tiffany mini heart tag turns a familiar house emblem into a compact sterling-silver pendant.",
+      "story": "The Return to Tiffany mini heart tag turns a familiar house emblem into a compact sterling-silver pendant. Its small plaque carries the “Please Return to Tiffany & Co. New York” inscription on the face shown here, while the adjustable chain keeps the piece easy to place near a crewneck or layer beneath a longer pendant. At half an inch, the tag reads as a bright punctuation mark rather than a large centerpiece. The U.S. listing confirms sterling silver, a 16–18-inch adjustable chain and the mini scale; its two displayed SKU values are recorded together because the page lists both.",
+      "facts": [
+        "Sterling-silver mini heart tag with the “Please Return” inscription.",
+        "Mini tag measures 0.5 in (1.27 cm) long.",
+        "Adjustable 16–18 in chain."
+      ],
+      "born": "Current product page; exact introduction date not stated",
+      "designer": "Not individually credited on the product page",
+      "relatedArticles": [
+        "mag-04",
+        "mag-11"
+      ],
+      "styleEdit": true
+    },
+    {
       "id": "cartier-tank-must-small-wsta0135",
       "brand": "cartier",
       "category": "watches",
@@ -7162,13 +7219,13 @@
     }
   ],
   "styleEdit": {
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-13",
     "currency": "USD",
-    "products": 46,
+    "products": 47,
     "perCategory": {
       "bags": 12,
       "scarves": 5,
-      "necklace": 8,
+      "necklace": 9,
       "jewelry": 7,
       "watches": 5,
       "fragrance": 9
@@ -7187,6 +7244,7 @@
       "The initial eight product-media files remain unchanged. Symboles adds two distinct exact-reference CHANEL photographs, showing the front and an angled view, exported full-frame to WebP without enlargement.",
       "No image reuse license or brand affiliation is claimed. Public product-page access and credit do not themselves grant publication rights. Rights clearance for a public site remains unresolved.",
       "Van Cleef & Arpels was considered, but its readable U.S. product page did not expose the selected product price, so no VCA price was invented.",
+      "Return to Tiffany Mini Heart Tag PDP lists SKUs 74114016 and 77691081 together; both are preserved as displayed rather than assigning one to the pictured variant.",
       "Checked on 2026-10-19. Cartier, Dior, Gucci and Prada prices were read from live official U.S. product HTML; three Hermès prices rely on official-page snapshots with the crawl recency stated per item. No prices were converted from another currency.",
       "The live Cartier product prices supersede older official collection/search snapshots: WSTA0135 is $3,750 in live JSON-LD versus $3,600 in cached collection text; WSSA0029 is $8,400 live versus $7,750 in cached collection text.",
       "Chanel N°5 Eau de Parfum 3.4 fl oz was considered at an official U.S. page price of $190 but omitted because exact official photo URLs could not be obtained through the allowed static route. U.S. and Singapore HTML requests returned HTTP 403; no browser or access-control workaround was used.",

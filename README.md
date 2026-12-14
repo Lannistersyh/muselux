@@ -182,7 +182,7 @@ reports/        验收记录、页面清单、商品来源清单和预览截图
 
 女性风格内容维护于 `tools/womens_styles.json`，由 `tools/womens_styles.py` 生成栏目与详情。视频来源及抽帧摘要在 `tools/research/womens-style-video-evidence.json`，品牌设计证据在 `womens-style-brand-evidence.json`。新指南不修改六品类与产品目录；推荐引用既有精确产品ID，换款或退休商品时同步调整引用。视频标签、可见细节、官方设计事实和编辑匹配理由分别保留，不能把系列文案合并成某一件衣服的全部特征，也不凭画面鉴定材质、价格或同款。
 
-包袋新增七款维护于 `tools/research/bag-edit-expansion.json`，第二视角在 `product-views-bag-edit.json`，原始尺寸、下载摘要、转换和价格证据在 `bag-edit-expansion-evidence.json`。这组是当前Style Edit选品，与同型号的历史年鉴记录分开维护；不得为更新现价而改写历史报价或年度截止日。包袋上限12，其余品类沿用现有边界。
+包袋新增七款维护于 `tools/research/bag-edit-expansion.json`，第二视角在 `product-views-bag-edit.json`，原始尺寸、下载摘要、转换和价格证据在 `bag-edit-expansion-evidence.json`。这组是当前Style Edit选品，与同型号的历史年鉴记录分开维护；不得为更新现价而改写历史报价或年度截止日。包袋上限12；项链与香氛上限9，首饰上限8，其余品类沿用现有边界。
 
 香氛品牌选品与栏目文案维护于 `tools/perfumery.json`，五款活跃商品源为 `tools/research/perfumery-products.json`，品牌源为 `brand-expansion-g.json`，图库源为 `product-views-perfumery.json`，原始图片摘要与来源记录见 `perfumery-evidence.json`。新增香氛仍属于 `fragrance`，不建立第七品类；香水总上限 9，栏目每期 3–5 家。Baccarat 通过 `collaboratorBrands` 关联，当前常规 EDP 不引用早期编号版本的限量身份。
 

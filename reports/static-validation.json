@@ -1,14 +1,14 @@
 {
   "passed": true,
-  "pages": 480,
+  "pages": 482,
   "brands": 44,
-  "items": 74,
-  "productGalleries": 164,
-  "galleryViews": 332,
+  "items": 75,
+  "productGalleries": 165,
+  "galleryViews": 334,
   "primaryBrands": 36,
   "collaborationBrands": 4,
-  "catalogBrandAssociations": 173,
-  "productsWithBrandPage": 164,
+  "catalogBrandAssociations": 174,
+  "productsWithBrandPage": 165,
   "annualBagEntries": 30,
   "annualEntries": 90,
   "annualEntriesByCategory": {
@@ -94,14 +94,14 @@
     "resale-ask": 3
   },
   "annualSnapshotReferences": 29,
-  "searchableItemPages": 164,
+  "searchableItemPages": 165,
   "articles": 12,
   "categories": 6,
-  "photographedProducts": 136,
+  "photographedProducts": 137,
   "productsPerCategory": {
     "bags": 12,
     "scarves": 5,
-    "necklace": 8,
+    "necklace": 9,
     "jewelry": 7,
     "watches": 5,
     "fragrance": 9
@@ -111,7 +111,7 @@
   "coreResaleAsks": 6,
   "unlistedAnnualPrices": 0,
   "svgAssets": 42,
-  "runtimeJavaScriptBytes": 56934,
+  "runtimeJavaScriptBytes": 57210,
   "articleChineseCharacters": {
     "mag-01": 972,
     "mag-02": 915,

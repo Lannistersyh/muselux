@@ -675,6 +675,24 @@
           "evidence": "Original Fashionphile listing1942217 gallery photograph3 of9 shows the same yellow-gold mother-of-pearl Vintage Alhambra necklace on a black display bust; inspected beside existing front image."
         }
       ]
+    },
+    {
+      "id": "tiffany-return-mini-heart-tag-sterling-silver-1154188192",
+      "reference": "SKU 74114016 / 77691081",
+      "images": [
+        {
+          "path": "assets/img/views/necklace-tiffany-return-mini-heart-tag-sterling-silver-1154188192.webp",
+          "source": "https://media.tiffany.com/is/image/tco/77691065_PDT_SIO2X1-1?fmt=webp&hei=2000&wid=2000",
+          "pageSource": "https://www.tiffany.com/jewelry/necklaces-pendants/return-to-tiffany-sterling-silver-necklaces-pendants-1154188192.html",
+          "credit": "© Tiffany & Co., official product imagery",
+          "alt": "Return to Tiffany mini heart tag pendant worn on an adjustable silver chain, shown on the model at collarbone scale.",
+          "viewLabel": "On-body scale view",
+          "width": 2000,
+          "height": 2000,
+          "checkedAt": "2026-12-13",
+          "evidence": "Second official image linked from the exact Tiffany U.S. product page gallery. This on-body view confirms the mini tag scale and shows the pendant worn at the collarbone; visually reviewed against the front packshot."
+        }
+      ]
     }
   ],
   "unresolved": []

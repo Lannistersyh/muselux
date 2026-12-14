@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-13",
+  "brand": "Tiffany & Co.",
+  "product": "Return to Tiffany® Mini Heart Tag Pendant in Sterling Silver",
+  "officialNewJewelryListing": {
+    "url": "https://www.tiffany.com/jewelry/new-jewelry/",
+    "observed": "The listing is marked New and shows $250."
+  },
+  "officialExactProductPage": {
+    "url": "https://www.tiffany.com/jewelry/necklaces-pendants/return-to-tiffany-sterling-silver-necklaces-pendants-1154188192.html",
+    "observed": {
+      "priceUSD": 250,
+      "material": "Sterling silver",
+      "chain": "adjustable 16–18 in",
+      "tag": "mini, 0.5 in long",
+      "skuValues": [
+        "74114016",
+        "77691081"
+      ],
+      "availability": "In Stock at review time"
+    }
+  },
+  "officialImage": {
+    "url": "https://media.tiffany.com/is/image/tco/77691065_PDT_MAIN1X1-1?fmt=webp&hei=2000&wid=2000",
+    "localPath": "assets/img/products/necklace-tiffany-return-mini-heart-tag-sterling-silver-1154188192.webp",
+    "sha256": "cab271b30a0704b68f75f812e99abfe8dce617aed07f5679192111a83f08123d",
+    "dimensions": [
+      2000,
+      2000
+    ],
+    "observed": "Official front product image showing the mini heart tag on chain."
+  },
+  "method": "Official Tiffany U.S. pages and official media asset; static page review and direct image retrieval. Availability is point-in-time. No launch date inferred from the New label.",
+  "limitations": [
+    "The product page lists two SKU values without mapping them to a selected option; both are recorded verbatim.",
+    "The image is brand-owned product photography. The website records attribution and does not infer a reuse license."
+  ]
+}
