@@ -1,0 +1,165 @@
+{
+  "commit": "a4cd196bb11160379d308735ff7f573108a68cc3",
+  "checkedAt": "2026-12-15",
+  "method": "HTTPS GET each changed tracked path and compare exact bytes/SHA-256 with pushed commit",
+  "totalFiles": 22,
+  "verifiedFiles": 22,
+  "passed": true,
+  "failures": [],
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 51354,
+      "sha256": "309581a4a6d1ce08d4693f7fc156c9c1ea2cdf221554a3527fb6d3dd078ea4b0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/hublot.html",
+      "status": 200,
+      "bytes": 14675,
+      "sha256": "0a15eb6167c17dd7b8af7d239baff0228930a5452f5443f7af6566dbf1786fce",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/watches.html",
+      "status": 200,
+      "bytes": 17497,
+      "sha256": "b93295f314dfe486961dda918c56a359ad9d0ad93342f18cdf367eecff606e66",
+      "exactByteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 88063,
+      "sha256": "0d7a500cb2af9c52e9c1fcbba5e59b12249eb71b083b828e7eeeefbac393cf67",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-santos-medium-wssa0029.html",
+      "status": 200,
+      "bytes": 17818,
+      "sha256": "1de4c2d66a346ec8c8f0b432cb6f0aaf734ba952cf4a92dcd933551af0e27a58",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-tank-must-small-wsta0135.html",
+      "status": 200,
+      "bytes": 17854,
+      "sha256": "e931ddd0fdd758cc1424963a3b39571b2b44d92dfe4fcbf6d9fcc5d1ebde15ae",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-cape-cod-41-etoupe-w044350ww00.html",
+      "status": 200,
+      "bytes": 17771,
+      "sha256": "7fd88848b0f701684458a1876412393e9e183b47971a62a98644dd51f4f3412b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-heure-h-medium-etoupe-w404223ww00.html",
+      "status": 200,
+      "bytes": 17704,
+      "sha256": "30c18ebb5d17bdbe94fdcd8db326c8d54d1d375ac337376afe0802e9fea842ef",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hublot-tributo-white-gold-38-262-wx-6870-rx-mdm.html",
+      "status": 200,
+      "bytes": 18197,
+      "sha256": "819317dc8aeec52c863c251314175acee5a905c05eaa6b019e6645547e4fa892",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/frontend-code-validation.json",
+      "status": 200,
+      "bytes": 11141,
+      "sha256": "f0ea6675f5f0bb4603587df4cd5d2eb2ed9b226973091a5faf915ed2cc5804bb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/product-sources.json",
+      "status": 200,
+      "bytes": 42960,
+      "sha256": "f263823510f008c50f4868546086ca06c08357d8bb1f9fcc9ed83b7c8051d6da",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/content.json",
+      "status": 200,
+      "bytes": 940841,
+      "sha256": "dd63bacc88a6f105400d4bd426daea904b5fe5401e22121f4cdd33be41b34404",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/hublot-tributo-white-gold-2026-12-15-evidence.json",
+      "status": 200,
+      "bytes": 2065,
+      "sha256": "e9a03764ed1eed656aff4f5ef239aa4bfc8cb28ff4a1e4c708de711fb50f6683",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/watches-fragrance.json",
+      "status": 200,
+      "bytes": 30926,
+      "sha256": "b648482fbe8dec8e4fe40e857654c99be79ead64b9b2b094524b0fd586837de4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/hublot.html",
+      "status": 200,
+      "bytes": 14360,
+      "sha256": "7e7c991ee382b9bd478d614fbc2bcd33bff532394d54e96178bf7e58803aaac0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/watches.html",
+      "status": 200,
+      "bytes": 17285,
+      "sha256": "8979e98ff079d3e5d3d803393ab3086104fb6ad5aa8ccad4eb58b449869017f0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/index.html",
+      "status": 200,
+      "bytes": 87015,
+      "sha256": "960a8e6cf63a262aa8893e6f5ca18ea605cdca9ea218234b572cfe8437c4fcbc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-santos-medium-wssa0029.html",
+      "status": 200,
+      "bytes": 17484,
+      "sha256": "795c8456bd9e1a58cdbdea87941c1dc6dedee9aeb06ead0272984033bf5e3aa1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-tank-must-small-wsta0135.html",
+      "status": 200,
+      "bytes": 17618,
+      "sha256": "ce3286128ded74cb74c2e577a650ac71600fc8a7319a13992fbb1a760adb400d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-cape-cod-41-etoupe-w044350ww00.html",
+      "status": 200,
+      "bytes": 17461,
+      "sha256": "851663a39b38bdc594e1fba1dc15f2aad65f7d71ad73291e856735139f2cc6f2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-heure-h-medium-etoupe-w404223ww00.html",
+      "status": 200,
+      "bytes": 17575,
+      "sha256": "5ccb76332e6bd969b1a14324a7db8e72152612678919ee52ccd88041d3b685c6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hublot-tributo-white-gold-38-262-wx-6870-rx-mdm.html",
+      "status": 200,
+      "bytes": 17733,
+      "sha256": "003baa3a69649409c07c66020cda2f9332aaf8a76694735027a1baf700a73460",
+      "exactByteMatch": true
+    }
+  ]
+}

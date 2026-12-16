@@ -1,0 +1,71 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-15",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-15T16:56:38.484Z",
+  "focus": "watches",
+  "update": {
+    "productId": "hublot-tributo-white-gold-38-262-wx-6870-rx-mdm",
+    "reference": "262.WX.6870.RX.MDM",
+    "name": "Classic Fusion Tributo White Gold, 38 mm",
+    "currentUSD": 30900,
+    "priceStatus": "official-snapshot",
+    "priceBasis": "Official U.S. listed-price reference, before tax; exact page lists it in Novelties. Not a checkout or inventory guarantee.",
+    "source": "https://www.hublot.com/en-us/watches/classic-fusion/classic-fusion-tributo-white-gold-38-mm",
+    "evidence": "tools/research/hublot-tributo-white-gold-2026-12-15-evidence.json",
+    "finding": "Official U.S. product page rechecked; price remains US$30,900. Updated only the checked date and evidence note."
+  },
+  "sourceReview": {
+    "reviewedClientDate": "2026-12-15",
+    "observations": [
+      "Hublot exact model page identifies 38 mm polished 18K white-gold case, black dial and HUB1711 self-winding movement; its Novelties section lists the exact reference at USD 30,900. The main price selector remains a template, so no checkout/stock claim is made.",
+      "Rolex official 2026 new-model list and exact Oyster Perpetual 41 reference 134303 confirm 41 mm Oystersteel and yellow gold, slate dial, New model, and U.S. list price USD 9,650. No popularity or scarcity inference is made.",
+      "The current watch Style Edit already has five items, its configured cap. No product or yearbook slot was changed based solely on a New model badge."
+    ],
+    "yearbookPreservation": "No 2026 watch popularity/limited selection was introduced. Existing 2022–2026 bags, necklaces, and jewelry yearbooks and all evidence cutoffs are unchanged."
+  },
+  "preservation": {
+    "preExistingItemsUnchangedExceptVerifiedHublotReview": 74,
+    "reviewedExistingItems": 1,
+    "newProducts": 0,
+    "yearbookEntries": 90,
+    "brands": 44,
+    "allHistoricalYearbooksAndCutoffsUnchanged": true,
+    "userPromptFileRemainsUntracked": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 484,
+    "brands": 44,
+    "searchableItems": 166,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "Python regression tests, JavaScript VM behavior and syntax, localization contract, static references/assets/source checks, and exact reproducible build."
+  },
+  "targetedVerification": {
+    "officialHublotExactReferenceAndUSDPrice": "passed",
+    "HublotPriceUnchangedAtUS$30,900": "passed",
+    "roleX2026ModelAndUSDPriceObservedWithoutScarcityInference": "passed",
+    "englishProductPageAndChinesePair": "passed",
+    "yearbookCountsAndCutoffsUnchanged": "passed"
+  },
+  "sourceImageCheck": {
+    "downloaded": 0,
+    "browserTabsOpened": 0,
+    "note": "No image change was found or made in the focus category; existing product media and image review dates were left untouched."
+  },
+  "contentCommit": "a4cd196bb11160379d308735ff7f573108a68cc3",
+  "pagesWorkflow": "No GitHub Actions run was returned for the push; live GitHub Pages files were verified directly.",
+  "pagesBuild": "All 22 changed paths returned HTTP 200 and matched bytes from the pushed content commit.",
+  "publicVerification": {
+    "commit": "a4cd196bb11160379d308735ff7f573108a68cc3",
+    "passed": true,
+    "verifiedFiles": 22,
+    "totalFiles": 22,
+    "method": "HTTPS GET plus SHA-256 and byte-for-byte comparison",
+    "evidence": "reports/public-verification-2026-12-15.json"
+  },
+  "publicationStatus": "Content commit pushed to main; all 22 changed paths were verified exactly on live GitHub Pages. Full-project ZIP and external acceptance sidecar are generated from the final receipt commit."
+}
