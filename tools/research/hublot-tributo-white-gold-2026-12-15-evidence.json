@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-15",
+  "focus": "watches",
+  "sources": [
+    {
+      "url": "https://www.hublot.com/en-us/watches/classic-fusion/classic-fusion-tributo-white-gold-38-mm",
+      "role": "Exact U.S. product page; reference 262.WX.6870.RX.MDM",
+      "observed": "Current page identifies Tributo White Gold, 38 mm, 18K white gold case, black dial and HUB1711 self-winding movement. Its Novelties section lists the exact model at USD 30,900. The main price selector is an unexpanded template, so this is treated as an official displayed-price snapshot rather than a checkout quote."
+    },
+    {
+      "url": "https://www.rolex.com/en-us/watches/new-watches/all-models",
+      "role": "Official U.S. 2026 model release index",
+      "observed": "Current 2026 new-model list includes multiple Oyster Perpetual, Datejust and Yacht-Master II configurations with U.S. prices. A New model badge is not treated as popularity, scarcity, or proof of a capped edition. No annual watchbook or selection count is changed."
+    },
+    {
+      "url": "https://www.rolex.com/en-us/watches/oyster-perpetual/m134303-0001",
+      "role": "Official Rolex 2026 model page; reference 134303",
+      "observed": "Oyster Perpetual 41, 41 mm, Oystersteel and yellow gold, slate dial, new model; official U.S. price is USD 9,650. The 2026 Style Edit already has five products, the policy limit, so this candidate is not appended without a slot. It is not assigned a popularity or limited-edition label."
+    }
+  ],
+  "preservation": [
+    "Existing Hublot price value and product details are unchanged; only verified review date and evidence note are updated.",
+    "No watch yearbook criteria or historical yearbook data exists to change; annual entries and cutoffs for bags, necklaces and jewelry remain untouched.",
+    "The untracked user prompt remains untouched."
+  ],
+  "method": "Static web retrieval of official brand pages and official product copy; no browser tabs opened. Rolex 2026 new collection reviewed for future curation, with no popularity/scarcity inference."
+}

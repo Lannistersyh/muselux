@@ -389,8 +389,8 @@
       ],
       "priceUSD": 30900,
       "priceStatus": "official-snapshot",
-      "priceEvidence": "Official Hublot U.S. listing identifies the white-gold 38 mm model at USD 30,900; its technical page identifies reference 262.WX.6870.RX.MDM.",
-      "sourceSnapshotNote": "Official U.S. page retrieval reviewed 2026-10-23. The indexed result reported crawled two days earlier and showed USD 30,900 before U.S. tax. The current text extraction exposes the amount in its named Novelties link, while the main selector is a template. Direct static origin access returned HTTP 403; no checkout or stock confirmation is claimed.",
+      "priceEvidence": "On 15 December 2026, the official Hublot U.S. page for reference 262.WX.6870.RX.MDM still identified the 38 mm white-gold model at USD 30,900 in its Novelties section. The page technical details confirm 18K white gold, black dial and HUB1711 self-winding movement. The main price selector remains an unexpanded template; no checkout or inventory claim is made.",
+      "sourceSnapshotNote": "Official Hublot U.S. page reviewed 2026-12-15; page reader reported crawled the same day and showed the exact model in its Novelties list at USD 30,900. No checkout or stock confirmation.",
       "source": "https://www.hublot.com/en-us/watches/classic-fusion/classic-fusion-tributo-white-gold-38-mm",
       "image": "assets/img/products/watches-hublot-tributo-white-gold-38.jpg",
       "imageWidth": 1200,
@@ -405,7 +405,7 @@
       "born": 2026,
       "designer": "Hublot; inspired by Carlo Crocco’s 1980 design",
       "priceLabel": "Official U.S. listed-price reference, before tax; snapshot rather than checkout quote",
-      "checkedAt": "2026-10-23",
+      "checkedAt": "2026-12-15",
       "imageSource": "https://images.prismic.io/lvmh-com/H03Rh9QHJtGyKUSg_ClassicFusionTributo-SL-03-262.VX.1130.RX.MDM-262.WX.6870.RX.MDM-4x5.jpg?auto=format%2Ccompress&fit=max&w=1200",
       "imageCredit": "© Hublot / LVMH; white-gold reference on the left, yellow-gold companion on the right",
       "imageRightsNote": "Unaltered official Hublot photograph published by LVMH. Copyright remains with the rights holder; public access and attribution do not establish an open reuse licence.",
@@ -430,5 +430,13 @@
     "These are retail references before tax, not checkout quotes, inventory guarantees or resale estimates. Perfume impressions and styling are editorial suggestions; no wear-time, durability or accuracy tests were performed.",
     "Public availability of an image does not establish a reuse license. Rights-holder attribution and the absence of an identified open license are recorded for every product; no permission to redistribute is asserted.",
     "Browser tabs opened: 0. No CDP, Playwright or CUA was used."
+  ],
+  "updates": [
+    {
+      "id": "hublot-tributo-white-gold-38-262-wx-6870-rx-mdm",
+      "checkedAt": "2026-12-15",
+      "evidence": "hublot-tributo-white-gold-2026-12-15-evidence.json",
+      "update": "Rechecked the exact official U.S. model page and its matching Novelties entry; USD 30,900 remains the displayed before-tax price. Updated only the checked date and evidence; model and price are unchanged."
+    }
   ]
 }
