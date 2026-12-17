@@ -214,7 +214,8 @@ async function run() {
     const product = catalog.find(item => item.id === entry.product);
     const brand = content.brands.find(brand => brand.id === product.brand);
     site = await fixture('search.html', 'file:///tmp/muselux/search.html?cat=fragrance&type=item&q=' + encodeURIComponent(brand.nameZh));
-    check(site.get('#search-count').textContent.endsWith('1 results'), 'Fragrance house finds its representative offline: ' + brand.name);
+    const houseProducts = catalog.filter(item => item.category === 'fragrance' && item.brand === brand.id);
+    check(site.get('#search-count').textContent.endsWith(`${houseProducts.length} results`), 'Fragrance house search returns every fragrance in its house offline: ' + brand.name);
     check(site.get('#search-results').innerHTML.includes(product.id + '.html'), 'Search links to the selected bottle: ' + brand.name);
   }
 

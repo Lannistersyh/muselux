@@ -127,6 +127,27 @@
           "hash": "d15dfaa98f7910e7c83dfa2db4376e72c751111328853030cf973d78006a0aef"
         }
       ]
+    },
+    {
+      "id": "byredo-havana-tonka-extract-70ml-0065207005",
+      "reference": "0065207005",
+      "images": [
+        {
+          "path": "assets/img/views/fragrance-byredo-havana-tonka-extract-70ml-0065207005-alt.jpg",
+          "source": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_26_70ml_havanatonka_asset03_0296.jpg",
+          "pageSource": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
+          "credit": "© Byredo, official product imagery",
+          "alt": "Havana Tonka Perfume Extract, 70 ml — close three-quarter detail of the gold-tone cap, glass neck and amber liquid",
+          "viewLabel": "Cap and bottle detail",
+          "width": 2800,
+          "height": 2800,
+          "checkedAt": "2026-12-16",
+          "evidence": "Distinct second image in the official gallery for exact SKU 0065207005. Downloaded from the direct official media URL, decoded and visually checked beside the main bottle photograph; it shows a separate close three-quarter composition rather than a crop or mirrored duplicate.",
+          "sourceHash": "5e9a26e68d9a7af1553b7647724595312893bad0703b963f49cea87cc8ade9bb",
+          "hash": "5e9a26e68d9a7af1553b7647724595312893bad0703b963f49cea87cc8ade9bb",
+          "originalSha256": "5e9a26e68d9a7af1553b7647724595312893bad0703b963f49cea87cc8ade9bb"
+        }
+      ]
     }
   ]
 }

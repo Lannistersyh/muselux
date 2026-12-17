@@ -243,11 +243,11 @@ class MaintenanceTests(unittest.TestCase):
         self.run_merge(style,root)
         merged=json.loads((root/'tools/content.json').read_text())
         self.assertEqual({x['id'] for x in original['items']},{x['id'] for x in merged['items']})
-        self.assertEqual(sum(x.get('styleEdit',False) and x['category']=='fragrance' for x in merged['items']),9)
+        self.assertEqual(sum(x.get('styleEdit',False) and x['category']=='fragrance' for x in merged['items']),10)
         def overflow(data):
-            clone=copy.deepcopy(data['products'][0]);clone['id']='tenth-fragrance';data['products'].append(clone)
+            clone=copy.deepcopy(data['products'][0]);clone['id']='eleventh-fragrance';data['products'].append(clone)
         self.research(root,'perfumery-products.json',overflow)
-        with self.assertRaisesRegex(AssertionError,'up to nine'):self.run_merge(style,root)
+        with self.assertRaisesRegex(AssertionError,'up to ten'):self.run_merge(style,root)
 
     def test_perfumery_selection_rejects_duplicate_houses_and_wrong_category(self):
         root=self.fixture()

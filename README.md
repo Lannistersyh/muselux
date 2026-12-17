@@ -178,6 +178,8 @@ reports/        验收记录、页面清单、商品来源清单和预览截图
 
 2026-12-15 核对手表官方目录与商品页后，刷新 Hublot Classic Fusion Tributo White Gold 38 mm（262.WX.6870.RX.MDM）的美国官方参考价复核：仍为 **US$30,900**，税费及库存以品牌确认为准。未改款式与图片。Rolex 2026 新品页列出多款新型号及美元标价；“New model”不等于热门排名或限量，且手表栏目已有五款达到现有上限，因此未新增产品或改动年鉴。通过25项维护回归、150项前端断言、7项本地化契约、484页静态验证和两次可复现构建。验收见 `reports/maintenance-2026-12-15.json`。
 
+2026-12-16 新增 Byredo Havana Tonka Perfume Extract，70 ml，型号 `0065207005`。Byredo 美国商品页列出香水精粹、Night Veils 系列、**US$465** 并返回有货状态；页面未说明精确上市年份或调香师，因此不作推断。保存并检查两张不同构图的品牌原图，中文详情另行翻译；香氛栏上限由 9 调至 10，未替换任何原有款式。年鉴选择与 2026-10-19 证据截止日未变。整站默认英文的中英文静态页面与语言切换已覆盖 243 组页面：包袋、单品、品牌、年鉴与文章均可切换，中文页面位于 `/zh/`。通过25项维护回归、150项前端断言、7项本地化契约、486页静态验证及两次可复现构建。来源与验收见 `tools/research/byredo-havana-tonka-2026-12-16-evidence.json` 和 `reports/maintenance-2026-12-16.json`。
+
 2026-12-14 新增 Bulgari B.zero1 Gold & Steel Ring 四环戒指，编号 AN860830。宝格丽美国珠宝与 B.zero1 列表将该型号标为 New，显示 **US$2,060（税前）**；官方单品说明为 18K 黄金与精钢，并提示钢材并非完全无镍。加入官方独立商品图与上手照片；不推断首发日期、库存或限量，也不改年度入选与证据截止日。通过25项维护回归、150项前端断言、7项本地化契约、484页静态验证及两次可复现构建。验收见 `reports/maintenance-2026-12-14.json`。
 
 2026-12-13 新增 Tiffany & Co. Return to Tiffany® Mini Heart Tag Pendant 纯银项链。Tiffany 美国官网新品目录标为 New，具体商品页显示 **US$250**、16–18 英寸可调节链、0.5 英寸迷你吊牌；保留页面同时列出的两个 SKU，不擅自指定哪一个对应图中变体。添加官方商品图与上身视角，品牌图鉴、2022–2025 档案和 2026 年四款热门／两款限定选择不变。通过25项维护回归、150项前端断言、7项本地化契约、482页静态验证和两次可复现构建；GitHub Pages 上495个受影响公开文件逐字节匹配内容提交。验收见 `reports/maintenance-2026-12-13.json` 与 `reports/public-verification-2026-12-13.json`。
@@ -190,7 +192,7 @@ reports/        验收记录、页面清单、商品来源清单和预览截图
 
 包袋新增七款维护于 `tools/research/bag-edit-expansion.json`，第二视角在 `product-views-bag-edit.json`，原始尺寸、下载摘要、转换和价格证据在 `bag-edit-expansion-evidence.json`。这组是当前Style Edit选品，与同型号的历史年鉴记录分开维护；不得为更新现价而改写历史报价或年度截止日。包袋上限12；项链与香氛上限9，首饰上限8，其余品类沿用现有边界。
 
-香氛品牌选品与栏目文案维护于 `tools/perfumery.json`，五款活跃商品源为 `tools/research/perfumery-products.json`，品牌源为 `brand-expansion-g.json`，图库源为 `product-views-perfumery.json`，原始图片摘要与来源记录见 `perfumery-evidence.json`。新增香氛仍属于 `fragrance`，不建立第七品类；香水总上限 9，栏目每期 3–5 家。Baccarat 通过 `collaboratorBrands` 关联，当前常规 EDP 不引用早期编号版本的限量身份。
+香氛品牌选品与栏目文案维护于 `tools/perfumery.json`，商品源为 `tools/research/perfumery-products.json`，品牌源为 `brand-expansion-g.json`，图库源为 `product-views-perfumery.json`，原始图片摘要与来源记录见 `perfumery-evidence.json`。新增香氛仍属于 `fragrance`，不建立第七品类；香水总上限 10，栏目每期 3–5 家。Baccarat 通过 `collaboratorBrands` 关联，当前常规 EDP 不引用早期编号版本的限量身份。
 
 Chrome Hearts 活跃商品源为 `tools/research/chrome-hearts-products.json`，图库源为 `tools/research/product-views-chrome-hearts.json`；另两份 `chrome-hearts-necklaces.json` / `chrome-hearts-jewelry.json` 保留原始分组研究与导出记录，不直接用于日常合并。转售记录须包含 `sellerName`、`itemCondition`、`listingReference`、`priceAsOf`、`availabilityEn`，采用 `priceStatus: resale-ask`；商家挂牌编号不能写成制造商 SKU。`tools/style_policy.py` 统一价格类型与扩展数量范围，卡片、详情与搜索均保留转售口径。
 

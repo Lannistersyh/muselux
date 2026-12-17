@@ -1,0 +1,70 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-16",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-17T04:03:36.515Z",
+  "focus": "fragrance",
+  "update": {
+    "productId": "byredo-havana-tonka-extract-70ml-0065207005",
+    "reference": "0065207005",
+    "name": "Havana Tonka Perfume Extract, 70 ml",
+    "currentUSD": 465,
+    "priceStatus": "live",
+    "priceBasis": "Official U.S. product page and structured offer, before tax; page showed in-stock status and Add to cart at retrieval.",
+    "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
+    "evidence": "tools/research/byredo-havana-tonka-2026-12-16-evidence.json",
+    "finding": "Added exact 70 ml perfume extract at USD 465. Exact launch year and perfumer are not stated and were left unspecified. Downloaded and visually checked the main bottle photograph plus a distinct official cap/detail photograph."
+  },
+  "sourceReview": {
+    "reviewedClientDate": "2026-12-16",
+    "observations": [
+      "Byredo U.S. exact SKU page shows Havana Tonka, 70 ml perfume extract, Night Veils, USD 465 and an in-stock structured offer. Brand note list includes bergamot, rum, pink peppercorn, crème brûlée, tobacco leaves, violet, cashmere woods, white suede, skin musks, roasted tonka absolute, patchouli and benzoin resinoid.",
+      "No exact release date or perfumer is given on the product page; no year or perfumer was inferred.",
+      "Two official Byredo source photographs were downloaded at 2800 × 2800, visually inspected and separately referenced on the product detail."
+    ]
+  },
+  "preservation": {
+    "preExistingItemsUnchangedExceptVerifiedUpdate": true,
+    "changedExistingItems": [],
+    "newProducts": [
+      "byredo-havana-tonka-extract-70ml-0065207005"
+    ],
+    "yearbookEntries": 90,
+    "allHistoricalYearbooksAndCutoffsUnchanged": true,
+    "fragranceStyleEditCount": 10,
+    "fragranceStyleEditCap": 10,
+    "brands": 44,
+    "userPromptFileRemainsUntracked": true
+  },
+  "localization": {
+    "defaultLocale": "English",
+    "switch": "Static EN/ZH links on site pages",
+    "englishPages": 243,
+    "chinesePages": 243,
+    "coverage": [
+      "category pages",
+      "individual product pages",
+      "brand profiles",
+      "annual archives",
+      "journal articles"
+    ],
+    "chinesePathPrefix": "/zh/"
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: regression suite, actual frontend JavaScript in Node VM, localization contracts, static links/assets/source checks, and reproducible generation."
+  },
+  "publication": {
+    "status": "pending",
+    "contentCommit": null,
+    "pagesBuildStatus": "pending",
+    "publicFilesChecked": 0
+  }
+}

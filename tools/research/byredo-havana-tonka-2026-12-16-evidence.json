@@ -1,0 +1,53 @@
+{
+  "productId": "byredo-havana-tonka-extract-70ml-0065207005",
+  "capturedAt": "2026-12-16",
+  "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
+  "sourceTitle": "Havana Tonka Night Veils Perfume Extract, 70 ml",
+  "brand": "Byredo",
+  "sku": "0065207005",
+  "factsVerified": {
+    "size": "70 ml",
+    "concentration": "Perfume extract / extrait de parfum",
+    "usPriceUSD": 465,
+    "availability": "In stock per official structured offer; visible Add to cart action",
+    "collection": "Night Veils",
+    "notes": [
+      "bergamot",
+      "rum",
+      "pink peppercorn",
+      "crème brûlée",
+      "tobacco leaves",
+      "violet",
+      "cashmere woods",
+      "white suede",
+      "skin musks",
+      "roasted tonka absolute",
+      "patchouli",
+      "benzoin resinoid"
+    ],
+    "exactLaunchDate": "Not stated on page",
+    "perfumer": "Not stated on page"
+  },
+  "officialImageSources": [
+    "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_26_70ml_rewamp_havanatonka_asset01_0070.jpg",
+    "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_26_70ml_havanatonka_asset03_0296.jpg"
+  ],
+  "imageSHA256": [
+    "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
+    "5e9a26e68d9a7af1553b7647724595312893bad0703b963f49cea87cc8ade9bb"
+  ],
+  "imageDimensions": [
+    {
+      "width": 2800,
+      "height": 2800
+    },
+    {
+      "width": 2800,
+      "height": 2800
+    }
+  ],
+  "limitations": [
+    "The official page identifies the product as a perfume extract in the Night Veils collection but does not state its exact launch date or perfumer.",
+    "The listed notes are the brand’s scent description, not a complete formula; wear time and projection were not independently tested."
+  ]
+}

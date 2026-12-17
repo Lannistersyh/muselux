@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-27",
+  "checkedAt": "2026-12-16",
   "products": [
     {
       "id": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
@@ -245,14 +245,72 @@
       "editorialNote": "Original editorial introduction and styling suggestion; no product testing is implied.",
       "introWordCount": 82,
       "stylingWordCount": 31
+    },
+    {
+      "id": "byredo-havana-tonka-extract-70ml-0065207005",
+      "brand": "byredo",
+      "category": "fragrance",
+      "name": "Havana Tonka Perfume Extract, 70 ml",
+      "nameZh": "Byredo Havana Tonka 香水精粹70毫升",
+      "reference": "0065207005",
+      "color": "Amber fragrance in a clear glass bottle with a gold-tone cap",
+      "sizes": [
+        "70 ml"
+      ],
+      "materials": [
+        "Perfume extract",
+        "Bergamot, rum, pink peppercorn and crème brûlée notes",
+        "Tobacco leaves, violet, cashmere woods and white suede notes",
+        "Skin musks, roasted tonka absolute, patchouli and benzoin resinoid notes"
+      ],
+      "priceUSD": 465,
+      "priceStatus": "live",
+      "priceEvidence": "The official U.S. Byredo product page returned the exact SKU 0065207005, identifies Havana Tonka as a 70 ml perfume extract, and exposes an in-stock USD offer at $465 in product structured data. The visible U.S. page provides an Add to cart action. Retrieved 16 December 2026.",
+      "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
+      "introEn": "Havana Tonka brings Byredo’s Night Veils collection into a warm, concentrated register. The brand frames it as an extrait, opening with bergamot, rum, pink peppercorn and crème brûlée before moving through tobacco leaves, violet, cashmere woods and white suede. Roasted tonka absolute, skin musks, patchouli and benzoin resinoid shape the base. Its amber liquid and polished gold-tone cap give the clear 70 ml bottle a quiet richness; the exact reference is a high-concentration format rather than an Eau de Parfum. Try it on skin first, since the official note list describes the composition but not how it wears on an individual.",
+      "featuresEn": [
+        "70 ml perfume extract; official reference 0065207005.",
+        "Top notes: bergamot, rum, pink peppercorn and crème brûlée.",
+        "Heart and base notes include tobacco leaves, violet, cashmere woods, white suede, skin musks, roasted tonka absolute, patchouli and benzoin resinoid."
+      ],
+      "stylingEn": "Sample on skin before choosing a full bottle, then give the composition time to develop. Its rum, tobacco and roasted-tonka references suit cooler evenings and textured layers; use a light hand and let the scent settle before adding other fragrance.",
+      "born": "Current Night Veils collection; exact launch date not stated on the cited product page",
+      "designer": "Byredo; the cited U.S. product page does not name a perfumer",
+      "productLimitations": [
+        "The official page identifies the product as a perfume extract in the Night Veils collection but does not state its exact launch date or perfumer.",
+        "The listed notes are the brand’s scent description, not a complete formula; wear time and projection were not independently tested."
+      ],
+      "image": "assets/img/products/fragrance-byredo-havana-tonka-extract-70ml-0065207005.jpg",
+      "imageWidth": 2800,
+      "imageHeight": 2800,
+      "imageSource": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_26_70ml_rewamp_havanatonka_asset01_0070.jpg",
+      "imageCredit": "© Byredo, official product imagery",
+      "imageRightsNote": "Official product photographs from the brand’s public U.S. product page. No open reuse license or redistribution grant was identified; copyright remains with the rights holder.",
+      "imageMime": "image/jpeg",
+      "imageSha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
+      "imageOriginalSha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
+      "priceLabel": "U.S. retail reference, before tax",
+      "checkedAt": "2026-12-16",
+      "editorialNote": "Original editorial introduction and styling suggestion; no product testing is implied.",
+      "introWordCount": 101,
+      "stylingWordCount": 40
     }
   ],
   "categoryNotes": {
-    "fragrance": "Nine considered fragrances: designer signatures and five fragrance houses, with exact concentrations, sizes and dated U.S. references."
+    "fragrance": "A considered selection pairs designer signatures with specialist fragrance houses, with exact concentrations, sizes and dated U.S. references."
   },
   "verificationLimitations": [
     "The five-house column is an editorial starting point, not a sales ranking.",
     "MFK and Jo Malone prices use qualified official U.S. page reader snapshots; blocked direct pages do not imply discontinued products.",
-    "Baccarat is indexed as a historical creative partner, not as a sixth fragrance house in this column."
+    "Baccarat is indexed as a historical creative partner, not as a sixth fragrance house in this column.",
+    "Byredo Havana Tonka is presented as perfume extract; the official U.S. product page does not publish its exact launch date or perfumer. No release year is inferred from the Night Veils collection."
+  ],
+  "updates": [
+    {
+      "id": "byredo-havana-tonka-extract-70ml-0065207005",
+      "checkedAt": "2026-12-16",
+      "evidence": "byredo-havana-tonka-2026-12-16-evidence.json",
+      "update": "Added the exact 70 ml Byredo Havana Tonka Perfume Extract from its official U.S. product page at USD 465; the page identifies it as in stock. Captured and checked two distinct official gallery photographs."
+    }
   ]
 }
