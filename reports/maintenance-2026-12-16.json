@@ -62,9 +62,12 @@
     "method": "python3 tools/check_site.py: regression suite, actual frontend JavaScript in Node VM, localization contracts, static links/assets/source checks, and reproducible generation."
   },
   "publication": {
-    "status": "pending",
-    "contentCommit": null,
-    "pagesBuildStatus": "pending",
-    "publicFilesChecked": 0
+    "status": "built-and-byte-verified",
+    "contentCommit": "4a39230bfcb659fcb896fcdf810af1e2c9ada7d8",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/49973826137",
+    "publicFilesChecked": 506,
+    "publicFilesMatching": 506,
+    "publicVerificationReport": "reports/public-verification-2026-12-16.json"
   }
 }
