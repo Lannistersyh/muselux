@@ -107,11 +107,11 @@
     "fragrance": 10
   },
   "currency": "USD",
-  "coreSnapshotPrices": 16,
+  "coreSnapshotPrices": 15,
   "coreResaleAsks": 6,
   "unlistedAnnualPrices": 0,
   "svgAssets": 42,
-  "runtimeJavaScriptBytes": 57742,
+  "runtimeJavaScriptBytes": 57738,
   "articleChineseCharacters": {
     "mag-01": 972,
     "mag-02": 915,

@@ -23,10 +23,10 @@
         "Pale gold-finish metal charms"
       ],
       "priceUSD": 6200,
-      "priceLabel": "U.S. retail reference, before tax; official page snapshot",
-      "checkedAt": "2026-10-19",
-      "priceEvidence": "The exact U.S. product page, retrieved through the web page reader and labeled crawled today, displayed $6,200.00 beside reference M0618ONGE_M900.",
-      "priceStatus": "official-snapshot",
+      "priceLabel": "U.S. retail reference, before tax",
+      "checkedAt": "2026-12-17",
+      "priceEvidence": "The exact official Dior U.S. product page was directly retrieved on 17 December 2026. It identifies reference M0618ONGE_M900, black Cannage lambskin, and displays $6,200.00 with an Add to cart action. The price remains USD 6,200; inventory and checkout terms are not guaranteed.",
+      "priceStatus": "live",
       "source": "https://www.dior.com/en_us/fashion/products/M0618ONGE_M900",
       "image": "assets/img/products/bags-dior-lady-dior-small-black.jpg",
       "imageSource": "https://assets.christiandior.com/is/image/diorprod/M0618ONGEM900_E01?%24r4x5_default%24=&bfc=on&crop=479%2C510%2C1003%2C1298&hei=2000&qlt=80&scale=0.7&wid=1600",
@@ -44,10 +44,9 @@
       "born": "Contemporary collection",
       "designer": "House design studio",
       "verificationLimitations": [
-        "Price and specifications were read from the official page through the web page reader; the local HTML request returned an access screen.",
-        "The displayed retail reference is not a stock or checkout guarantee."
+        "The displayed U.S. retail reference is not a final checkout total or an inventory guarantee."
       ],
-      "sourceSnapshotNote": "Official product-page reader labeled the source snapshot crawled today when checked on 2026-10-19. Direct local HTML access was restricted; the price was not verified at checkout."
+      "sourceSnapshotNote": ""
     },
     {
       "id": "gucci-jackie-small-black-gg-us",
@@ -532,5 +531,13 @@
     "Official brand photographs remain copyrighted. Credits and source links are retained; no stock-photo, Creative Commons or other reproduction license is claimed.",
     "Louis Vuitton candidates were not included because their observed product-image URLs returned access screens in the local request. No retries or browser escalation were used.",
     "Browser tabs opened for this subtask: 0."
+  ],
+  "updates": [
+    {
+      "id": "dior-small-lady-dior-black-us",
+      "checkedAt": "2026-12-17",
+      "evidence": "dior-lady-dior-small-2026-12-17-evidence.json",
+      "update": "Rechecked exact Dior U.S. product page directly. Reference M0618ONGE_M900 remains USD 6,200; the page displays Add to cart. Updated the review date and live-page evidence only; the price and product photography are unchanged."
+    }
   ]
 }

@@ -273,3 +273,5 @@ git push origin main
 ```
 
 `tools/` 是内容维护源码，GitHub Pages 不执行 Python。网页与数据已生成，访问者只需打开链接。
+
+2026-12-17 复核 Dior Small Lady Dior Bag 黑色 Cannage 羊皮款（型号 `M0618ONGE_M900`）：直接读取美国官网精确商品页，显示 **US$6,200** 与 Add to cart 操作，规格及价格与此前记录相同。仅刷新该款复核日期和来源依据，标为当前页面价格；这不代表结账总额或库存承诺，图片与年鉴未改。证据见 `tools/research/dior-lady-dior-small-2026-12-17-evidence.json`。整站 486 页校验及两次构建一致性通过；验收见 `reports/maintenance-2026-12-17.json`。

@@ -1,0 +1,41 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-17",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-18T07:26:17.041Z",
+  "focus": "bags",
+  "update": {
+    "productId": "dior-small-lady-dior-black-us",
+    "reference": "M0618ONGE_M900",
+    "name": "Small Lady Dior Bag — Black Cannage Lambskin",
+    "currentUSD": 6200,
+    "priceStatus": "live",
+    "source": "https://www.dior.com/en_us/fashion/products/M0618ONGE_M900",
+    "evidence": "tools/research/dior-lady-dior-small-2026-12-17-evidence.json",
+    "finding": "Exact Dior U.S. product page was directly read. It shows reference, lambskin, $6,200, and Add to cart. Price is unchanged; only review date and evidence status were refreshed."
+  },
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbookEntriesChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "pending",
+    "contentCommit": null,
+    "pagesBuildStatus": "pending",
+    "publicFilesChecked": 0
+  }
+}
