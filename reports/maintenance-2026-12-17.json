@@ -33,9 +33,12 @@
     "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
   },
   "publication": {
-    "status": "pending",
-    "contentCommit": null,
-    "pagesBuildStatus": "pending",
-    "publicFilesChecked": 0
+    "status": "built-and-byte-verified",
+    "contentCommit": "1779021ff913b817a94a43c465b4914ad03f459a",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/50248476702",
+    "publicFilesChecked": 495,
+    "publicFilesMatching": 495,
+    "publicVerificationReport": "reports/public-verification-2026-12-17.json"
   }
 }
