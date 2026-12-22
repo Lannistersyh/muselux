@@ -340,8 +340,8 @@
       ],
       "priceUSD": 360,
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-11-19",
-      "priceEvidence": "Direct official U.S. product HTML retrieved on 19 November 2026 contains Product JSON-LD for SKU 1FF004_2DTP_F0V4C, color Alabaster White/White, with Offer price 360.00 and priceCurrency USD. The page-reader snapshot also shows $360 for this exact product. The direct Offer is OutOfStock and the visible page says sold out online; this is a listed retail reference, not a checkout quote or stock guarantee. The previous $350 observation from 19 October 2026 is retained in priceHistory.",
+      "checkedAt": "2026-12-22",
+      "priceEvidence": "Direct official U.S. product HTML retrieved on 22 December 2026 contains Product JSON-LD for SKU 1FF004_2DTP_F0V4C, color Alabaster White/White, with Offer price 360.00 and priceCurrency USD. The direct Offer remains OutOfStock and the visible page displays Sold out online and Notify me when available; the exact source image rendition SHA-256 is unchanged. This is a listed retail reference, not a checkout quote or stock guarantee. The earlier $350 observation from 19 October 2026 is retained in priceHistory.",
       "priceStatus": "live",
       "source": "https://www.prada.com/us/en/p/printed-silk-twill-scarf-55/1FF004_2DTP_F0V4C",
       "image": "assets/img/products/scarves-prada-triangle-alabaster.jpg",
@@ -361,7 +361,7 @@
       "designer": "House design studio",
       "verificationLimitations": [
         "The official color name is retained verbatim; the supplied official photograph appears softly pink and white on screen.",
-        "The official U.S. product page marked this exact reference sold out online when checked on 19 November 2026. The price is a listed retail reference and does not imply current stock."
+        "The official U.S. product page marked this exact reference sold out online when checked on 22 December 2026. The price is a listed retail reference and does not imply current stock."
       ],
       "priceHistory": [
         {
@@ -373,7 +373,7 @@
           "priceAsOf": "2026-10-19"
         }
       ],
-      "priceAsOf": "2026-11-19"
+      "priceAsOf": "2026-12-22"
     },
     {
       "id": "moynat-hotel-hobo-brown-ci3625-0760",
@@ -463,9 +463,10 @@
         "Silk"
       ],
       "priceUSD": 400,
-      "priceLabel": "U.S. retail reference, before tax; shown available online when checked on 27 October 2026",
-      "checkedAt": "2026-10-27",
-      "priceEvidence": "Direct official U.S. product HTML retrieved on 2026-10-27 identifies product 16687142732121, SKU C30663-0001, exact variant 59928339710297 and an Offer of USD 400.00 with InStock availability. The same exact variant in the embedded product data and the official U.S. collection products JSON is available=true at price 400.00. This updates the prior unavailable-online statement for this variant only; stock and checkout availability may change.",
+      "priceLabel": "U.S. retail reference, before tax; shown available online when checked on 22 December 2026",
+      "checkedAt": "2026-12-22",
+      "priceAsOf": "2026-12-22",
+      "priceEvidence": "Official U.S. product page (United States / USD, HTTP 200) verified on 22 December 2026 identifies SCARF SQUARE - HOTEL MOYNAT, reference C30663-0001, Multicolor, variant 59928339710297, 70 × 70 cm silk with hand-rolled edges, part of the limited-edition Hôtel Moynat capsule (no unit count stated). The page displays $400.00 USD with an Add to bag button and JSON-LD Offer InStock at 400.0 USD; the image asset version (?v=1792093016) is unchanged from the 2026-10-27 review. Stock and checkout availability may change.",
       "priceStatus": "live",
       "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
       "image": "assets/img/products/scarves-moynat-hotel-silk-scarf-70-multicolor.webp",
@@ -484,7 +485,7 @@
       "born": "Hôtel Moynat capsule (2026)",
       "designer": "Hôtel Moynat capsule collaboration with Storm Pablo and Marvin Douglas",
       "verificationLimitations": [
-        "The exact U.S. variant was shown available online at a US$400 retail reference on 27 October 2026. This point-in-time observation is not a stock, shipping or checkout guarantee.",
+        "The exact U.S. variant was shown available online at a US$400 retail reference on 22 December 2026. This point-in-time observation is not a stock, shipping or checkout guarantee.",
         "The product page describes a limited-edition capsule but publishes no unit count or numbered run.",
         "LVMH’s 23 October 2026 article is a news publication date. The brand’s product record gives 15 October 2026 as its publication date; neither is asserted as a verified first retail release date.",
         "The exact product page specifies silk and 70 × 70 cm. It does not state a fibre percentage."
@@ -518,7 +519,7 @@
           "bytes": 1097696
         }
       },
-      "priceAsOf": "2026-10-27",
+      "priceAsOf": "2026-12-22",
       "editionType": "seasonal-capsule",
       "editionLabelEn": "Limited collaboration capsule",
       "editionSource": "https://www.lvmh.com/en/news-lvmh/hotel-moynat-reimagines-the-art-of-travelc"
@@ -538,6 +539,18 @@
       "checkedAt": "2026-12-17",
       "evidence": "dior-lady-dior-small-2026-12-17-evidence.json",
       "update": "Rechecked exact Dior U.S. product page directly. Reference M0618ONGE_M900 remains USD 6,200; the page displays Add to cart. Updated the review date and live-page evidence only; the price and product photography are unchanged."
+    },
+    {
+      "id": "prada-triangle-silk-scarf-55-alabaster-us",
+      "checkedAt": "2026-12-22",
+      "evidence": "scarves-review-2026-12-22.json",
+      "update": "Rechecked exact Prada U.S. HTML and Product JSON-LD directly. SKU 1FF004_2DTP_F0V4C remains USD 360.00 before tax and OutOfStock (Sold out online); source image SHA-256 unchanged. Refreshed review date and evidence only; prior USD 350 history preserved."
+    },
+    {
+      "id": "moynat-hotel-silk-scarf-70-multicolor-us",
+      "checkedAt": "2026-12-22",
+      "evidence": "scarves-review-2026-12-22.json",
+      "update": "Rechecked exact Moynat U.S. product page via single-tab browser after static HTTP 429. SKU C30663-0001 (variant 59928339710297) remains USD 400.00 before tax with InStock Offer and Add to bag control; image version unchanged. Refreshed review date and evidence only."
     }
   ]
 }

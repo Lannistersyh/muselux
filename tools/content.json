@@ -4349,8 +4349,8 @@
       ],
       "priceUSD": 360,
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-11-19",
-      "priceEvidence": "Direct official U.S. product HTML retrieved on 19 November 2026 contains Product JSON-LD for SKU 1FF004_2DTP_F0V4C, color Alabaster White/White, with Offer price 360.00 and priceCurrency USD. The page-reader snapshot also shows $360 for this exact product. The direct Offer is OutOfStock and the visible page says sold out online; this is a listed retail reference, not a checkout quote or stock guarantee. The previous $350 observation from 19 October 2026 is retained in priceHistory.",
+      "checkedAt": "2026-12-22",
+      "priceEvidence": "Direct official U.S. product HTML retrieved on 22 December 2026 contains Product JSON-LD for SKU 1FF004_2DTP_F0V4C, color Alabaster White/White, with Offer price 360.00 and priceCurrency USD. The direct Offer remains OutOfStock and the visible page displays Sold out online and Notify me when available; the exact source image rendition SHA-256 is unchanged. This is a listed retail reference, not a checkout quote or stock guarantee. The earlier $350 observation from 19 October 2026 is retained in priceHistory.",
       "priceStatus": "live",
       "source": "https://www.prada.com/us/en/p/printed-silk-twill-scarf-55/1FF004_2DTP_F0V4C",
       "image": "assets/img/products/scarves-prada-triangle-alabaster.jpg",
@@ -4370,7 +4370,7 @@
       "designer": "House design studio",
       "verificationLimitations": [
         "The official color name is retained verbatim; the supplied official photograph appears softly pink and white on screen.",
-        "The official U.S. product page marked this exact reference sold out online when checked on 19 November 2026. The price is a listed retail reference and does not imply current stock."
+        "The official U.S. product page marked this exact reference sold out online when checked on 22 December 2026. The price is a listed retail reference and does not imply current stock."
       ],
       "priceHistory": [
         {
@@ -4382,7 +4382,7 @@
           "priceAsOf": "2026-10-19"
         }
       ],
-      "priceAsOf": "2026-11-19",
+      "priceAsOf": "2026-12-22",
       "styleEdit": true,
       "priceCurrency": "USD",
       "oneLiner": "Prada’s triangle becomes an all-over geometric rhythm on this compact silk twill square.",
@@ -4392,7 +4392,7 @@
         "Compact 55 × 55 cm square",
         "Silk twill; official color reference F0V4C"
       ],
-      "priceContextEn": "Official U.S. product page · checked 19 November 2026",
+      "priceContextEn": "Official U.S. product page · checked 22 December 2026",
       "priceRange": "US$360, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-07"
@@ -4502,9 +4502,10 @@
         "Silk"
       ],
       "priceUSD": 400,
-      "priceLabel": "U.S. retail reference, before tax; shown available online when checked on 27 October 2026",
-      "checkedAt": "2026-10-27",
-      "priceEvidence": "Direct official U.S. product HTML retrieved on 2026-10-27 identifies product 16687142732121, SKU C30663-0001, exact variant 59928339710297 and an Offer of USD 400.00 with InStock availability. The same exact variant in the embedded product data and the official U.S. collection products JSON is available=true at price 400.00. This updates the prior unavailable-online statement for this variant only; stock and checkout availability may change.",
+      "priceLabel": "U.S. retail reference, before tax; shown available online when checked on 22 December 2026",
+      "checkedAt": "2026-12-22",
+      "priceAsOf": "2026-12-22",
+      "priceEvidence": "Official U.S. product page (United States / USD, HTTP 200) verified on 22 December 2026 identifies SCARF SQUARE - HOTEL MOYNAT, reference C30663-0001, Multicolor, variant 59928339710297, 70 × 70 cm silk with hand-rolled edges, part of the limited-edition Hôtel Moynat capsule (no unit count stated). The page displays $400.00 USD with an Add to bag button and JSON-LD Offer InStock at 400.0 USD; the image asset version (?v=1792093016) is unchanged from the 2026-10-27 review. Stock and checkout availability may change.",
       "priceStatus": "live",
       "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
       "image": "assets/img/products/scarves-moynat-hotel-silk-scarf-70-multicolor.webp",
@@ -4523,7 +4524,7 @@
       "born": "Hôtel Moynat capsule (2026)",
       "designer": "Hôtel Moynat capsule collaboration with Storm Pablo and Marvin Douglas",
       "verificationLimitations": [
-        "The exact U.S. variant was shown available online at a US$400 retail reference on 27 October 2026. This point-in-time observation is not a stock, shipping or checkout guarantee.",
+        "The exact U.S. variant was shown available online at a US$400 retail reference on 22 December 2026. This point-in-time observation is not a stock, shipping or checkout guarantee.",
         "The product page describes a limited-edition capsule but publishes no unit count or numbered run.",
         "LVMH’s 23 October 2026 article is a news publication date. The brand’s product record gives 15 October 2026 as its publication date; neither is asserted as a verified first retail release date.",
         "The exact product page specifies silk and 70 × 70 cm. It does not state a fibre percentage."
@@ -4557,7 +4558,6 @@
           "bytes": 1097696
         }
       },
-      "priceAsOf": "2026-10-27",
       "editionType": "seasonal-capsule",
       "editionLabelEn": "Limited collaboration capsule",
       "editionSource": "https://www.lvmh.com/en/news-lvmh/hotel-moynat-reimagines-the-art-of-travelc",
@@ -4570,7 +4570,7 @@
         "Multicoloured hotel-label motif inspired by Moynat’s vintage trunks",
         "Part of the Hôtel Moynat limited-edition capsule; no numbered quantity is stated"
       ],
-      "priceContextEn": "Official U.S. product page · checked 27 October 2026",
+      "priceContextEn": "Official U.S. product page · checked 22 December 2026",
       "priceRange": "US$400, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-07"
@@ -5588,7 +5588,7 @@
       ],
       "priceUSD": 185,
       "priceStatus": "live",
-      "priceEvidence": "Live Prada United States product page displays $185 for Paradoxe EDP 90 ml, code 1A1351_2HDZ_F0Z99_P_ML090. Its Product JSON-LD gives the same SKU and offers.price 185; the page is the U.S. storefront.",
+      "priceEvidence": "Direct official U.S. product HTML retrieved on 22 December 2026 contains Product JSON-LD for SKU 1A1351_2HDZ_F0Z99_P_ML090 (Paradoxe EDP 90 ml - Neutral) with offers.price 185.00, priceCurrency USD, and availability InStock. Price is unchanged from 19 October 2026; this is a listed retail reference, not a checkout or stock guarantee.",
       "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
       "image": "assets/img/products/fragrance-prada-paradoxe-90ml.jpg",
       "imageWidth": 600,
@@ -5603,7 +5603,7 @@
       "born": "Contemporary collection",
       "designer": "House design studio",
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2026-12-22",
       "imageSource": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.600.600.jpg",
       "imageCredit": "© Prada, official product imagery",
       "imageRightsNote": "Official product image supplied on the brand’s public product page. No open reuse license or redistribution grant was identified; copyright remains with the rights holder.",
@@ -5623,7 +5623,7 @@
         "The heart includes neroli, orange blossom and jasmine sambac.",
         "The base lists amber, benzoin, vanilla and white musk accords."
       ],
-      "priceContextEn": "Official U.S. product page · checked 19 October 2026",
+      "priceContextEn": "Official U.S. product page · checked 22 December 2026",
       "priceRange": "US$185, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-12"
@@ -7347,7 +7347,7 @@
     }
   ],
   "styleEdit": {
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-22",
     "currency": "USD",
     "products": 49,
     "perCategory": {

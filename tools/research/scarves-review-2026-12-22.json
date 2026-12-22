@@ -1,0 +1,111 @@
+{
+  "capturedAt": "2026-12-22",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "scarves",
+  "verifiedItems": [
+    {
+      "productId": "prada-triangle-silk-scarf-55-alabaster-us",
+      "brand": "Prada",
+      "reference": "1FF004_2DTP_F0V4C",
+      "source": "https://www.prada.com/us/en/p/printed-silk-twill-scarf-55/1FF004_2DTP_F0V4C",
+      "method": "Direct static HTTP GET and Product JSON-LD parsing; exact image rendition byte comparison.",
+      "httpStatus": 200,
+      "htmlBytes": 844788,
+      "htmlSha256": "5e4cd2c272668d4defb8d1585203e144e9589036ff3c960c16f9d5121827c117",
+      "factsVerified": {
+        "name": "Printed silk twill scarf 55 - Alabaster White/White",
+        "color": "Alabaster White/White",
+        "size": "TU / 55 × 55 cm",
+        "priceUSD": 360,
+        "currency": "USD",
+        "availability": "OutOfStock; page displays Sold out online and Notify me when available"
+      },
+      "sourceImage": {
+        "url": "https://www.prada.com/content/dam/pradabkg_products/1/1FF/1FF004/2DTPF0V4C/1FF004_2DTP_F0V4C_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1000.1000.jpg",
+        "httpStatus": 200,
+        "bytes": 43871,
+        "sha256": "3b95ffafd48fba13222c6202954a4349d931cb6e9eb1f9c0ae6b7f3bb3ffb3c1",
+        "localImageUnchanged": true
+      },
+      "observation": "Price remains USD 360.00 before tax (unchanged from 2026-11-19; prior USD 350 observation from 2026-10-19 stays in priceHistory). Exact variant remains sold out online and absent from the active 10085US catalog listing.",
+      "limitation": "A listed retail reference is not a checkout quote or inventory guarantee; the exact date Prada changed the price from USD 350 to USD 360 remains unknown."
+    },
+    {
+      "productId": "moynat-hotel-silk-scarf-70-multicolor-us",
+      "brand": "Moynat",
+      "reference": "C30663-0001",
+      "variantId": "59928339710297",
+      "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
+      "method": "Single-tab browser verification after static urllib requests returned HTTP 429; no retry on 429.",
+      "httpStatus": 200,
+      "sourceTitle": "SCARF SQUARE - HOTEL MOYNAT – MOYNAT PARIS",
+      "factsVerified": {
+        "name": "SCARF SQUARE - HOTEL MOYNAT",
+        "reference": "C30663-0001",
+        "color": "Multicolor",
+        "dimensions": "70 × 70 cm (Length × Width)",
+        "material": "Silk, hand-rolled edges",
+        "editionDescription": "Part of the limited-edition Hôtel Moynat capsule; no numbered or fixed quantity stated",
+        "priceUSD": 400,
+        "currency": "USD",
+        "availability": "InStock in JSON-LD; Add to bag button displayed on United States (USD) storefront"
+      },
+      "imageVersionUnchanged": "2026-09-29MOYNATE-COMSCARFFRONT.png?v=1792093016",
+      "observation": "Price remains USD 400.00 before tax and the exact variant remains displayed as available online (unchanged from 2026-10-27). Local images were not altered.",
+      "limitation": "Displayed price and Add to bag control are point-in-time observations, not checkout or delivery guarantees."
+    }
+  ],
+  "blockedOrUnchangedSources": [
+    {
+      "productId": "dior-oblique-mitzah-navy-us",
+      "reference": "15DOB106I600_C541",
+      "source": "https://www.dior.com/en_us/fashion/products/15DOB106I600_C541",
+      "staticStatus": 403,
+      "browserStatus": "403 Access Denied (edgesuite.net)",
+      "action": "Not retried; checkedAt (2026-10-19), priceUSD (250) and official-snapshot status preserved. Not treated as delisting."
+    },
+    {
+      "productId": "hermes-please-hold-line-90-blue-us",
+      "reference": "H004187S 09",
+      "source": "https://www.hermes.com/us/en/product/please-hold-the-line-scarf-90-H004187Sv09/",
+      "staticStatus": 403,
+      "browserStatus": "403 DataDome CAPTCHA iframe (geo.captcha-delivery.com)",
+      "action": "CAPTCHA not interacted with; not retried; checkedAt (2026-10-19), priceUSD (660) and official-snapshot status preserved. Not treated as delisting."
+    },
+    {
+      "productId": "gucci-flora-silk-carre-pink-us",
+      "reference": "602585 3G001 9772",
+      "source": "https://www.gucci.com/us/en/pr/women/accessories-for-women/silks-and-scarves-for-women/square-scarves-for-women/printed-flora-silk-twill-carre-p-6025853G0019772",
+      "staticStatus": 403,
+      "browserStatus": "403 Access Denied (edgesuite.net)",
+      "action": "Not retried; checkedAt (2026-10-19), priceUSD (540) and live status preserved. Not treated as delisting."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "staticStatus": "200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html)",
+      "catalogNote": "https://www.prada.com/us/en/womens/bags/prada-galleria/c/10128US redirected to /c/10062US which listed 1BA896_NZV_F0002_V_EOO (Saffiano) rather than 2CYS (calfskin).",
+      "action": "Redirect is not treated as delisting. checkedAt (2026-10-19), priceUSD (5100) and live status preserved; flagged for future monitoring."
+    }
+  ],
+  "catalogSignalsObserved": [
+    {
+      "brand": "Prada",
+      "listing": "https://www.prada.com/us/en/womens/accessories/silks-and-scarves/c/10085US",
+      "examples": [
+        "1FF004_2ZVF_F0UOB (Printed silk twill scarf 55, Peach/Yellow): USD 360.00 InStock",
+        "1FF001_2ZVL_F0964 (Printed silk twill scarf 90, White/Black): USD 695.00 InStock"
+      ],
+      "note": "Observed for category price-context only; scarves Style Edit cap (5) unchanged and no item was replaced."
+    },
+    {
+      "brand": "Gucci",
+      "note": "Web search noted Gucci 'The Art of Silk' 2026 archival 90 × 90 scarf project and two LACMA David Geffen Galleries opening limited-edition Flora scarves; official Gucci U.S. pages returned 403, so no item or price was added without primary verification."
+    }
+  ],
+  "otherDomainsStaticCheck": "Single gentle urllib checks on bulgari.com, franciskurkdjian.com, jomalone.com, cartier.com, tiffany.com, bottegaveneta.com, balenciaga.com, us.louisvuitton.com and chanel.com returned HTTP 403; none were retried and no fields or dates changed.",
+  "browserTabsOpened": 0,
+  "browserMode": "Single existing starting tab reused sequentially by one browser subagent (no extra tabs opened).",
+  "yearbookPreservation": "No 2022–2026 yearbook entry, historical price or 2026 evidence cutoff changed."
+}

@@ -1,0 +1,21 @@
+{
+  "capturedAt": "2026-12-22",
+  "clientTimezone": "America/Los_Angeles",
+  "productId": "prada-paradoxe-edp-90ml-1a1351",
+  "brand": "Prada",
+  "reference": "1A1351_2HDZ_F0Z99_P_ML090",
+  "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
+  "method": "Direct static HTTP GET and Product JSON-LD parsing.",
+  "httpStatus": 200,
+  "htmlBytes": 845437,
+  "htmlSha256": "71b7e809c75d2333e1f07201447aaaf3a6be693402a99c1186adb41893df6707",
+  "factsVerified": {
+    "name": "Paradoxe EDP 90 ml - Neutral",
+    "sku": "1A1351_2HDZ_F0Z99_P_ML090",
+    "priceUSD": 185,
+    "currency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "observation": "Exact official U.S. product HTML and Product JSON-LD retrieved on 22 December 2026. Price remains USD 185.00 before tax and status is InStock (unchanged from 2026-10-19). Only the review date and price evidence were refreshed; local image and editorial copy are unchanged.",
+  "limitation": "A Product JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees. The stored 600 × 600 image rendition was not re-downloaded."
+}

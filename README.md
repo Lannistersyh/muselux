@@ -275,3 +275,9 @@ git push origin main
 `tools/` 是内容维护源码，GitHub Pages 不执行 Python。网页与数据已生成，访问者只需打开链接。
 
 2026-12-17 复核 Dior Small Lady Dior Bag 黑色 Cannage 羊皮款（型号 `M0618ONGE_M900`）：直接读取美国官网精确商品页，显示 **US$6,200** 与 Add to cart 操作，规格及价格与此前记录相同。仅刷新该款复核日期和来源依据，标为当前页面价格；这不代表结账总额或库存承诺，图片与年鉴未改。证据见 `tools/research/dior-lady-dior-small-2026-12-17-evidence.json`。整站 486 页校验及两次构建一致性通过；验收见 `reports/maintenance-2026-12-17.json`。
+
+2026-12-22 轮换重点品类 **丝巾** 并顺带复核 stale 的 Prada 香氛：
+- **Prada Printed Silk Twill Scarf 55**（`1FF004_2DTP_F0V4C`）：直接抓取美国官网 HTML 与 Product JSON-LD，仍为 **US$360（税前）**、`OutOfStock`／线上售罄，原图 SHA-256 与本地一致；仅刷新复核日期和依据，保留 2026-10-19 的 **US$350** 历史记录。
+- **Moynat Hôtel Moynat Silk Scarf 70**（`C30663-0001`／variant `59928339710297`）：静态请求 429 后改用单标签浏览器核实美国官网页面，仍为 **US$400（税前）**、`InStock`／`Add to bag` 可见，图片版本未变；仍标注为未公布数量的限定联名胶囊。
+- **Prada Paradoxe EDP 90 ml**（`1A1351_2HDZ_F0Z99_P_ML090`）：直接抓取美国官网 HTML 与 Product JSON-LD，仍为 **US$185（税前）**、`InStock`；仅刷新复核日期与依据。
+- Dior、Hermès、Gucci 丝巾官网遇 403／DataDome 验证均未重试，Prada Galleria（`1BA896_2CYS_F0002_V_YO0`）重定向至美国首页且未作下架推断；上述商品价格、状态、图片、历史日期与 2022–2026 年鉴／截止日均保持原样。证据见 `tools/research/scarves-review-2026-12-22.json` 与 `tools/research/prada-paradoxe-2026-12-22-evidence.json`。

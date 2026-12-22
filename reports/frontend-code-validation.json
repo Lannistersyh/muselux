@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-22",
   "timezone": "Asia/Shanghai",
   "method": "Node VM executing actual generated HTML and data.js/render.js/main.js using a dependency-free minimal DOM fixture",
   "scope": "Behavior and offline URL checks only; no browser engine, layout, CSS or assistive-technology verification. No network calls.",
@@ -164,7 +164,7 @@
     "assets/js/render.js": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
     "assets/js/main.js": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4"
   },
-  "contentHash": "2bfe25b4b2a38be3864136e5a8e8433e1ab73bf381834972c50371cc445cb4b9",
+  "contentHash": "78bb2f5e10205072adaa3dad9d7a8e527efaa4b078d1053e9bea311a5177c0e6",
   "fixtureHashes": {
     "search.html": "dc5359ec5e08a1a14908d499fd681ab75803c7b200377bef2eed5d0ec3af5a9b",
     "perfumery.html": "efddeef3497dabc9f85d0e9b976e2ceef84d9642c57e8a71b4cddc6450ebaff7",
@@ -187,6 +187,6 @@
     "cat/jewelry.html": "7bec9576f40af9b30653dcbd6564cb78e29e2bfa8dbda504cd617d7de5cdc357",
     "necklaces-by-year.html": "9b607b67676f821f3d30ac4bd767b9d40ebbbd61cd937e495f7dff9129b9fbf7",
     "item/cartier-trinity-classic-ring-size53-b4234253.html": "eede9dca99e5312a11a0d381725cdcc874085a64b16eef28272e528b9b7c1933",
-    "index.html": "cdb4bebc6c74bd18c88203b8dc74f748b3b0cce79d4ebc5a74d40691402271ca"
+    "index.html": "e5a7d44372457e1d76fe25634948d5224896e3fec204edb3311bc40909df247c"
   }
 }
