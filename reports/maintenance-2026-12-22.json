@@ -1,0 +1,94 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-22",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-22T09:09:49Z",
+  "focus": "scarves",
+  "updates": [
+    {
+      "productId": "prada-triangle-silk-scarf-55-alabaster-us",
+      "reference": "1FF004_2DTP_F0V4C",
+      "name": "Printed Silk Twill Scarf 55 — Alabaster White/White",
+      "currentUSD": 360,
+      "priceStatus": "live",
+      "availability": "OutOfStock (Sold out online)",
+      "source": "https://www.prada.com/us/en/p/printed-silk-twill-scarf-55/1FF004_2DTP_F0V4C",
+      "evidence": "tools/research/scarves-review-2026-12-22.json",
+      "finding": "Direct official U.S. HTML and Product JSON-LD retrieved (HTTP 200). Price remains USD 360.00 before tax (prior USD 350 from 2026-10-19 kept in priceHistory); status remains OutOfStock / Sold out online; exact source image SHA-256 unchanged. Refreshed review date and evidence only."
+    },
+    {
+      "productId": "moynat-hotel-silk-scarf-70-multicolor-us",
+      "reference": "C30663-0001",
+      "variantId": "59928339710297",
+      "name": "Hôtel Moynat Silk Scarf 70 — Multicolor",
+      "currentUSD": 400,
+      "priceStatus": "live",
+      "availability": "InStock (Add to bag displayed)",
+      "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
+      "evidence": "tools/research/scarves-review-2026-12-22.json",
+      "finding": "Verified via single-tab browser after static HTTP 429 (not retried). Price remains USD 400.00 before tax with InStock JSON-LD Offer and Add to bag control; image version parameter (?v=1792093016) unchanged; still described as limited-edition Hôtel Moynat capsule with no stated unit count. Refreshed review date and evidence only."
+    },
+    {
+      "productId": "prada-paradoxe-edp-90ml-1a1351",
+      "reference": "1A1351_2HDZ_F0Z99_P_ML090",
+      "name": "Paradoxe EDP 90 ml",
+      "currentUSD": 185,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
+      "evidence": "tools/research/prada-paradoxe-2026-12-22-evidence.json",
+      "finding": "Direct official U.S. HTML and Product JSON-LD retrieved (HTTP 200). Price remains USD 185.00 before tax and InStock (unchanged from 2026-10-19). Refreshed review date and evidence only."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "dior-oblique-mitzah-navy-us",
+      "reference": "15DOB106I600_C541",
+      "status": "HTTP 403 Access Denied (static and browser); not retried; checkedAt 2026-10-19 and priceUSD 250 preserved."
+    },
+    {
+      "productId": "hermes-please-hold-line-90-blue-us",
+      "reference": "H004187S 09",
+      "status": "HTTP 403 static; DataDome CAPTCHA iframe in browser (not interacted with, not retried); checkedAt 2026-10-19 and priceUSD 660 preserved."
+    },
+    {
+      "productId": "gucci-flora-silk-carre-pink-us",
+      "reference": "602585 3G001 9772",
+      "status": "HTTP 403 Access Denied (static and browser); not retried; checkedAt 2026-10-19 and priceUSD 540 preserved."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "HTTP 200 redirected to Prada U.S. homepage; category 10128US redirected to 10062US listing 1BA896_NZV_F0002_V_EOO rather than 2CYS. Not treated as delisting; checkedAt 2026-10-19 and priceUSD 5100 preserved for monitoring."
+    }
+  ],
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbookEntriesChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "b72256ae164e5deeed3c5be51f6271e6697cae8c",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/51018325396",
+    "changedPathsVerified": 44,
+    "publicFilesChecked": 52,
+    "publicFilesMatching": 52,
+    "publicVerificationReport": "reports/public-verification-2026-12-22.json"
+  }
+}
