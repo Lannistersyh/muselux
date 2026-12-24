@@ -973,13 +973,13 @@
         "evidence": "Current official US listing identifies the model, black calfskin, SKU, dimensions, and $3,550 price; checked 2026-10-19."
       }
     ],
-    "priceUSD": 3550,
+    "priceUSD": 3700,
     "priceBasis": "current-retail",
-    "priceAsOf": "2026-10-19",
-    "priceLabelEn": "Official US retail · checked 19 Oct 2026",
+    "priceAsOf": "2026-12-23",
+    "priceLabelEn": "Official US retail · checked 23 Dec 2026",
     "priceNoteEn": null,
     "priceSource": "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-bag/1BA426_2CYR_F0002_V_MOM",
-    "priceEvidence": "Fresh official Prada US HTML retrieved on 2026-10-19 returns Product SKU 1BA426_2CYR_F0002_V_MOM and offer price 3550; the product page also displays $3,550. This is a current retail check, not the lower price in earlier 2026 editorial coverage.",
+    "priceEvidence": "Fresh official Prada US HTML and Product JSON-LD retrieved on 2026-12-23 confirm SKU 1BA426_2CYR_F0002_V_MOM (color Black) with Offer price 3700.00 USD and InStock availability. This is a listed US retail reference before tax, not a checkout or inventory guarantee; the exact date Prada changed from US$3,550 to US$3,700 is unknown. The prior US$3,550 observation from 2026-10-19 is preserved in priceHistory.",
     "editionType": null,
     "editionLabelEn": null,
     "editionEvidence": null,
@@ -989,7 +989,7 @@
     "imageSource": "https://www.prada.com/content/dam/pradabkg_products/1/1BA/1BA426/2CYRF0002/1BA426_2CYR_F0002_V_MOM_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1000.1000.jpg",
     "imageCredit": "© Prada",
     "imageRightsNote": "Official Prada product photograph, downloaded unchanged from an image rendition observed in the exact product page’s source. Copyrighted brand photography; no open reproduction license or reuse permission has been verified.",
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "bag-2026-loewe-amazona180-large-black",
@@ -1021,11 +1021,11 @@
     ],
     "priceUSD": 5400,
     "priceBasis": "current-retail",
-    "priceAsOf": "2026-10-19",
-    "priceLabelEn": "Official US retail · checked 19 Oct 2026",
+    "priceAsOf": "2026-12-23",
+    "priceLabelEn": "Official US retail · checked 23 Dec 2026",
     "priceNoteEn": null,
     "priceSource": "https://www.loewe.com/usa/en/women/bags/amazona/large-amazona-180-bag-in-soft-calfskin/A039ASRX02-1100.html",
-    "priceEvidence": "Fresh official LOEWE USA product HTML retrieved 2026-10-19 contains the exact black reference, price 5400, and sales price formatted $5,400.00. The official USA Amazona collection listing also displays Large Amazona 180 soft calfskin at $5,400. The dated March article links this exact reference.",
+    "priceEvidence": "Official LOEWE USA product HTML retrieved on 2026-12-23 matches A039ASRX02-1100 (Black), price 5400, formatted $5,400.00, and productStock 'In stock' (unchanged from 2026-10-19). Availability flags in embedded state differ, so no stock guarantee is made.",
     "editionType": null,
     "editionLabelEn": null,
     "editionEvidence": null,
@@ -1035,7 +1035,7 @@
     "imageSource": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwe91bfcbe/images_rd/A039ASRX02/A039ASRX02-1100/A039ASRX02_1100_1F.jpg?sw=750&q=100",
     "imageCredit": "© LOEWE",
     "imageRightsNote": "Official LOEWE product photograph, downloaded unchanged from the exact variant’s observed 750-pixel source. Copyrighted brand photography; no open reproduction license or reuse permission has been verified.",
-    "checkedAt": "2026-10-19"
+    "checkedAt": "2026-12-23"
   },
   {
     "id": "bag-2026-dior-toujours-hobo-small-black",

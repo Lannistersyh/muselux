@@ -199,7 +199,7 @@ class MaintenanceTests(unittest.TestCase):
         def change(data):
             for y in data['years']:
                 y['cutoff']='2026-10-23'
-                for x in y['entries']:x['checkedAt']='2026-10-23'
+                for x in y['entries']:x['checkedAt']=max(x.get('checkedAt',''),'2026-10-23')
         self.research(root,'bag-years-2026.json',change)
         self.run_merge(bags,root)
         data=json.loads((root/'tools/content.json').read_text())

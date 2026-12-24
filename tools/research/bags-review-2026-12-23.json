@@ -1,0 +1,171 @@
+{
+  "capturedAt": "2026-12-23",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "bags",
+  "verifiedItems": [
+    {
+      "productId": "bag-2026-prada-bonnie-medium-black",
+      "collection": "bag-years-2026",
+      "brand": "Prada",
+      "reference": "1BA426_2CYR_F0002_V_MOM",
+      "source": "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-bag/1BA426_2CYR_F0002_V_MOM",
+      "method": "Direct static HTTP GET and Product JSON-LD parsing; exact image rendition byte comparison.",
+      "httpStatus": 200,
+      "htmlBytes": 878529,
+      "htmlSha256": "a78e918c62e4387cc3cb813fc020177817211c85387945b3beee2dcfc08b5423",
+      "previous": {
+        "priceUSD": 3550,
+        "checkedAt": "2026-10-19",
+        "priceAsOf": "2026-10-19"
+      },
+      "factsVerified": {
+        "name": "Prada Bonnie medium leather bag - Black",
+        "sku": "1BA426_2CYR_F0002_V_MOM",
+        "color": "Black",
+        "priceUSD": 3700,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImage": {
+        "url": "https://www.prada.com/content/dam/pradabkg_products/1/1BA/1BA426/2CYRF0002/1BA426_2CYR_F0002_V_MOM_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1000.1000.jpg",
+        "httpStatus": 200,
+        "bytes": 54251,
+        "sha256": "2912d4342bff07d476c5b3cb19f2094d12499a0be8086c57a939a441f577e9fc",
+        "localImageUnchanged": true
+      },
+      "observation": "Listed U.S. retail price increased from USD 3,550 (checked 2026-10-19) to USD 3,700.00 before tax with InStock Offer. Prior USD 3,550 observation preserved in priceHistory; 2026 Bag Yearbook cutoff (2026-10-19) and selection evidence unchanged.",
+      "limitation": "A Product JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees; the exact date Prada changed from US$3,550 to US$3,700 is unknown."
+    },
+    {
+      "productId": "alaia-le-teckel-medium-black-aa1s06033i061999u",
+      "collection": "style-edit",
+      "brand": "Alaïa",
+      "reference": "AA1S06033I061999U",
+      "source": "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-calfskin-AA1S06033I061999U.html",
+      "method": "Direct static HTTP GET and ProductGroup/Product JSON-LD parsing.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "ALAÏA LE TECKEL MEDIUM BAG IN CALFSKIN - One Size",
+        "sku": "AA1S06033I061999U",
+        "color": "BLACK",
+        "material": "MAIN MATERIAL: 100% CALF LEATHER. MAIN LINING: 100% CALF LEATHER. PRODUCT REFERENCE: AA1S06033I061-999",
+        "dimensions": "L 33 x H 11 x D 10 cm",
+        "priceUSD": 3050,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "observation": "Price remains USD 3,050.00 before tax with InStock Offer (unchanged from 2026-10-29). Refreshed review date and evidence only; local WebP photography unchanged."
+    },
+    {
+      "productId": "miu-miu-wander-black-5bc125-an88",
+      "collection": "style-edit",
+      "brand": "Miu Miu",
+      "reference": "5BC125_AN88_F0002_V_OOY",
+      "source": "https://www.miumiu.com/us/en/p/wander-matelasse-nappa-leather-hobo-bag/5BC125_AN88_F0002_V_OOY",
+      "method": "Direct static HTTP GET and ProductGroup variant JSON-LD parsing.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "Wander matelassé nappa leather hobo bag",
+        "sku": "5BC125_AN88_F0002_V_OOY",
+        "color": "Black",
+        "priceUSD": 3070,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "observation": "Price remains USD 3,070 before tax with InStock Offer (unchanged from 2026-11-21; prior USD 2,950 from 2026-10-29 stays in priceHistory). Refreshed review date and evidence only; local WebP photography unchanged."
+    },
+    {
+      "productId": "loewe-amazona180-large-black-a039asrx02",
+      "collection": "style-edit and bag-years-2026 (bag-2026-loewe-amazona180-large-black)",
+      "brand": "LOEWE",
+      "reference": "A039ASRX02-1100",
+      "source": "https://www.loewe.com/usa/en/women/bags/amazona/large-amazona-180-bag-in-soft-calfskin/A039ASRX02-1100.html",
+      "method": "Direct static HTTP GET and embedded product state parsing.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "Large Amazona 180 bag in soft calfskin",
+        "colorId": "A039ASRX02-1100",
+        "color": "Black",
+        "priceUSD": 5400,
+        "formattedPrice": "$5,400.00",
+        "productStock": "In stock",
+        "c_LW_availability": false
+      },
+      "observation": "Price remains USD 5,400 before tax (unchanged from 2026-10-19 / 2026-10-29). Embedded state still mixes productStock 'In stock' with c_LW_availability false, so no stock claim is made. Refreshed review dates on both records; local images and 2026 yearbook cutoff (2026-10-19) unchanged."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "staticStatus": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html)",
+      "catalogCheck": {
+        "url": "https://www.prada.com/us/en/womens/essentials/prada-galleria/c/10102US",
+        "httpStatus": 200,
+        "finding": "Listed 36 Galleria product URLs including Small Saffiano (1BA896_NZV_F0002_V_EOO, 1BA896_NZV_F0D27_V_EOO) and Medium smooth calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 was absent from that catalog page."
+      },
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "bag-2026-loewe-amazona180-lazy-crab",
+      "reference": "A03918MX26-1104",
+      "source": "https://www.loewe.com/usa/en/women/bags/amazona/medium-amazona-180-lazy-crab-bag-in-buffalino-leather/A03918MX26-1104.html",
+      "staticStatus": 404,
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5900), and 2026 seasonal artist capsule record."
+    },
+    {
+      "productId": "gucci-jackie-small-black-gg-us",
+      "reference": "867156 FAFV4 1000",
+      "source": "https://www.gucci.com/us/en/pr/women/handbags/shoulder-bags-for-women/gucci-jackie-small-shoulder-bag-p-867156FAFV41000",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (1490)."
+    },
+    {
+      "productId": "bottega-small-andiamo-black-766014vcpp11249",
+      "reference": "766014VCPP11249",
+      "source": "https://www.bottegaveneta.com/en-us/small-andiamo-black-766014VCPP11249.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-29) and priceUSD (4900)."
+    },
+    {
+      "productId": "balenciaga-rodeo-medium-black-7897722aa4u1000",
+      "reference": "7897722AA4U1000",
+      "source": "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4U1000.html?dwvar_7897722AA4U1000_color=1000",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-29) and priceUSD (4590)."
+    },
+    {
+      "productId": "louis-vuitton-speedy20-green-m27530",
+      "reference": "M27530",
+      "source": "https://us.louisvuitton.com/eng-us/products/speedy-bandouliere-20-autres-toiles-monogram-nvprod7270014v/M27530",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-29) and priceUSD (2850)."
+    },
+    {
+      "productId": "moynat-hotel-hobo-brown-ci3625-0760",
+      "reference": "CI3625-0760",
+      "source": "https://www.moynat.com/en-us/collections/hotel-moynat-collection/products/hobo-bag-hotel-moynat",
+      "staticStatus": 429,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-24) and priceUSD (2550)."
+    },
+    {
+      "productId": "the-row-soft-margaux15-black-w1255l133blpl",
+      "reference": "W1255L133BLPL1SZ",
+      "source": "https://www.therow.com/products/soft-margaux-15-black",
+      "staticStatus": 429,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-29) and priceUSD (4700)."
+    },
+    {
+      "productId": "fendi-baguette-tobacco-ff-us",
+      "reference": "8BR600AFPMF1GL7",
+      "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+      "staticStatus": "TimeoutError: read operation timed out",
+      "action": "Not retried; preserved checkedAt (2026-12-06) and priceUSD (4000)."
+    }
+  ],
+  "browserTabsOpened": 0,
+  "yearbookPreservation": "No 2022–2025 archive entry, 2026 selection, or 2026 evidence cutoff (2026-10-19) changed; only current retail price/review metadata for verified 2026 items updated with priceHistory preserved."
+}

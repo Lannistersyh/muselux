@@ -281,3 +281,8 @@ git push origin main
 - **Moynat Hôtel Moynat Silk Scarf 70**（`C30663-0001`／variant `59928339710297`）：静态请求 429 后改用单标签浏览器核实美国官网页面，仍为 **US$400（税前）**、`InStock`／`Add to bag` 可见，图片版本未变；仍标注为未公布数量的限定联名胶囊。
 - **Prada Paradoxe EDP 90 ml**（`1A1351_2HDZ_F0Z99_P_ML090`）：直接抓取美国官网 HTML 与 Product JSON-LD，仍为 **US$185（税前）**、`InStock`；仅刷新复核日期与依据。
 - Dior、Hermès、Gucci 丝巾官网遇 403／DataDome 验证均未重试，Prada Galleria（`1BA896_2CYS_F0002_V_YO0`）重定向至美国首页且未作下架推断；上述商品价格、状态、图片、历史日期与 2022–2026 年鉴／截止日均保持原样。证据见 `tools/research/scarves-review-2026-12-22.json` 与 `tools/research/prada-paradoxe-2026-12-22-evidence.json`。
+
+2026-12-23 轮换重点品类 **包袋** 并优先复查 Prada Galleria 监控条目：
+- **Prada Bonnie Medium Leather Bag — Black**（`1BA426_2CYR_F0002_V_MOM`，2026 包袋年鉴）：直接抓取美国官网 HTML 与 Product JSON-LD，官方美元参考价由 2026-10-19 的 **US$3,550** 上调至 **US$3,700（税前）**、`InStock`，原图字节与本地一致；旧报价保留在 `priceHistory`，2026 年鉴入选内容与 `2026-10-19` 证据截止日不变。
+- **Alaïa Le Teckel Medium**（`AA1S06033I061999U`）、**Miu Miu Wander**（`5BC125_AN88_F0002_V_OOY`）与 **LOEWE Large Amazona 180**（`A039ASRX02-1100`，Style Edit 与 2026 年鉴）：直接抓取各自美国官网页面，价格仍分别为 **US$3,050**、**US$3,070**（保留 2026-10-29 的 **US$2,950** `priceHistory`）及 **US$5,400**（税前）；刷新复核日期与依据，原图与年鉴截止日不变。
+- **Prada Galleria Small Leather Bag — Black**（`1BA896_2CYS_F0002_V_YO0`）仍重定向至 Prada 美国首页；Prada Galleria 专题目录页（`10102US`）当前列示 Small Saffiano（`1BA896_NZV_F0002_V_EOO`）及 Medium 小牛皮（`1BA457_2CYS_F0002_V_YO0`）而未列 `1BA896_2CYS_F0002_V_YO0`。LOEWE Lazy Crab（`A03918MX26-1104`）返回 404，Gucci/Bottega Veneta/Balenciaga/Louis Vuitton 返回 403，Moynat/The Row 返回 429，Fendi 超时；均未重试、未作下架推断并保留原有价格与复核日期。证据见 `tools/research/bags-review-2026-12-23.json`。
