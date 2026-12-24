@@ -1,0 +1,139 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-23",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-24T01:33:27Z",
+  "focus": "bags",
+  "updates": [
+    {
+      "productId": "bag-2026-prada-bonnie-medium-black",
+      "collection": "bag-years-2026",
+      "reference": "1BA426_2CYR_F0002_V_MOM",
+      "name": "Bonnie Medium Leather Bag — Black",
+      "previousUSD": 3550,
+      "currentUSD": 3700,
+      "priceBasis": "current-retail",
+      "availability": "InStock",
+      "source": "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-bag/1BA426_2CYR_F0002_V_MOM",
+      "evidence": "tools/research/bags-review-2026-12-23.json",
+      "finding": "Direct official U.S. HTML and Product JSON-LD retrieved (HTTP 200). Listed U.S. retail price increased from USD 3,550 (2026-10-19, preserved in priceHistory) to USD 3,700.00 before tax with InStock Offer; exact source image SHA-256 matches local file byte-for-byte. 2026 Bag Yearbook selection and cutoff (2026-10-19) unchanged."
+    },
+    {
+      "productId": "alaia-le-teckel-medium-black-aa1s06033i061999u",
+      "collection": "style-edit",
+      "reference": "AA1S06033I061999U",
+      "name": "Le Teckel Medium Bag — Black Calfskin",
+      "currentUSD": 3050,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-calfskin-AA1S06033I061999U.html",
+      "evidence": "tools/research/bags-review-2026-12-23.json",
+      "finding": "Direct official U.S. HTML and ProductGroup/Product JSON-LD retrieved (HTTP 200). Price remains USD 3,050.00 before tax and InStock (unchanged from 2026-10-29). Refreshed review date and evidence only."
+    },
+    {
+      "productId": "miu-miu-wander-black-5bc125-an88",
+      "collection": "style-edit",
+      "reference": "5BC125_AN88_F0002_V_OOY",
+      "name": "Wander Matelassé Nappa Leather Hobo Bag — Black",
+      "currentUSD": 3070,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.miumiu.com/us/en/p/wander-matelasse-nappa-leather-hobo-bag/5BC125_AN88_F0002_V_OOY",
+      "evidence": "tools/research/bags-review-2026-12-23.json",
+      "finding": "Direct official U.S. HTML and ProductGroup variant JSON-LD retrieved (HTTP 200). Price remains USD 3,070 before tax and InStock (unchanged from 2026-11-21; prior USD 2,950 from 2026-10-29 kept in priceHistory). Refreshed review date and evidence only."
+    },
+    {
+      "productId": "loewe-amazona180-large-black-a039asrx02",
+      "collection": "style-edit and bag-years-2026 (bag-2026-loewe-amazona180-large-black)",
+      "reference": "A039ASRX02-1100",
+      "name": "Large Amazona 180 — Black Soft Calfskin",
+      "currentUSD": 5400,
+      "priceStatus": "live",
+      "source": "https://www.loewe.com/usa/en/women/bags/amazona/large-amazona-180-bag-in-soft-calfskin/A039ASRX02-1100.html",
+      "evidence": "tools/research/bags-review-2026-12-23.json",
+      "finding": "Direct official U.S. HTML and embedded product state retrieved (HTTP 200). Price remains USD 5,400 before tax (unchanged from 2026-10-19 / 2026-10-29; mixed availability flags remain, so no stock claim is made). Refreshed review dates on both Style Edit and Bag Yearbook 2026 entries; 2026 cutoff (2026-10-19) unchanged."
+    }
+  ],
+  "codeFix": {
+    "file": "tools/test_maintenance.py",
+    "test": "MaintenanceTests.test_new_yearbook_cutoff_is_kept",
+    "finding": "Fixed latent fixture mutation where overwriting all 2026 entries' checkedAt backwards to 2026-10-23 conflicted with entries whose priceAsOf was updated past 2026-10-23; now preserves newer checkedAt dates with max(..., '2026-10-23')."
+  },
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Galleria essentials catalog /c/10102US lists 1BA896_NZV_F0002_V_EOO (Small Saffiano) and 1BA457_2CYS_F0002_V_YO0 (Medium calfskin) while 1BA896_2CYS_F0002_V_YO0 is absent. Not treated as delisting; checkedAt 2026-10-19 and priceUSD 5100 preserved."
+    },
+    {
+      "productId": "bag-2026-loewe-amazona180-lazy-crab",
+      "reference": "A03918MX26-1104",
+      "status": "HTTP 404 on LOEWE USA; not treated as delisting, not retried; checkedAt 2026-10-19 and priceUSD 5900 preserved."
+    },
+    {
+      "productId": "gucci-jackie-small-black-gg-us",
+      "reference": "867156 FAFV4 1000",
+      "status": "HTTP 403; not retried; checkedAt 2026-10-19 and priceUSD 1490 preserved."
+    },
+    {
+      "productId": "bottega-small-andiamo-black-766014vcpp11249",
+      "reference": "766014VCPP11249",
+      "status": "HTTP 403; not retried; checkedAt 2026-10-29 and priceUSD 4900 preserved."
+    },
+    {
+      "productId": "balenciaga-rodeo-medium-black-7897722aa4u1000",
+      "reference": "7897722AA4U1000",
+      "status": "HTTP 403; not retried; checkedAt 2026-10-29 and priceUSD 4590 preserved."
+    },
+    {
+      "productId": "louis-vuitton-speedy20-green-m27530",
+      "reference": "M27530",
+      "status": "HTTP 403; not retried; checkedAt 2026-10-29 and priceUSD 2850 preserved."
+    },
+    {
+      "productId": "moynat-hotel-hobo-brown-ci3625-0760",
+      "reference": "CI3625-0760",
+      "status": "HTTP 429 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-24 and priceUSD 2550 preserved."
+    },
+    {
+      "productId": "the-row-soft-margaux15-black-w1255l133blpl",
+      "reference": "W1255L133BLPL1SZ",
+      "status": "HTTP 429 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-29 and priceUSD 4700 preserved."
+    },
+    {
+      "productId": "fendi-baguette-tobacco-ff-us",
+      "reference": "8BR600AFPMF1GL7",
+      "status": "TimeoutError on static read; not retried; checkedAt 2026-12-06 and priceUSD 4000 preserved."
+    }
+  ],
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "b6549c9fe8b545cf4af175bb459c0d97f75b6128",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/51483233713",
+    "changedPathsVerified": 497,
+    "publicFilesChecked": 501,
+    "publicFilesMatching": 501,
+    "publicVerificationReport": "reports/public-verification-2026-12-23.json"
+  }
+}
