@@ -1,0 +1,136 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-24",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-25T01:33:19Z",
+  "focus": "necklace",
+  "updates": [
+    {
+      "productId": "cartier-love-pendant-yellow-gold-b7014200",
+      "collection": "style-edit",
+      "reference": "B7014200",
+      "sku": "CRB7014200",
+      "name": "LOVE pendant — yellow gold",
+      "currentUSD": 4300,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.cartier.com/en-us/CRB7014200.html",
+      "canonicalSource": "https://www.cartier.com/en-us/jewelry/necklaces/love/love-pendant-CRB7014200.html",
+      "evidence": "tools/research/necklace-review-2026-12-24.json",
+      "finding": "Direct HTTP/2 curl GET and Product JSON-LD retrieved (HTTP 200). Listed U.S. retail price remains USD 4,300.00 before tax with InStock Offer, 18K yellow gold (750/1000), 42 cm chain, 23.5 mm outer diameter, and identical primary official image URL (unchanged from 2026-10-19). Refreshed review date and evidence only."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Galleria essentials catalog /c/10102US lists 36 Galleria URLs including 1BA896_NZV_F0002_V_EOO (Small Saffiano) and 1BA457_2CYS_F0002_V_YO0 (Medium calfskin) while 1BA896_2CYS_F0002_V_YO0 remains absent. Not treated as delisting; checkedAt 2026-10-19 and priceUSD 5100 preserved."
+    },
+    {
+      "productId": "tiffany-t-smile-small-yellow-gold-60011679",
+      "reference": "60011679",
+      "status": "HTTP 403 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-19 and priceUSD 1400 preserved."
+    },
+    {
+      "productId": "bulgari-bzero1-necklace-white-gold-352815",
+      "reference": "352815",
+      "status": "HTTP 403 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-19 and priceUSD 4750 preserved."
+    },
+    {
+      "productId": "chanel-coco-crush-necklace-small-beige-gold-j12306",
+      "reference": "J12306",
+      "status": "HTTP 403 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-19 and priceUSD 3000 preserved."
+    },
+    {
+      "productId": "chanel-symboles-medal-mother-of-pearl-j13863",
+      "reference": "J13863",
+      "status": "HTTP 403 static; not retried; checkedAt 2026-11-06 and priceUSD 36550 preserved."
+    },
+    {
+      "productId": "tiffany-return-mini-heart-tag-sterling-silver-1154188192",
+      "reference": "SKU 74114016 / 77691081",
+      "status": "HTTP 403 static; not retried; checkedAt 2026-12-13 and priceUSD 250 preserved."
+    },
+    {
+      "productId": "chrome-hearts-baby-fat-silver-jr-10417229988154",
+      "reference": "Justin Reed item 10417229988154",
+      "status": "HTTP 429 static; not retried; checkedAt 2026-10-26 and priceUSD 1000.0 preserved."
+    },
+    {
+      "productId": "chrome-hearts-dagger-silver-jr-15409514479930",
+      "reference": "Justin Reed item 15409514479930",
+      "status": "HTTP 429 static; not retried; checkedAt 2026-10-26 and priceUSD 1750.0 preserved."
+    },
+    {
+      "productId": "chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522",
+      "reference": "Justin Reed item 10358159966522",
+      "status": "HTTP 429 static; not retried; checkedAt 2026-10-26 and priceUSD 1400.0 preserved."
+    },
+    {
+      "productId": "necklace-2026-bulgari-serpenti-viper-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "361342",
+      "status": "HTTP 403 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-20 and priceUSD 15000 preserved."
+    },
+    {
+      "productId": "necklace-2026-fred-force10-rise-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "Hamilton Jewelers SKU JFRPD0025",
+      "status": "HTTP 429 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-20 and priceUSD 5950 preserved."
+    },
+    {
+      "productId": "necklace-2026-tiffany-hardwear-double-link-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "Product family 75060742",
+      "status": "HTTP 403 static; not retried; checkedAt 2026-10-20 and priceUSD 3000 preserved."
+    },
+    {
+      "productId": "necklace-2026-tiffany-hardwear-medium-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "Product family 70751119",
+      "status": "HTTP 403 static; not retried; checkedAt 2026-10-20 and priceUSD 19500 preserved."
+    },
+    {
+      "productId": "necklace-2026-swarovski-ariana-dragonfly-pendant",
+      "collection": "necklace-years-2026",
+      "reference": "5737383",
+      "status": "HTTP 403 static; built-in webview browser unavailable (BROWSER_UNAVAILABLE in headless session); not retried; checkedAt 2026-10-20 and priceUSD 159 preserved."
+    },
+    {
+      "productId": "necklace-2026-swarovski-ariana-dragonfly-y",
+      "collection": "necklace-years-2026",
+      "reference": "5749183",
+      "status": "HTTP 403 static; not retried; checkedAt 2026-10-20 and priceUSD 219 preserved."
+    }
+  ],
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "8775cee9f94808f416cb78c99763627dd179754a",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/51702255317",
+    "changedPathsVerified": 28,
+    "publicFilesChecked": 38,
+    "publicFilesMatching": 38,
+    "publicVerificationReport": "reports/public-verification-2026-12-24.json"
+  }
+}

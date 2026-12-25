@@ -1,0 +1,356 @@
+{
+  "commit": "8775cee9f94808f416cb78c99763627dd179754a",
+  "checkedAt": "2026-12-24",
+  "checkedAtUTC": "2026-12-25T01:33:19.376237Z",
+  "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/51702255317",
+  "method": "HTTPS GET each changed tracked public path plus core runtime assets and exact local byte/SHA-256 comparison with bounded propagation retries",
+  "changedPaths": 28,
+  "totalFiles": 38,
+  "verifiedFiles": 38,
+  "passed": true,
+  "failures": [],
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 56615,
+      "remoteBytes": 56615,
+      "sha256": "1282fe95c6dcf59b1285d5f0a65706e421ef662d686a8942c5be329ce36d0333",
+      "remoteSha256": "1282fe95c6dcf59b1285d5f0a65706e421ef662d686a8942c5be329ce36d0333",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "status": 200,
+      "bytes": 96663,
+      "remoteBytes": 96663,
+      "sha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "remoteSha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.js",
+      "status": 200,
+      "bytes": 42271,
+      "remoteBytes": 42271,
+      "sha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "remoteSha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.zh.js",
+      "status": 200,
+      "bytes": 40899,
+      "remoteBytes": 40899,
+      "sha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "remoteSha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/main.js",
+      "status": 200,
+      "bytes": 11862,
+      "remoteBytes": 11862,
+      "sha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "remoteSha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/render.js",
+      "status": 200,
+      "bytes": 3617,
+      "remoteBytes": 3617,
+      "sha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "remoteSha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/cartier.html",
+      "status": 200,
+      "bytes": 25579,
+      "remoteBytes": 25579,
+      "sha256": "003967b40ca984d539aeca84f74b55766c597957c5c4e75e7d08023b73ee12bb",
+      "remoteSha256": "003967b40ca984d539aeca84f74b55766c597957c5c4e75e7d08023b73ee12bb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/necklace.html",
+      "status": 200,
+      "bytes": 24953,
+      "remoteBytes": 24953,
+      "sha256": "a0850ca2bf3d68e4a0ad71749d2f2504d4997d92747ee923df3f7beab8994c12",
+      "remoteSha256": "a0850ca2bf3d68e4a0ad71749d2f2504d4997d92747ee923df3f7beab8994c12",
+      "exactByteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 88810,
+      "remoteBytes": 88810,
+      "sha256": "e422a4bb127f2ca85a8de10fd303d3dec1eda0a6f8b69b2296927810ce61aae1",
+      "remoteSha256": "e422a4bb127f2ca85a8de10fd303d3dec1eda0a6f8b69b2296927810ce61aae1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bulgari-bzero1-necklace-white-gold-352815.html",
+      "status": 200,
+      "bytes": 21182,
+      "remoteBytes": 21182,
+      "sha256": "55f16ca5540cfb4add9b314275e8f17708cfffe62b5dc6b72806f9dcc22b2ddc",
+      "remoteSha256": "55f16ca5540cfb4add9b314275e8f17708cfffe62b5dc6b72806f9dcc22b2ddc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-love-pendant-yellow-gold-b7014200.html",
+      "status": 200,
+      "bytes": 21235,
+      "remoteBytes": 21235,
+      "sha256": "05da462ae843f6a3c1d3b098169372e9bf170442c5be56903806136ede42de01",
+      "remoteSha256": "05da462ae843f6a3c1d3b098169372e9bf170442c5be56903806136ede42de01",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 22034,
+      "remoteBytes": 22034,
+      "sha256": "0a3bdd16e1445e816ed48b1defb3af24a56284a3bfa1a7d15b9e85139095894d",
+      "remoteSha256": "0a3bdd16e1445e816ed48b1defb3af24a56284a3bfa1a7d15b9e85139095894d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chanel-symboles-medal-mother-of-pearl-j13863.html",
+      "status": 200,
+      "bytes": 22029,
+      "remoteBytes": 22029,
+      "sha256": "c92b720f5f0b1b1e951631511aeaa21331f8d30a8db8d39caaaaeb19cdbcca70",
+      "remoteSha256": "c92b720f5f0b1b1e951631511aeaa21331f8d30a8db8d39caaaaeb19cdbcca70",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-baby-fat-silver-jr-10417229988154.html",
+      "status": 200,
+      "bytes": 23077,
+      "remoteBytes": 23077,
+      "sha256": "586f553f797e3dac3245c3b9f4a0dbfb0057a19f657bd381c692b75579a0b89c",
+      "remoteSha256": "586f553f797e3dac3245c3b9f4a0dbfb0057a19f657bd381c692b75579a0b89c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-dagger-silver-jr-15409514479930.html",
+      "status": 200,
+      "bytes": 21867,
+      "remoteBytes": 21867,
+      "sha256": "16f7572c5f3e9fff5cda9ceca58b2536b38495a4b022bf8f89fe7eca3c2531d9",
+      "remoteSha256": "16f7572c5f3e9fff5cda9ceca58b2536b38495a4b022bf8f89fe7eca3c2531d9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522.html",
+      "status": 200,
+      "bytes": 23476,
+      "remoteBytes": 23476,
+      "sha256": "b28b3b532ec230b32c12ab627acbaf90c76d8bae2e71fdbc2544f5688c09dcc1",
+      "remoteSha256": "b28b3b532ec230b32c12ab627acbaf90c76d8bae2e71fdbc2544f5688c09dcc1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-return-mini-heart-tag-sterling-silver-1154188192.html",
+      "status": 200,
+      "bytes": 22360,
+      "remoteBytes": 22360,
+      "sha256": "05444df806251e8dd3a3661a20991c3006f320ed5eb1b239b6e3701f20b0b3a4",
+      "remoteSha256": "05444df806251e8dd3a3661a20991c3006f320ed5eb1b239b6e3701f20b0b3a4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 21684,
+      "remoteBytes": 21684,
+      "sha256": "fe1ca8ed4654dace54d24b6709a1675bb716ac55ca323306106060f2d7d1d739",
+      "remoteSha256": "fe1ca8ed4654dace54d24b6709a1675bb716ac55ca323306106060f2d7d1d739",
+      "exactByteMatch": true
+    },
+    {
+      "path": "jewelry.html",
+      "status": 200,
+      "bytes": 13862,
+      "remoteBytes": 13862,
+      "sha256": "98f01df19289c69322fc335c8ea801f039766d511138be11b39b50c7459a4538",
+      "remoteSha256": "98f01df19289c69322fc335c8ea801f039766d511138be11b39b50c7459a4538",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/frontend-code-validation.json",
+      "status": 200,
+      "bytes": 11236,
+      "remoteBytes": 11236,
+      "sha256": "d7b6cc4f08e9df6c632a7aea807b2e29af71a2a4526d99a4eaa90a4be79fafb7",
+      "remoteSha256": "d7b6cc4f08e9df6c632a7aea807b2e29af71a2a4526d99a4eaa90a4be79fafb7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/product-sources.json",
+      "status": 200,
+      "bytes": 43826,
+      "remoteBytes": 43826,
+      "sha256": "7157abf664d04fc6cff7b70739f9bfbe7f8ca6f2123c2e411c9bd898ced09d12",
+      "remoteSha256": "7157abf664d04fc6cff7b70739f9bfbe7f8ca6f2123c2e411c9bd898ced09d12",
+      "exactByteMatch": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 48223,
+      "remoteBytes": 48223,
+      "sha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "remoteSha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/content.json",
+      "status": 200,
+      "bytes": 947539,
+      "remoteBytes": 947539,
+      "sha256": "0edcbbfbeaff01f4e138c9c4709ed3a0e9f90b1a59faea1aff99d7c9e9673d34",
+      "remoteSha256": "0edcbbfbeaff01f4e138c9c4709ed3a0e9f90b1a59faea1aff99d7c9e9673d34",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/necklace-jewelry.json",
+      "status": 200,
+      "bytes": 39415,
+      "remoteBytes": 39415,
+      "sha256": "6bbdcfb1fd2419d8c5172e5d2f7acbae94cb518b718529d6540a6b854200dc72",
+      "remoteSha256": "6bbdcfb1fd2419d8c5172e5d2f7acbae94cb518b718529d6540a6b854200dc72",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/necklace-review-2026-12-24.json",
+      "status": 200,
+      "bytes": 9113,
+      "remoteBytes": 9113,
+      "sha256": "182d2957f0e1ede8c80f2d20fe31042319d5ce51c837ff4472addb4a10545092",
+      "remoteSha256": "182d2957f0e1ede8c80f2d20fe31042319d5ce51c837ff4472addb4a10545092",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/cartier.html",
+      "status": 200,
+      "bytes": 25198,
+      "remoteBytes": 25198,
+      "sha256": "23e225f162abb7f1e601c0255c103c3938686542e9c0e38a9eca17ea42a0d0a1",
+      "remoteSha256": "23e225f162abb7f1e601c0255c103c3938686542e9c0e38a9eca17ea42a0d0a1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/necklace.html",
+      "status": 200,
+      "bytes": 24721,
+      "remoteBytes": 24721,
+      "sha256": "ec869f66652277e8066c189a01d841e505d6c468ea44f329602c3dbc0ec5b4fe",
+      "remoteSha256": "ec869f66652277e8066c189a01d841e505d6c468ea44f329602c3dbc0ec5b4fe",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/index.html",
+      "status": 200,
+      "bytes": 87768,
+      "remoteBytes": 87768,
+      "sha256": "009f5de63e1d2bb92931a5b51bccaad6c16eb3cf6702aec831a20af10d1dc5c2",
+      "remoteSha256": "009f5de63e1d2bb92931a5b51bccaad6c16eb3cf6702aec831a20af10d1dc5c2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bulgari-bzero1-necklace-white-gold-352815.html",
+      "status": 200,
+      "bytes": 20848,
+      "remoteBytes": 20848,
+      "sha256": "a15e75a965a8251e3a8d781bc44b8936445ecb667819041391f2b59b1a8dba0a",
+      "remoteSha256": "a15e75a965a8251e3a8d781bc44b8936445ecb667819041391f2b59b1a8dba0a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-love-pendant-yellow-gold-b7014200.html",
+      "status": 200,
+      "bytes": 21004,
+      "remoteBytes": 21004,
+      "sha256": "75efdde3067cffd36a214a9257d37175deabd76ab83ad95ea5244695666d2146",
+      "remoteSha256": "75efdde3067cffd36a214a9257d37175deabd76ab83ad95ea5244695666d2146",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 21586,
+      "remoteBytes": 21586,
+      "sha256": "318a63e435412442258292b193b6a85003932897963dc3da77249c02b897b181",
+      "remoteSha256": "318a63e435412442258292b193b6a85003932897963dc3da77249c02b897b181",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chanel-symboles-medal-mother-of-pearl-j13863.html",
+      "status": 200,
+      "bytes": 21456,
+      "remoteBytes": 21456,
+      "sha256": "d1ac375d69dbdde83e538c7b8f94032c29b46eed53ee6a4367f9a08457e3a9d5",
+      "remoteSha256": "d1ac375d69dbdde83e538c7b8f94032c29b46eed53ee6a4367f9a08457e3a9d5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-baby-fat-silver-jr-10417229988154.html",
+      "status": 200,
+      "bytes": 22834,
+      "remoteBytes": 22834,
+      "sha256": "fab1cf13314b9e8c64773b8ca214b6d713a0dcddcaa20556e42991dfec5a1cf1",
+      "remoteSha256": "fab1cf13314b9e8c64773b8ca214b6d713a0dcddcaa20556e42991dfec5a1cf1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-dagger-silver-jr-15409514479930.html",
+      "status": 200,
+      "bytes": 21565,
+      "remoteBytes": 21565,
+      "sha256": "41f438d43cb0cbf19b841b92428602b83acf7f14d72952b4e71b3d0870ee345b",
+      "remoteSha256": "41f438d43cb0cbf19b841b92428602b83acf7f14d72952b4e71b3d0870ee345b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522.html",
+      "status": 200,
+      "bytes": 23154,
+      "remoteBytes": 23154,
+      "sha256": "7352eb66c37a6b986f8709beb8dcee2b4ac09ef27625b8e2236138a41290bd53",
+      "remoteSha256": "7352eb66c37a6b986f8709beb8dcee2b4ac09ef27625b8e2236138a41290bd53",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-return-mini-heart-tag-sterling-silver-1154188192.html",
+      "status": 200,
+      "bytes": 21902,
+      "remoteBytes": 21902,
+      "sha256": "04d58c1921a5b104b6021bd99a7608c0c85180bb198edae51586745ea599aed2",
+      "remoteSha256": "04d58c1921a5b104b6021bd99a7608c0c85180bb198edae51586745ea599aed2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 21449,
+      "remoteBytes": 21449,
+      "sha256": "1737b4a42fe0a67bac4e739a4656d70e6369e6c5d56f521bebb8f051c740032f",
+      "remoteSha256": "1737b4a42fe0a67bac4e739a4656d70e6369e6c5d56f521bebb8f051c740032f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/jewelry.html",
+      "status": 200,
+      "bytes": 13677,
+      "remoteBytes": 13677,
+      "sha256": "086b5d614d264329d599cf615f9044e659fe42c47621b1fad3c91faac472b6bd",
+      "remoteSha256": "086b5d614d264329d599cf615f9044e659fe42c47621b1fad3c91faac472b6bd",
+      "exactByteMatch": true
+    }
+  ]
+}
