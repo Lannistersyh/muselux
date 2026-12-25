@@ -4594,10 +4594,10 @@
       ],
       "priceUSD": 4300,
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2026-12-24",
       "priceStatus": "live",
-      "priceEvidence": "Live official U.S. HTML JSON-LD identifies CRB7014200 and an Offer of USD 4300.00. The product description lists the 42 cm chain and 23.5 mm outer diameter.",
-      "sourceSnapshotNote": "Direct official HTML retrieved on the check date; this is a point-in-time retail reference.",
+      "priceEvidence": "Direct official U.S. HTML and Product JSON-LD retrieved on 2026-12-24 identify CRB7014200 (18K yellow gold 750/1000, 42 cm chain, 23.5 mm outer diameter) and an InStock Offer of USD 4300.00 (unchanged from 2026-10-19).",
+      "sourceSnapshotNote": "Direct official HTML retrieved on 2026-12-24; canonical URL resolves to /en-us/jewelry/necklaces/love/love-pendant-CRB7014200.html. This is a point-in-time retail reference.",
       "source": "https://www.cartier.com/en-us/CRB7014200.html",
       "image": "assets/img/products/necklace-cartier-love-yellow-gold-b7014200.webp",
       "imageSource": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw9f9c9983/images/large/52bad625fa985e66ba501b6180e5e56a.png?sw=750&sh=750&sm=fit&sfrm=png",
@@ -4624,7 +4624,7 @@
         "A circular pendant with a 23.5 mm outer diameter.",
         "Supplied on a 42 cm chain."
       ],
-      "priceContextEn": "Official U.S. product page · checked 19 October 2026",
+      "priceContextEn": "Official U.S. product page · checked 24 December 2026",
       "priceRange": "US$4,300, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-04",
@@ -7349,7 +7349,7 @@
     }
   ],
   "styleEdit": {
-    "checkedAt": "2026-12-23",
+    "checkedAt": "2026-12-24",
     "currency": "USD",
     "products": 49,
     "perCategory": {

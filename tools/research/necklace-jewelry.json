@@ -22,10 +22,10 @@
       ],
       "priceUSD": 4300,
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-10-19",
+      "checkedAt": "2026-12-24",
       "priceStatus": "live",
-      "priceEvidence": "Live official U.S. HTML JSON-LD identifies CRB7014200 and an Offer of USD 4300.00. The product description lists the 42 cm chain and 23.5 mm outer diameter.",
-      "sourceSnapshotNote": "Direct official HTML retrieved on the check date; this is a point-in-time retail reference.",
+      "priceEvidence": "Direct official U.S. HTML and Product JSON-LD retrieved on 2026-12-24 identify CRB7014200 (18K yellow gold 750/1000, 42 cm chain, 23.5 mm outer diameter) and an InStock Offer of USD 4300.00 (unchanged from 2026-10-19).",
+      "sourceSnapshotNote": "Direct official HTML retrieved on 2026-12-24; canonical URL resolves to /en-us/jewelry/necklaces/love/love-pendant-CRB7014200.html. This is a point-in-time retail reference.",
       "source": "https://www.cartier.com/en-us/CRB7014200.html",
       "image": "assets/img/products/necklace-cartier-love-yellow-gold-b7014200.webp",
       "imageSource": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw9f9c9983/images/large/52bad625fa985e66ba501b6180e5e56a.png?sw=750&sh=750&sm=fit&sfrm=png",
@@ -522,6 +522,12 @@
       "checkedAt": "2026-12-14",
       "evidence": "bulgari-bzero1-gold-steel-ring-an860830-2026-12-14-evidence.json",
       "update": "Added the official U.S. listing’s exact-reference New B.zero1 Gold & Steel Ring at $2,060 before tax, with the brand’s product details and two official gallery views."
+    },
+    {
+      "id": "cartier-love-pendant-yellow-gold-b7014200",
+      "checkedAt": "2026-12-24",
+      "evidence": "necklace-review-2026-12-24.json",
+      "update": "Rechecked exact Cartier U.S. HTML and Product JSON-LD directly. Reference CRB7014200 remains USD 4,300.00 before tax with InStock Offer and identical primary official image URL; refreshed review date and evidence only."
     }
   ]
 }

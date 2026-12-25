@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "timezone": "Asia/Shanghai",
   "method": "Node VM executing actual generated HTML and data.js/render.js/main.js using a dependency-free minimal DOM fixture",
   "scope": "Behavior and offline URL checks only; no browser engine, layout, CSS or assistive-technology verification. No network calls.",
@@ -164,7 +164,7 @@
     "assets/js/render.js": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
     "assets/js/main.js": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4"
   },
-  "contentHash": "199919678a610263d5473e1ac2a1179c5d324abbeced2fac072e4a832178b4c8",
+  "contentHash": "0edcbbfbeaff01f4e138c9c4709ed3a0e9f90b1a59faea1aff99d7c9e9673d34",
   "fixtureHashes": {
     "search.html": "baa6fd5a40118545e7c6a6c21228933cd60cb9f756b0efb5fd1e6ded3639456b",
     "perfumery.html": "21f7cd3adea5d045dddf15275f02bae80cb4b38f05bb05c8cbd7d9f3ead05214",
@@ -183,10 +183,10 @@
     "zh/bags-by-year.html": "78a2ffc81c1e9b6dc8c9a78158072d5233afb7e44160768f33a29a41aa30f9f4",
     "zh/brands.html": "848468d410be37aab26043919e5059bf6e5ba861c8f56650f006a2e438b977f3",
     "jewelry.html": "98f01df19289c69322fc335c8ea801f039766d511138be11b39b50c7459a4538",
-    "cat/necklace.html": "bd709524db4e7933b97fd9d22cedb126d6b11f7261e0068128636b65906b840a",
+    "cat/necklace.html": "a0850ca2bf3d68e4a0ad71749d2f2504d4997d92747ee923df3f7beab8994c12",
     "cat/jewelry.html": "4592a0cdb0b039cbabdc12eb9842900941e1b6fed9193e651b442fbfb55beda5",
     "necklaces-by-year.html": "40ef7b7f3b5c713e5abd4ed266aaa21d60636de86d41abf507e32fef036b9727",
     "item/cartier-trinity-classic-ring-size53-b4234253.html": "24e07a5cc6a5a1551647d724071fb60e5ef5d7da0c497a0ff545951bab29e881",
-    "index.html": "7118aacb3d648e2bec043d28d3271f7907975466b66b65c5cc275e864470809d"
+    "index.html": "e422a4bb127f2ca85a8de10fd303d3dec1eda0a6f8b69b2296927810ce61aae1"
   }
 }

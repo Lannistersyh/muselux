@@ -1,0 +1,174 @@
+{
+  "capturedAt": "2026-12-24",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "necklace",
+  "verifiedItems": [
+    {
+      "productId": "cartier-love-pendant-yellow-gold-b7014200",
+      "collection": "style-edit",
+      "brand": "Cartier",
+      "reference": "B7014200",
+      "sku": "CRB7014200",
+      "source": "https://www.cartier.com/en-us/CRB7014200.html",
+      "canonicalSource": "https://www.cartier.com/en-us/jewelry/necklaces/love/love-pendant-CRB7014200.html",
+      "method": "Direct HTTP/2 curl GET and Product JSON-LD / specification parsing; exact official primary PNG image download check.",
+      "httpStatus": 200,
+      "htmlBytes": 805969,
+      "htmlSha256": "7e15295ecaef3a58c2143f1b1b2dfe8677c46f832b62dc578c80bd28c9476049",
+      "previous": {
+        "priceUSD": 4300,
+        "checkedAt": "2026-10-19"
+      },
+      "factsVerified": {
+        "name": "LOVE pendant",
+        "description": "Yellow gold",
+        "mpn": "CRB7014200",
+        "sku": "CRB7014200",
+        "material": "18K yellow gold (750/1000)",
+        "chainLength": "42cm",
+        "outerDiameter": "23.5mm",
+        "priceUSD": 4300,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImage": {
+        "url": "https://www.cartier.com/dw/image/v2/BGTJ_PRD/on/demandware.static/-/Sites-cartier-master/default/dw9f9c9983/images/large/52bad625fa985e66ba501b6180e5e56a.png?sw=750&sh=750&sm=fit&sfrm=png",
+        "httpStatus": 200,
+        "bytes": 24222,
+        "sha256": "6dda6d19ce7036649c2f66796d45e3bad320cde915932a6ef0f3ca11b46b4cf1",
+        "localWebpPath": "assets/img/products/necklace-cartier-love-yellow-gold-b7014200.webp",
+        "localWebpBytes": 10104,
+        "localWebpSha256": "18ea2a3058f24a8a19e2c6a5352eac9f780ba79d7b82f3fb9c55e55d5e112e0a",
+        "localImageUnchanged": true
+      },
+      "observation": "Listed U.S. retail price remains USD 4,300.00 before tax with InStock Offer and identical primary official image URL (unchanged from 2026-10-19). Refreshed review date and evidence only; local WebP photography and 2022–2026 yearbooks unchanged.",
+      "limitation": "A Product JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "staticStatus": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html)",
+      "catalogCheck": {
+        "url": "https://www.prada.com/us/en/womens/essentials/prada-galleria/c/10102US",
+        "httpStatus": 200,
+        "finding": "Listed 36 Galleria product URLs including Small Saffiano (1BA896_NZV_F0002_V_EOO, 1BA896_NZV_F0D27_V_EOO) and Medium smooth calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 remains absent from that catalog page."
+      },
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "tiffany-t-smile-small-yellow-gold-60011679",
+      "reference": "60011679",
+      "source": "https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-t-18k-yellow-gold-necklaces-pendants-60011679.html",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (1400)."
+    },
+    {
+      "productId": "bulgari-bzero1-necklace-white-gold-352815",
+      "reference": "352815",
+      "source": "https://www.bulgari.com/en-us/product/352815",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (4750)."
+    },
+    {
+      "productId": "chanel-coco-crush-necklace-small-beige-gold-j12306",
+      "reference": "J12306",
+      "source": "https://www.chanel.com/us/fine-jewelry/p/J12306/coco-crush-necklace/",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (3000)."
+    },
+    {
+      "productId": "chanel-symboles-medal-mother-of-pearl-j13863",
+      "reference": "J13863",
+      "source": "https://www.chanel.com/us/fine-jewelry/p/J13863/symboles-medal/",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-11-06) and priceUSD (36550)."
+    },
+    {
+      "productId": "tiffany-return-mini-heart-tag-sterling-silver-1154188192",
+      "reference": "SKU 74114016 / 77691081",
+      "source": "https://www.tiffany.com/jewelry/necklaces-pendants/return-to-tiffany-sterling-silver-necklaces-pendants-1154188192.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-12-13) and priceUSD (250)."
+    },
+    {
+      "productId": "chrome-hearts-baby-fat-silver-jr-10417229988154",
+      "reference": "Justin Reed item 10417229988154",
+      "source": "https://justinreed.com/products/chrome-hearts-baby-fat-pendant-5964584748454157785878774",
+      "staticStatus": 429,
+      "action": "Not retried; preserved checkedAt (2026-10-26) and priceUSD (1000.0)."
+    },
+    {
+      "productId": "chrome-hearts-dagger-silver-jr-15409514479930",
+      "reference": "Justin Reed item 15409514479930",
+      "source": "https://justinreed.com/products/chrome-hearts-dagger-pendant-4564815458",
+      "staticStatus": 429,
+      "action": "Not retried; preserved checkedAt (2026-10-26) and priceUSD (1750.0)."
+    },
+    {
+      "productId": "chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522",
+      "reference": "Justin Reed item 10358159966522",
+      "source": "https://justinreed.com/products/chrome-hearts-vine-dagger-cut-out-dog-tag-pendant-w-ball-chain-necklace-69589",
+      "staticStatus": 429,
+      "action": "Not retried; preserved checkedAt (2026-10-26) and priceUSD (1400.0)."
+    },
+    {
+      "productId": "necklace-2026-bulgari-serpenti-viper-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "361342",
+      "source": "https://www.bulgari.com/en-us/product/361342",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (15000)."
+    },
+    {
+      "productId": "necklace-2026-fred-force10-rise-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "Hamilton Jewelers SKU JFRPD0025",
+      "source": "https://hamiltonjewelers.com/collections/fred-necklaces/products/fred-force-10-rise-18k-yellow-gold-and-diamond-small-pendant",
+      "staticStatus": 429,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (5950)."
+    },
+    {
+      "productId": "necklace-2026-tiffany-hardwear-double-link-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "Product family 75060742",
+      "source": "https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-hardwear-18k-yellow-gold-necklaces-pendants-75060742.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (3000)."
+    },
+    {
+      "productId": "necklace-2026-tiffany-hardwear-medium-yellow-gold",
+      "collection": "necklace-years-2026",
+      "reference": "Product family 70751119",
+      "source": "https://www.tiffany.com/jewelry/necklaces-pendants/tiffany-hardwear-18k-yellow-gold-necklaces-pendants-70751119.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (19500)."
+    },
+    {
+      "productId": "necklace-2026-swarovski-ariana-dragonfly-pendant",
+      "collection": "necklace-years-2026",
+      "reference": "5737383",
+      "source": "https://www.swarovski.com/en-US/p-M5737383/Ariana-Grande-x-Swarovski-pendant-Mixed-cuts-Dragonfly-Multicolored-Rhodium-plated?variantID=5737383",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (159)."
+    },
+    {
+      "productId": "necklace-2026-swarovski-ariana-dragonfly-y",
+      "collection": "necklace-years-2026",
+      "reference": "5749183",
+      "source": "https://www.swarovski.com/en-US/p-M5749183/Ariana-Grande-x-Swarovski-Y-necklace-Mixed-cuts-Dragonfly-Multicolored-Rhodium-plated?variantID=5749183",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (219)."
+    }
+  ],
+  "browserTabsOpened": 0,
+  "yearbookPreservation": "No 2022–2025 archive entry, 2026 selection, or 2026 evidence cutoff (2026-10-19) changed; only verified Cartier LOVE pendant review metadata updated."
+}
