@@ -290,3 +290,7 @@ git push origin main
 2026-12-24 轮换重点品类 **项链** 并复查 Prada Galleria 监控条目：
 - **Cartier LOVE pendant — yellow gold**（`B7014200` / `CRB7014200`）：直接抓取美国官网 HTML 与 Product JSON-LD，官方美元参考价仍为 **US$4,300（税前）**、`InStock`，规格（18K 黄金 750/1000、42 cm 链长、23.5 mm 外径）与官网首图 URL 一致；仅刷新复核日期和依据，原图与年鉴截止日不变。
 - **Prada Galleria Small Leather Bag — Black**（`1BA896_2CYS_F0002_V_YO0`）仍重定向至 Prada 美国首页，目录页 `10102US` 仍列 `1BA896_NZV_F0002_V_EOO` 与 `1BA457_2CYS_F0002_V_YO0` 而未列 `1BA896_2CYS_F0002_V_YO0`；Tiffany、Bulgari、CHANEL、Swarovski 返回 403，Justin Reed 与 Hamilton Jewelers 返回 429，内置浏览器在无头会话下不可用，均未重试并保留原报价与复核日期。证据见 `tools/research/necklace-review-2026-12-24.json`。
+
+2026-12-26 轮换重点品类 **首饰（jewelry）** 并复查 Prada Galleria 监控条目及静态可读香氛条目：
+- 重点品类 `jewelry` 全部 14 条来源（Style Edit 8 条及 2026 首饰年鉴 6 条）静态请求均返回 403 或 429，内置浏览器在无头会话下不可用，均未重试并保留原有报价与复核日期；**Prada Galleria Small Leather Bag — Black**（`1BA896_2CYS_F0002_V_YO0`）仍重定向至 Prada 美国首页，目录页 `10102US` 仍列 `1BA896_NZV_F0002_V_EOO` 与 `1BA457_2CYS_F0002_V_YO0` 而未列 `1BA896_2CYS_F0002_V_YO0`，未作下架推断。
+- 顺带核查其余尚未轮换品类时，两款此前在 2026-10-27 复核的静态可读香氛返回 HTTP 200 及完整 ProductGroup JSON-LD：**Le Labo SANTAL 33 Eau de Parfum, 100 ml**（`100PS33100`）仍为 **US$348（税前）**、`InStock`，官网原图 SHA-256 与本地一致；**Byredo Bal d’Afrique Eau de Parfum, 100 ml**（`0065204863`）仍为 **US$330（税前）**、`InStock`，首图 URL 未变。仅刷新这两款香氛的复核日期和依据，其余品类、原图与 2022–2026 年鉴／截止日不变。证据见 `tools/research/jewelry-review-2026-12-26.json`。

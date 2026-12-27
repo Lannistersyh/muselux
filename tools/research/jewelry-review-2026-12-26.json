@@ -1,0 +1,230 @@
+{
+  "capturedAt": "2026-12-26",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "jewelry",
+  "secondaryCheck": "fragrance (static-accessible stale entries) and monitored Prada Galleria",
+  "verifiedItems": [
+    {
+      "productId": "le-labo-santal-33-edp-100ml-100ps33100",
+      "collection": "style-edit",
+      "brand": "Le Labo",
+      "reference": "100PS33100",
+      "sku": "100PS33100",
+      "source": "https://www.lelabofragrances.com/santal-33-147.html",
+      "method": "Direct curl GET and ProductGroup JSON-LD hasVariant parsing; exact official primary JPEG image download SHA-256 check.",
+      "httpStatus": 200,
+      "htmlBytes": 458334,
+      "htmlSha256": "082c5106af72db2a70b4e4511b3cbdb3cc383c1bef4e1d499b6efdaf7e2a5b1c",
+      "previous": {
+        "priceUSD": 348,
+        "checkedAt": "2026-10-27"
+      },
+      "factsVerified": {
+        "name": "Le Labo Fragrances SANTAL 33 | Eau de Parfum",
+        "sku": "100PS33100",
+        "size": "100 ml",
+        "priceUSD": 348,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImage": {
+        "url": "https://lelabo.ips.photos/lelabo-java/images/skus/100PS33100__PRODUCT_01--IMG_1200--SANTAL33-883562345.jpg",
+        "httpStatus": 200,
+        "bytes": 328020,
+        "sha256": "159cd2227e256dcc7ff076a614bbc9aed575c98afea874e4c9e33e63e064576b",
+        "matchesOriginalSha256": true,
+        "localWebpPath": "assets/img/products/le-labo-santal33-edp100-front-20261027.webp",
+        "localWebpBytes": 195040,
+        "localWebpSha256": "9507dc3f9606fc157beb5c72f517cc13f9814aa2ec1d16b133eaf12db9aee3e6",
+        "localImageUnchanged": true
+      },
+      "observation": "Listed U.S. retail price for 100 ml Eau de Parfum (SKU 100PS33100) remains USD 348.00 before tax with InStock Offer and byte-identical primary official image (unchanged from 2026-10-27). Refreshed review date and evidence only; local WebP photography and 2022–2026 yearbooks unchanged.",
+      "limitation": "A ProductGroup JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees."
+    },
+    {
+      "productId": "byredo-bal-dafrique-edp-100ml-0065204863",
+      "collection": "style-edit",
+      "brand": "Byredo",
+      "reference": "0065204863",
+      "sku": "0065204863",
+      "source": "https://www.byredo.com/us_en/p/bal-d-afrique-eau-de-parfum?sku=0065204863",
+      "method": "Direct curl GET and ProductGroup JSON-LD hasVariant parsing; primary image URL and download check.",
+      "httpStatus": 200,
+      "htmlBytes": 1209549,
+      "htmlSha256": "48781bbc736a829c0a549ee317f7d6eda7b044bb8f9abca218b70032ba035ff8",
+      "previous": {
+        "priceUSD": 330,
+        "checkedAt": "2026-10-27"
+      },
+      "factsVerified": {
+        "name": "Bal d'Afrique",
+        "sku": "0065204863",
+        "size": "100 ml",
+        "priceUSD": 330,
+        "currency": "USD",
+        "availability": "InStock"
+      },
+      "sourceImage": {
+        "url": "https://www.byredo.com/cdn-cgi/image/format=auto,quality=70/https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/10000038_1_full_no.jpg",
+        "httpStatus": 200,
+        "bytes": 126563,
+        "sha256": "2a82604d21412fe671891b47f78128433d3ce590d461de2898c12741ec1d5604",
+        "localWebpPath": "assets/img/products/byredo-bal-dafrique-edp100-front-20261027.webp",
+        "localWebpBytes": 20394,
+        "localWebpSha256": "f5f9fcd7a40e5f0ab4a19bd78d4e8a1e6d33b087b2f0fadd421ffc44ffaada6c",
+        "localImageUnchanged": true
+      },
+      "observation": "Listed U.S. retail price for 100 ml Eau de Parfum (SKU 0065204863) remains USD 330 before tax with InStock Offer and unchanged primary official image URL (unchanged from 2026-10-27). Refreshed review date and evidence only; local WebP photography and 2022–2026 yearbooks unchanged.",
+      "limitation": "A ProductGroup JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees."
+    }
+  ],
+  "recentlyVerifiedUnchangedNotRewritten": [
+    {
+      "productId": "byredo-havana-tonka-extract-70ml-0065207005",
+      "reference": "0065207005",
+      "httpStatus": 200,
+      "priceUSD": 465,
+      "availability": "InStock",
+      "checkedAtPreserved": "2026-12-16"
+    },
+    {
+      "productId": "prada-paradoxe-edp-90ml-1a1351",
+      "reference": "1A1351_2HDZ_F0Z99_P_ML090",
+      "httpStatus": 200,
+      "priceUSD": 185,
+      "availability": "https://schema.org/InStock",
+      "checkedAtPreserved": "2026-12-22"
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "staticStatus": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html)",
+      "catalogCheck": {
+        "url": "https://www.prada.com/us/en/womens/essentials/prada-galleria/c/10102US",
+        "httpStatus": 200,
+        "finding": "Catalog page continues to list Small Saffiano (e.g., 1BA896_NZV_F0002_V_EOO) and Medium smooth calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 remains absent."
+      },
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "cartier-trinity-classic-ring-size53-b4234253",
+      "reference": "B4234253 (family B4234200)",
+      "source": "https://www.cartier.com/en-us/jewelry/rings/trinity/trinity-ring-classic-model-CRB4234253.html",
+      "staticStatus": "HTTP 403 Access Denied (canonical path and /en-us/CRB4234253.html)",
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (2350)."
+    },
+    {
+      "productId": "tiffany-hardwear-small-link-medium-silver-60153085",
+      "reference": "60153085",
+      "source": "https://www.tiffany.com/jewelry/bracelets/tiffany-hardwear-sterling-silver-bracelets-60153085.html",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (1600)."
+    },
+    {
+      "productId": "bulgari-serpenti-viper-ring-rose-gold-45-46-362140",
+      "reference": "362140",
+      "source": "https://www.bulgari.com/en-us/product/362140",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (2790)."
+    },
+    {
+      "productId": "chanel-coco-crush-ring-mini-beige-gold-j11785",
+      "reference": "J11785",
+      "source": "https://www.chanel.com/us/fine-jewelry/p/J11785/coco-crush-ring/",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (1900)."
+    },
+    {
+      "productId": "bulgari-bzero1-gold-steel-ring-an860830",
+      "reference": "AN860830",
+      "source": "https://www.bulgari.com/en-us/product/AN860830",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-12-14) and priceUSD (2060)."
+    },
+    {
+      "productId": "chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167",
+      "reference": "FASHIONPHILE item 1962167",
+      "source": "https://www.fashionphile.com/products/chrome-hearts-sterling-silver-cemetery-cross-ring-65-11-1962167",
+      "staticStatus": 429,
+      "action": "Not retried; preserved checkedAt (2026-12-01) and priceUSD (2655)."
+    },
+    {
+      "productId": "chrome-hearts-ch-forever-ring-us11-justin-reed-5263256526",
+      "reference": "Justin Reed listing 5263256526",
+      "source": "https://justinreed.com/products/chrome-hearts-ch-forever-ring-5263256526",
+      "staticStatus": 429,
+      "action": "Not retried; preserved checkedAt (2026-10-26) and priceUSD (950)."
+    },
+    {
+      "productId": "chrome-hearts-paper-chain-bracelet-7in-justin-reed-64684684",
+      "reference": "Justin Reed listing 64684684",
+      "source": "https://justinreed.com/products/chrome-hearts-paper-chain-bracelet-64684684",
+      "staticStatus": 429,
+      "action": "Not retried; preserved checkedAt (2026-10-26) and priceUSD (2000)."
+    },
+    {
+      "productId": "jewelry-2026-boucheron-quatre-classique-xs",
+      "collection": "jewelry-years-2026",
+      "reference": "JRG03330",
+      "source": "https://www.boucheron.com/us/quatre-classique-xs-ring-jrg03330.html",
+      "staticStatus": 403,
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (5150)."
+    },
+    {
+      "productId": "jewelry-2026-pomellato-together-triple-band",
+      "collection": "jewelry-years-2026",
+      "reference": "PAC6010_O7WHR_DB000",
+      "source": "https://www.pomellato.com/us_en/pomellato-together-ring-pac6010-o7whr-db000",
+      "staticStatus": "HTTP 429 (redirected to pomellato.com/en-us/products/...)",
+      "browserStatus": "BROWSER_UNAVAILABLE (headless session not open in Hub window)",
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (16000)."
+    },
+    {
+      "productId": "jewelry-2026-tiffany-hardwear-medium-earrings-yellow-gold",
+      "collection": "jewelry-years-2026",
+      "reference": "Product family 73584531",
+      "source": "https://www.tiffany.com/jewelry/earrings/tiffany-hardwear-18k-yellow-gold-earrings-73584531.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (3950)."
+    },
+    {
+      "productId": "jewelry-2026-tiffany-hardwear-micro-yellow-gold",
+      "collection": "jewelry-years-2026",
+      "reference": "Product family 60416923",
+      "source": "https://www.tiffany.com/jewelry/bracelets/tiffany-hardwear-18k-yellow-gold-bracelets-60416923.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (4800)."
+    },
+    {
+      "productId": "jewelry-2026-swarovski-ariana-dragonfly-bangle",
+      "collection": "jewelry-years-2026",
+      "reference": "5737400",
+      "source": "https://www.swarovski.com/en-US/p-M5737400/Ariana-Grande-x-Swarovski-bangle-Mixed-cuts-Dragonfly-Multicolored-Rhodium-plated?variantID=5737400",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (219)."
+    },
+    {
+      "productId": "jewelry-2026-swarovski-ariana-dragonfly-earrings",
+      "collection": "jewelry-years-2026",
+      "reference": "5749185",
+      "source": "https://www.swarovski.com/en-US/p-M5749185/Ariana-Grande-x-Swarovski-drop-earrings-Mixed-cuts-Dragonfly-Multicolored-Rhodium-plated?variantID=5749185",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-20) and priceUSD (189)."
+    },
+    {
+      "productId": "watches-and-other-fragrance-static-blocked",
+      "reference": "cartier-tank-must-small-wsta0135 / cartier-santos-medium-wssa0029 / hermes-cape-cod / hermes-heure-h / hublot-tributo / dior-jadore / gucci-bloom / hermes-terre / diptyque-tam-dao / mfk-baccarat-rouge-540 / jo-malone-wood-sage",
+      "staticStatus": "HTTP 403 (Cartier, Hermes Cloudflare, Hublot, Dior, Gucci, MFK, Jo Malone) or HTTP 429 (Diptyque)",
+      "action": "Not retried; all existing prices and checkedAt dates preserved."
+    }
+  ],
+  "browserTabsOpened": 0,
+  "yearbookPreservation": "No 2022–2025 archive entry, 2026 selection, or 2026 evidence cutoff (2026-10-19) changed; only verified Le Labo SANTAL 33 (100 ml) and Byredo Bal d'Afrique (100 ml) review metadata updated."
+}

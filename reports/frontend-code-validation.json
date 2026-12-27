@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-27",
   "timezone": "Asia/Shanghai",
   "method": "Node VM executing actual generated HTML and data.js/render.js/main.js using a dependency-free minimal DOM fixture",
   "scope": "Behavior and offline URL checks only; no browser engine, layout, CSS or assistive-technology verification. No network calls.",
@@ -164,10 +164,10 @@
     "assets/js/render.js": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
     "assets/js/main.js": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4"
   },
-  "contentHash": "0edcbbfbeaff01f4e138c9c4709ed3a0e9f90b1a59faea1aff99d7c9e9673d34",
+  "contentHash": "d403abe1fefbb506378cc1307f4f87c1e6fff2bc213274a6c82fc4683fbc5620",
   "fixtureHashes": {
     "search.html": "baa6fd5a40118545e7c6a6c21228933cd60cb9f756b0efb5fd1e6ded3639456b",
-    "perfumery.html": "21f7cd3adea5d045dddf15275f02bae80cb4b38f05bb05c8cbd7d9f3ead05214",
+    "perfumery.html": "0c85e2517894764fc90c44e37fde5cdef7204d8d382b9e1e759d28755c6bb25f",
     "womens-style.html": "e83d28b1eddd9dadd89e93457402c65c1730ff400cb25c6aef1af3c2aa4e1822",
     "style/mob-wife.html": "7b7add385be10a4356de32dd23f22510389fa83ff1cfc8b1e2fc302da0aab7a4",
     "style/napoleon-core.html": "16031a202002dcd15f2b6415e28db349ac6d9471643fa530858179f183584b24",
@@ -187,6 +187,6 @@
     "cat/jewelry.html": "4592a0cdb0b039cbabdc12eb9842900941e1b6fed9193e651b442fbfb55beda5",
     "necklaces-by-year.html": "40ef7b7f3b5c713e5abd4ed266aaa21d60636de86d41abf507e32fef036b9727",
     "item/cartier-trinity-classic-ring-size53-b4234253.html": "24e07a5cc6a5a1551647d724071fb60e5ef5d7da0c497a0ff545951bab29e881",
-    "index.html": "e422a4bb127f2ca85a8de10fd303d3dec1eda0a6f8b69b2296927810ce61aae1"
+    "index.html": "edd5112910429c7d79be997f186f94779f1addf2a72f0f13e2aceb8c664cecbd"
   }
 }

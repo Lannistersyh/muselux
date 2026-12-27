@@ -6458,7 +6458,7 @@
       ],
       "priceUSD": 348,
       "priceStatus": "live",
-      "priceEvidence": "Live official U.S. ProductGroup JSON-LD has a 100 ml variant with SKU 100PS33100, offers.price 348.00 and priceCurrency USD. Its separate 50 ml variant is $250 and is not used for this record.",
+      "priceEvidence": "Direct official U.S. HTML and ProductGroup JSON-LD retrieved on 2026-12-26 identify the 100 ml variant SKU 100PS33100 with an InStock Offer of USD 348.00 before tax (unchanged from 2026-10-27); its separate 50 ml variant is $250 and is not used for this record.",
       "source": "https://www.lelabofragrances.com/santal-33-147.html",
       "introEn": "SANTAL 33 is a useful way to explore the space between woods, spice and soft floral notes. Le Labo describes cardamom, iris and violet alongside Australian sandalwood and cedarwood, then adds leathery and musky facets to its account of the scent. The 100 ml bottle keeps the presentation direct: clear glass, a metal-colored cap and a label that resembles a working laboratory record. Set it beside denim, cotton and an uncomplicated jacket, and let your own skin test decide how the composition fits your day.",
       "featuresEn": [
@@ -6483,7 +6483,7 @@
       "imageSha256": "9507dc3f9606fc157beb5c72f517cc13f9814aa2ec1d16b133eaf12db9aee3e6",
       "imageOriginalSha256": "159cd2227e256dcc7ff076a614bbc9aed575c98afea874e4c9e33e63e064576b",
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-10-27",
+      "checkedAt": "2026-12-26",
       "editorialNote": "Original editorial introduction and styling suggestion; no product testing is implied.",
       "introWordCount": 85,
       "stylingWordCount": 35,
@@ -6496,7 +6496,7 @@
         "The brand names cardamom, iris, violet, Australian sandalwood and cedarwood.",
         "The official gallery shows the bottle, the application of its paper label and its box."
       ],
-      "priceContextEn": "Official U.S. product page · checked 27 October 2026",
+      "priceContextEn": "Official U.S. product page · checked 26 December 2026",
       "priceRange": "US$348, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-12"
@@ -6520,7 +6520,7 @@
       ],
       "priceUSD": 330,
       "priceStatus": "live",
-      "priceEvidence": "Live official U.S. raw HTML ProductGroup JSON-LD identifies current SKU 0065204863, size 100 ml, offers.price 330 and priceCurrency USD. The same variant in __NEXT_DATA__ has final_price USD 330 and a dedicated media_gallery. Legacy number 10000038 appears only in the current variant’s image filenames.",
+      "priceEvidence": "Direct official U.S. HTML and ProductGroup JSON-LD retrieved on 2026-12-26 identify current SKU 0065204863, size 100 ml, with an InStock Offer of USD 330 before tax (unchanged from 2026-10-27); legacy number 10000038 appears only in the current variant's image filenames.",
       "source": "https://www.byredo.com/us_en/p/bal-d-afrique-eau-de-parfum?sku=0065204863",
       "introEn": "Bal d’Afrique gives a fragrance wardrobe a lively floral and woody direction. Byredo describes bright bergamot, African marigold and blackcurrant leading into violet and cyclamen, followed by cedarwood and vetiver. The 100 ml bottle pairs a clear cylindrical body with a rounded black cap and a restrained white label. Its clean visual rhythm works naturally beside pale cotton and relaxed tailoring, while the story behind the scent invites a more personal choice than matching a perfume to a dress code.",
       "featuresEn": [
@@ -6544,8 +6544,8 @@
       "imageRightsNote": "Official product imagery published on a public brand website. No open reuse license was identified; copyright remains with the rights holder.",
       "priceCurrency": "USD",
       "priceLabel": "U.S. retail reference, before tax",
-      "priceContextEn": "Official U.S. product page · checked 27 October 2026",
-      "checkedAt": "2026-10-27",
+      "priceContextEn": "Official U.S. product page · checked 26 December 2026",
+      "checkedAt": "2026-12-26",
       "editorialNote": "Original editorial introduction and styling suggestion; no product testing is implied.",
       "introWordCount": 80,
       "stylingWordCount": 31,
@@ -7349,7 +7349,7 @@
     }
   ],
   "styleEdit": {
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
     "currency": "USD",
     "products": 49,
     "perCategory": {
