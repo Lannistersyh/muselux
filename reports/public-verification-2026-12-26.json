@@ -1,0 +1,392 @@
+{
+  "commit": "4ec8f1e18c851cb270d7434aeebdf88c60f07ce2",
+  "checkedAt": "2026-12-26",
+  "checkedAtUTC": "2026-12-27T04:46:45.100368Z",
+  "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52058469072",
+  "method": "HTTPS GET each changed tracked public path plus core runtime assets and exact local byte/SHA-256 comparison with bounded propagation retries",
+  "changedPaths": 32,
+  "totalFiles": 42,
+  "verifiedFiles": 42,
+  "passed": true,
+  "failures": [],
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 57816,
+      "remoteBytes": 57816,
+      "sha256": "ae8354aea3819eab00ed29685b69444c9348e38d2161286b0810790d4ea2afcf",
+      "remoteSha256": "ae8354aea3819eab00ed29685b69444c9348e38d2161286b0810790d4ea2afcf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "status": 200,
+      "bytes": 96663,
+      "remoteBytes": 96663,
+      "sha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "remoteSha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.js",
+      "status": 200,
+      "bytes": 42271,
+      "remoteBytes": 42271,
+      "sha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "remoteSha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.zh.js",
+      "status": 200,
+      "bytes": 40899,
+      "remoteBytes": 40899,
+      "sha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "remoteSha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/main.js",
+      "status": 200,
+      "bytes": 11862,
+      "remoteBytes": 11862,
+      "sha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "remoteSha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/render.js",
+      "status": 200,
+      "bytes": 3617,
+      "remoteBytes": 3617,
+      "sha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "remoteSha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/byredo.html",
+      "status": 200,
+      "bytes": 16177,
+      "remoteBytes": 16177,
+      "sha256": "f519551ddfb3f38330965c6dc8c0bd83e088de87769bf772913baabc9db5167a",
+      "remoteSha256": "f519551ddfb3f38330965c6dc8c0bd83e088de87769bf772913baabc9db5167a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/le-labo.html",
+      "status": 200,
+      "bytes": 14892,
+      "remoteBytes": 14892,
+      "sha256": "401749ecf4c94f1ea1d3c949bfdc8f18208c801a79fc812ef52e4eb9ba49c9a1",
+      "remoteSha256": "401749ecf4c94f1ea1d3c949bfdc8f18208c801a79fc812ef52e4eb9ba49c9a1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/fragrance.html",
+      "status": 200,
+      "bytes": 21408,
+      "remoteBytes": 21408,
+      "sha256": "936073642a9b0694ddfec1ec0e6474466ebf8f5d621f4039af84f72ecc5162c3",
+      "remoteSha256": "936073642a9b0694ddfec1ec0e6474466ebf8f5d621f4039af84f72ecc5162c3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 88810,
+      "remoteBytes": 88810,
+      "sha256": "edd5112910429c7d79be997f186f94779f1addf2a72f0f13e2aceb8c664cecbd",
+      "remoteSha256": "edd5112910429c7d79be997f186f94779f1addf2a72f0f13e2aceb8c664cecbd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/byredo-bal-dafrique-edp-100ml-0065204863.html",
+      "status": 200,
+      "bytes": 22003,
+      "remoteBytes": 22003,
+      "sha256": "6f40fedb12f0f206ddabbcc559266719ef46e9a722ff660ec72c53d5ceb7380c",
+      "remoteSha256": "6f40fedb12f0f206ddabbcc559266719ef46e9a722ff660ec72c53d5ceb7380c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/byredo-havana-tonka-extract-70ml-0065207005.html",
+      "status": 200,
+      "bytes": 22697,
+      "remoteBytes": 22697,
+      "sha256": "c159a64cca313a8c8c9926546d1edd3830e8e4f2bf5baeb9059c4ea7a19994d1",
+      "remoteSha256": "c159a64cca313a8c8c9926546d1edd3830e8e4f2bf5baeb9059c4ea7a19994d1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/dior-jadore-edp-100ml-c099800246.html",
+      "status": 200,
+      "bytes": 21849,
+      "remoteBytes": 21849,
+      "sha256": "bd7ae7cdf22e7e140d53c2956b8bb1a9b1e14c50f1b4876be0df9d489d894919",
+      "remoteSha256": "bd7ae7cdf22e7e140d53c2956b8bb1a9b1e14c50f1b4876be0df9d489d894919",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/diptyque-tam-dao-edp-75ml-tamdaop75cv1.html",
+      "status": 200,
+      "bytes": 22986,
+      "remoteBytes": 22986,
+      "sha256": "fa553e9873989f66ebdebc36a5cb828bc32cb8c0224ef556e84e4722ff2a0819",
+      "remoteSha256": "fa553e9873989f66ebdebc36a5cb828bc32cb8c0224ef556e84e4722ff2a0819",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/gucci-bloom-edp-100ml-488830.html",
+      "status": 200,
+      "bytes": 21773,
+      "remoteBytes": 21773,
+      "sha256": "782f89c25f5845334af8815baa4329febd7f975f4dc50f3f6b0f315cf317e2a4",
+      "remoteSha256": "782f89c25f5845334af8815baa4329febd7f975f4dc50f3f6b0f315cf317e2a4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-terre-edt-338oz-v107188v0.html",
+      "status": 200,
+      "bytes": 21694,
+      "remoteBytes": 21694,
+      "sha256": "2ed4d0f34498be365899578efba3bac6e0d0af3ede86c78392529b28f8b0f389",
+      "remoteSha256": "2ed4d0f34498be365899578efba3bac6e0d0af3ede86c78392529b28f8b0f389",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jo-malone-wood-sage-sea-salt-cologne-100ml-l41501.html",
+      "status": 200,
+      "bytes": 22018,
+      "remoteBytes": 22018,
+      "sha256": "686dd08b9c9e2ae3a132b3f1c1a097a46f5512a21a471cf5bca9e74ab246ad77",
+      "remoteSha256": "686dd08b9c9e2ae3a132b3f1c1a097a46f5512a21a471cf5bca9e74ab246ad77",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/le-labo-santal-33-edp-100ml-100ps33100.html",
+      "status": 200,
+      "bytes": 22939,
+      "remoteBytes": 22939,
+      "sha256": "1934566117a168ec748fa4d6494fb186e660bfc418ef0ae65542d09fbb2ae157",
+      "remoteSha256": "1934566117a168ec748fa4d6494fb186e660bfc418ef0ae65542d09fbb2ae157",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/mfk-baccarat-rouge-540-edp-70ml-ra12232.html",
+      "status": 200,
+      "bytes": 22546,
+      "remoteBytes": 22546,
+      "sha256": "1d6ac42801364584d2c16a6e16de56b496ef3461382907318d11667e87278766",
+      "remoteSha256": "1d6ac42801364584d2c16a6e16de56b496ef3461382907318d11667e87278766",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/prada-paradoxe-edp-90ml-1a1351.html",
+      "status": 200,
+      "bytes": 22000,
+      "remoteBytes": 22000,
+      "sha256": "4dd84911e86c331a2a09ee107575ecab4b4850571b4ea88e716b80af19ff3e64",
+      "remoteSha256": "4dd84911e86c331a2a09ee107575ecab4b4850571b4ea88e716b80af19ff3e64",
+      "exactByteMatch": true
+    },
+    {
+      "path": "perfumery.html",
+      "status": 200,
+      "bytes": 69520,
+      "remoteBytes": 69520,
+      "sha256": "0c85e2517894764fc90c44e37fde5cdef7204d8d382b9e1e759d28755c6bb25f",
+      "remoteSha256": "0c85e2517894764fc90c44e37fde5cdef7204d8d382b9e1e759d28755c6bb25f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/frontend-code-validation.json",
+      "status": 200,
+      "bytes": 11236,
+      "remoteBytes": 11236,
+      "sha256": "cef40e57452d968263f7596968efa165a7f9d13153e8da2ef20beb595569812c",
+      "remoteSha256": "cef40e57452d968263f7596968efa165a7f9d13153e8da2ef20beb595569812c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/product-sources.json",
+      "status": 200,
+      "bytes": 43828,
+      "remoteBytes": 43828,
+      "sha256": "483aa27f6a110e1c51cdcda850953e701db3fd2b8d20ec46125e4bd717a336a9",
+      "remoteSha256": "483aa27f6a110e1c51cdcda850953e701db3fd2b8d20ec46125e4bd717a336a9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 48223,
+      "remoteBytes": 48223,
+      "sha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "remoteSha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/content.json",
+      "status": 200,
+      "bytes": 947576,
+      "remoteBytes": 947576,
+      "sha256": "d403abe1fefbb506378cc1307f4f87c1e6fff2bc213274a6c82fc4683fbc5620",
+      "remoteSha256": "d403abe1fefbb506378cc1307f4f87c1e6fff2bc213274a6c82fc4683fbc5620",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/jewelry-review-2026-12-26.json",
+      "status": 200,
+      "bytes": 11830,
+      "remoteBytes": 11830,
+      "sha256": "450f78a522fc6eed350a9810528017a3399197907fe9a8b297f68cac8cc9128e",
+      "remoteSha256": "450f78a522fc6eed350a9810528017a3399197907fe9a8b297f68cac8cc9128e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/perfumery-products.json",
+      "status": 200,
+      "bytes": 24054,
+      "remoteBytes": 24054,
+      "sha256": "ebfa750691b80ca2baed170aec2aa95ad832b694d2d4cf3db95f7c326f2dbeee",
+      "remoteSha256": "ebfa750691b80ca2baed170aec2aa95ad832b694d2d4cf3db95f7c326f2dbeee",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/byredo.html",
+      "status": 200,
+      "bytes": 15756,
+      "remoteBytes": 15756,
+      "sha256": "ba6dc658ebe8117b5a1167fa368d6bb7dedae46dd3d7c1a2de5e4202938e0f63",
+      "remoteSha256": "ba6dc658ebe8117b5a1167fa368d6bb7dedae46dd3d7c1a2de5e4202938e0f63",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/le-labo.html",
+      "status": 200,
+      "bytes": 14740,
+      "remoteBytes": 14740,
+      "sha256": "473a14d8c5e512bcefafd296495650dfd9cc528b66bf28a9ce435a35945ed367",
+      "remoteSha256": "473a14d8c5e512bcefafd296495650dfd9cc528b66bf28a9ce435a35945ed367",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/fragrance.html",
+      "status": 200,
+      "bytes": 21140,
+      "remoteBytes": 21140,
+      "sha256": "f35f4857a5015d21b832c78adeba8e48160587587d6f53dc01eabf41d29ed336",
+      "remoteSha256": "f35f4857a5015d21b832c78adeba8e48160587587d6f53dc01eabf41d29ed336",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/index.html",
+      "status": 200,
+      "bytes": 87768,
+      "remoteBytes": 87768,
+      "sha256": "82576a252f6409de6be55ce987b36c2990f4f8759b7a36815e9b0ca55066b1da",
+      "remoteSha256": "82576a252f6409de6be55ce987b36c2990f4f8759b7a36815e9b0ca55066b1da",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/byredo-bal-dafrique-edp-100ml-0065204863.html",
+      "status": 200,
+      "bytes": 21553,
+      "remoteBytes": 21553,
+      "sha256": "44eb29960c92d127e4175c6501e3abb18836ad6f5030dc98966463a2e9df1467",
+      "remoteSha256": "44eb29960c92d127e4175c6501e3abb18836ad6f5030dc98966463a2e9df1467",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/byredo-havana-tonka-extract-70ml-0065207005.html",
+      "status": 200,
+      "bytes": 22418,
+      "remoteBytes": 22418,
+      "sha256": "9473d8a323d0dec14186ff9435b708db30b289fb18aaeeee7cb3cb26a48077d5",
+      "remoteSha256": "9473d8a323d0dec14186ff9435b708db30b289fb18aaeeee7cb3cb26a48077d5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/dior-jadore-edp-100ml-c099800246.html",
+      "status": 200,
+      "bytes": 21413,
+      "remoteBytes": 21413,
+      "sha256": "6d5d133feb34673f780346d3ca99f7a8028f8603c8343ef95e2195cf40ddf8a8",
+      "remoteSha256": "6d5d133feb34673f780346d3ca99f7a8028f8603c8343ef95e2195cf40ddf8a8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/diptyque-tam-dao-edp-75ml-tamdaop75cv1.html",
+      "status": 200,
+      "bytes": 22428,
+      "remoteBytes": 22428,
+      "sha256": "0006693b201a491ee8d4c03cc72022f8ded6fb2ef3c4ad592b97d312a5377547",
+      "remoteSha256": "0006693b201a491ee8d4c03cc72022f8ded6fb2ef3c4ad592b97d312a5377547",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/gucci-bloom-edp-100ml-488830.html",
+      "status": 200,
+      "bytes": 21366,
+      "remoteBytes": 21366,
+      "sha256": "f3f13e5bc98adafc42d14f097cf7e7f0df4d542425f24437c4f16b45c1d80bb2",
+      "remoteSha256": "f3f13e5bc98adafc42d14f097cf7e7f0df4d542425f24437c4f16b45c1d80bb2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-terre-edt-338oz-v107188v0.html",
+      "status": 200,
+      "bytes": 21325,
+      "remoteBytes": 21325,
+      "sha256": "60ce97ac5ab17e0345c203923dc9e57d3c326aa22a52a9f87195246acc74b80e",
+      "remoteSha256": "60ce97ac5ab17e0345c203923dc9e57d3c326aa22a52a9f87195246acc74b80e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jo-malone-wood-sage-sea-salt-cologne-100ml-l41501.html",
+      "status": 200,
+      "bytes": 21593,
+      "remoteBytes": 21593,
+      "sha256": "fc2f8c95e91ebde0ffbfba4cb61ae76b1f7344b0391ac14c07c4d45b0c2958f4",
+      "remoteSha256": "fc2f8c95e91ebde0ffbfba4cb61ae76b1f7344b0391ac14c07c4d45b0c2958f4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/le-labo-santal-33-edp-100ml-100ps33100.html",
+      "status": 200,
+      "bytes": 22435,
+      "remoteBytes": 22435,
+      "sha256": "f3833cdb8acf5f02ef28a80924746b4be4a9230a209cdc9a0cdcf03da6bfab3d",
+      "remoteSha256": "f3833cdb8acf5f02ef28a80924746b4be4a9230a209cdc9a0cdcf03da6bfab3d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/mfk-baccarat-rouge-540-edp-70ml-ra12232.html",
+      "status": 200,
+      "bytes": 22068,
+      "remoteBytes": 22068,
+      "sha256": "4159ab05820691e507b82f268a99483995d6267bb5458122ae5a3ad8f1ae3d5b",
+      "remoteSha256": "4159ab05820691e507b82f268a99483995d6267bb5458122ae5a3ad8f1ae3d5b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/prada-paradoxe-edp-90ml-1a1351.html",
+      "status": 200,
+      "bytes": 21518,
+      "remoteBytes": 21518,
+      "sha256": "00999d797da4914c3e26dd673004015ac141dfb12f3e2de15bb891d7c1355974",
+      "remoteSha256": "00999d797da4914c3e26dd673004015ac141dfb12f3e2de15bb891d7c1355974",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/perfumery.html",
+      "status": 200,
+      "bytes": 67285,
+      "remoteBytes": 67285,
+      "sha256": "35e7ba22f147c603f4514a5378f7e26266886c18db9b20fe574087e82c88c63f",
+      "remoteSha256": "35e7ba22f147c603f4514a5378f7e26266886c18db9b20fe574087e82c88c63f",
+      "exactByteMatch": true
+    }
+  ]
+}

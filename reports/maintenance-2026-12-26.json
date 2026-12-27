@@ -1,0 +1,152 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-26",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-27T04:46:45Z",
+  "focus": "jewelry",
+  "secondaryFocus": "fragrance (stale static-accessible entries)",
+  "updates": [
+    {
+      "productId": "le-labo-santal-33-edp-100ml-100ps33100",
+      "collection": "style-edit",
+      "reference": "100PS33100",
+      "name": "SANTAL 33 Eau de Parfum, 100 ml",
+      "currentUSD": 348,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.lelabofragrances.com/santal-33-147.html",
+      "evidence": "tools/research/jewelry-review-2026-12-26.json",
+      "finding": "Direct curl GET and ProductGroup JSON-LD hasVariant retrieved (HTTP 200). Variant SKU 100PS33100 (100 ml) remains USD 348.00 before tax with InStock Offer and byte-identical official primary JPEG image (SHA-256 159cd2227e256dcc7ff076a614bbc9aed575c98afea874e4c9e33e63e064576b, unchanged from 2026-10-27). Refreshed review date and evidence only."
+    },
+    {
+      "productId": "byredo-bal-dafrique-edp-100ml-0065204863",
+      "collection": "style-edit",
+      "reference": "0065204863",
+      "name": "Bal d’Afrique Eau de Parfum, 100 ml",
+      "currentUSD": 330,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.byredo.com/us_en/p/bal-d-afrique-eau-de-parfum?sku=0065204863",
+      "evidence": "tools/research/jewelry-review-2026-12-26.json",
+      "finding": "Direct curl GET and ProductGroup JSON-LD hasVariant retrieved (HTTP 200). Variant SKU 0065204863 (100 ml) remains USD 330 before tax with InStock Offer and unchanged primary official image URL (unchanged from 2026-10-27). Refreshed review date and evidence only."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Catalog page continues to list Small Saffiano (e.g., 1BA896_NZV_F0002_V_EOO) and Medium smooth calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 remains absent. — Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "cartier-trinity-classic-ring-size53-b4234253",
+      "reference": "B4234253 (family B4234200)",
+      "status": "HTTP 403 Access Denied (canonical path and /en-us/CRB4234253.html); BROWSER_UNAVAILABLE (headless session not open in Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (2350)."
+    },
+    {
+      "productId": "tiffany-hardwear-small-link-medium-silver-60153085",
+      "reference": "60153085",
+      "status": "HTTP 403; BROWSER_UNAVAILABLE (headless session not open in Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (1600)."
+    },
+    {
+      "productId": "bulgari-serpenti-viper-ring-rose-gold-45-46-362140",
+      "reference": "362140",
+      "status": "HTTP 403; BROWSER_UNAVAILABLE (headless session not open in Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (2790)."
+    },
+    {
+      "productId": "chanel-coco-crush-ring-mini-beige-gold-j11785",
+      "reference": "J11785",
+      "status": "HTTP 403 — Not retried; preserved checkedAt (2026-10-19) and priceUSD (1900)."
+    },
+    {
+      "productId": "bulgari-bzero1-gold-steel-ring-an860830",
+      "reference": "AN860830",
+      "status": "HTTP 403 — Not retried; preserved checkedAt (2026-12-14) and priceUSD (2060)."
+    },
+    {
+      "productId": "chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167",
+      "reference": "FASHIONPHILE item 1962167",
+      "status": "HTTP 429 — Not retried; preserved checkedAt (2026-12-01) and priceUSD (2655)."
+    },
+    {
+      "productId": "chrome-hearts-ch-forever-ring-us11-justin-reed-5263256526",
+      "reference": "Justin Reed listing 5263256526",
+      "status": "HTTP 429 — Not retried; preserved checkedAt (2026-10-26) and priceUSD (950)."
+    },
+    {
+      "productId": "chrome-hearts-paper-chain-bracelet-7in-justin-reed-64684684",
+      "reference": "Justin Reed listing 64684684",
+      "status": "HTTP 429 — Not retried; preserved checkedAt (2026-10-26) and priceUSD (2000)."
+    },
+    {
+      "productId": "jewelry-2026-boucheron-quatre-classique-xs",
+      "reference": "JRG03330",
+      "status": "HTTP 403; BROWSER_UNAVAILABLE (headless session not open in Hub window) — Not retried; preserved checkedAt (2026-10-20) and priceUSD (5150).",
+      "collection": "jewelry-years-2026"
+    },
+    {
+      "productId": "jewelry-2026-pomellato-together-triple-band",
+      "reference": "PAC6010_O7WHR_DB000",
+      "status": "HTTP 429 (redirected to pomellato.com/en-us/products/...); BROWSER_UNAVAILABLE (headless session not open in Hub window) — Not retried; preserved checkedAt (2026-10-20) and priceUSD (16000).",
+      "collection": "jewelry-years-2026"
+    },
+    {
+      "productId": "jewelry-2026-tiffany-hardwear-medium-earrings-yellow-gold",
+      "reference": "Product family 73584531",
+      "status": "HTTP 403 — Not retried; preserved checkedAt (2026-10-20) and priceUSD (3950).",
+      "collection": "jewelry-years-2026"
+    },
+    {
+      "productId": "jewelry-2026-tiffany-hardwear-micro-yellow-gold",
+      "reference": "Product family 60416923",
+      "status": "HTTP 403 — Not retried; preserved checkedAt (2026-10-20) and priceUSD (4800).",
+      "collection": "jewelry-years-2026"
+    },
+    {
+      "productId": "jewelry-2026-swarovski-ariana-dragonfly-bangle",
+      "reference": "5737400",
+      "status": "HTTP 403 — Not retried; preserved checkedAt (2026-10-20) and priceUSD (219).",
+      "collection": "jewelry-years-2026"
+    },
+    {
+      "productId": "jewelry-2026-swarovski-ariana-dragonfly-earrings",
+      "reference": "5749185",
+      "status": "HTTP 403 — Not retried; preserved checkedAt (2026-10-20) and priceUSD (189).",
+      "collection": "jewelry-years-2026"
+    },
+    {
+      "productId": "watches-and-other-fragrance-static-blocked",
+      "reference": "cartier-tank-must-small-wsta0135 / cartier-santos-medium-wssa0029 / hermes-cape-cod / hermes-heure-h / hublot-tributo / dior-jadore / gucci-bloom / hermes-terre / diptyque-tam-dao / mfk-baccarat-rouge-540 / jo-malone-wood-sage",
+      "status": "HTTP 403 (Cartier, Hermes Cloudflare, Hublot, Dior, Gucci, MFK, Jo Malone) or HTTP 429 (Diptyque) — Not retried; all existing prices and checkedAt dates preserved."
+    }
+  ],
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "4ec8f1e18c851cb270d7434aeebdf88c60f07ce2",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52058469072",
+    "changedPathsVerified": 32,
+    "publicFilesChecked": 42,
+    "publicFilesMatching": 42,
+    "publicVerificationReport": "reports/public-verification-2026-12-26.json"
+  }
+}
