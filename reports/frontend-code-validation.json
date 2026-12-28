@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2026-12-28",
   "timezone": "Asia/Shanghai",
   "method": "Node VM executing actual generated HTML and data.js/render.js/main.js using a dependency-free minimal DOM fixture",
   "scope": "Behavior and offline URL checks only; no browser engine, layout, CSS or assistive-technology verification. No network calls.",
@@ -167,7 +167,7 @@
   "contentHash": "d403abe1fefbb506378cc1307f4f87c1e6fff2bc213274a6c82fc4683fbc5620",
   "fixtureHashes": {
     "search.html": "baa6fd5a40118545e7c6a6c21228933cd60cb9f756b0efb5fd1e6ded3639456b",
-    "perfumery.html": "0c85e2517894764fc90c44e37fde5cdef7204d8d382b9e1e759d28755c6bb25f",
+    "perfumery.html": "72ade4810a3bbabab40943363b4c7eb603caac5aae09fb4456a1e4ba68125c0b",
     "womens-style.html": "e83d28b1eddd9dadd89e93457402c65c1730ff400cb25c6aef1af3c2aa4e1822",
     "style/mob-wife.html": "7b7add385be10a4356de32dd23f22510389fa83ff1cfc8b1e2fc302da0aab7a4",
     "style/napoleon-core.html": "16031a202002dcd15f2b6415e28db349ac6d9471643fa530858179f183584b24",
