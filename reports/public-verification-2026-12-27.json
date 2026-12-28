@@ -1,0 +1,176 @@
+{
+  "commit": "4f589a580b80240e8be30065cb95ea80b4b83138",
+  "checkedAt": "2026-12-27",
+  "checkedAtUTC": "2026-12-28T01:37:08.362419Z",
+  "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52203270405",
+  "method": "HTTPS GET each changed tracked public path plus core runtime assets, focal category pages, and verified lipstick image assets with exact local byte/SHA-256 comparison",
+  "changedPaths": 6,
+  "totalFiles": 18,
+  "verifiedFiles": 18,
+  "passed": true,
+  "failures": [],
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 59201,
+      "remoteBytes": 59201,
+      "sha256": "991c08d4b064bf4198c5c9458fd06e1ea67d918684f7fc2f9faf4d0dbaeb79d1",
+      "remoteSha256": "991c08d4b064bf4198c5c9458fd06e1ea67d918684f7fc2f9faf4d0dbaeb79d1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "status": 200,
+      "bytes": 96663,
+      "remoteBytes": 96663,
+      "sha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "remoteSha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/beauty/lipstick-byredo-0065212517.webp",
+      "status": 200,
+      "bytes": 34310,
+      "remoteBytes": 34310,
+      "sha256": "c817d50c6e5cf88c31e15c981e68ddd8125b6b5249bdfa8e5f014e0a6fdbcb17",
+      "remoteSha256": "c817d50c6e5cf88c31e15c981e68ddd8125b6b5249bdfa8e5f014e0a6fdbcb17",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/beauty/lipstick-prada-1a2002_2iaf_fb106_p_ooo.webp",
+      "status": 200,
+      "bytes": 18870,
+      "remoteBytes": 18870,
+      "sha256": "ff4361aa2ff20747703c4c4f9acad336470d972d5c7b1e94b850783804d47089",
+      "remoteSha256": "ff4361aa2ff20747703c4c4f9acad336470d972d5c7b1e94b850783804d47089",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.js",
+      "status": 200,
+      "bytes": 42271,
+      "remoteBytes": 42271,
+      "sha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "remoteSha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.zh.js",
+      "status": 200,
+      "bytes": 40899,
+      "remoteBytes": 40899,
+      "sha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "remoteSha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/main.js",
+      "status": 200,
+      "bytes": 11862,
+      "remoteBytes": 11862,
+      "sha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "remoteSha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/render.js",
+      "status": 200,
+      "bytes": 3617,
+      "remoteBytes": 3617,
+      "sha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "remoteSha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/watches.html",
+      "status": 200,
+      "bytes": 17497,
+      "remoteBytes": 17497,
+      "sha256": "dcba856652e147e942fe56138d7ed1b1f65177cce0f76190f13f69212f02ec72",
+      "remoteSha256": "dcba856652e147e942fe56138d7ed1b1f65177cce0f76190f13f69212f02ec72",
+      "exactByteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 88810,
+      "remoteBytes": 88810,
+      "sha256": "edd5112910429c7d79be997f186f94779f1addf2a72f0f13e2aceb8c664cecbd",
+      "remoteSha256": "edd5112910429c7d79be997f186f94779f1addf2a72f0f13e2aceb8c664cecbd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "perfumery.html",
+      "status": 200,
+      "bytes": 69520,
+      "remoteBytes": 69520,
+      "sha256": "72ade4810a3bbabab40943363b4c7eb603caac5aae09fb4456a1e4ba68125c0b",
+      "remoteSha256": "72ade4810a3bbabab40943363b4c7eb603caac5aae09fb4456a1e4ba68125c0b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/frontend-code-validation.json",
+      "status": 200,
+      "bytes": 11236,
+      "remoteBytes": 11236,
+      "sha256": "afa6c3a6300e794036489f0f9e6ce7c9abe3c46a23201d25288cb731350c6afe",
+      "remoteSha256": "afa6c3a6300e794036489f0f9e6ce7c9abe3c46a23201d25288cb731350c6afe",
+      "exactByteMatch": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 48223,
+      "remoteBytes": 48223,
+      "sha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "remoteSha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/lipstick-prices.json",
+      "status": 200,
+      "bytes": 42675,
+      "remoteBytes": 42675,
+      "sha256": "c1460670ff96d89761f6df787dfbfb5d9823148fca857f7ce4bb9d00ebdd347b",
+      "remoteSha256": "c1460670ff96d89761f6df787dfbfb5d9823148fca857f7ce4bb9d00ebdd347b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/watches-review-2026-12-27.json",
+      "status": 200,
+      "bytes": 9722,
+      "remoteBytes": 9722,
+      "sha256": "79bf9f51279ec4229198fc4a98794c9aa79ae2f94ae3caaf47a86b2e9f0d1a76",
+      "remoteSha256": "79bf9f51279ec4229198fc4a98794c9aa79ae2f94ae3caaf47a86b2e9f0d1a76",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/watches.html",
+      "status": 200,
+      "bytes": 17285,
+      "remoteBytes": 17285,
+      "sha256": "8500ce00c46bce612ac667f1efbdf34c963328b904ad1cf8ea2ccb08f4ad0dbe",
+      "remoteSha256": "8500ce00c46bce612ac667f1efbdf34c963328b904ad1cf8ea2ccb08f4ad0dbe",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/index.html",
+      "status": 200,
+      "bytes": 87768,
+      "remoteBytes": 87768,
+      "sha256": "82576a252f6409de6be55ce987b36c2990f4f8759b7a36815e9b0ca55066b1da",
+      "remoteSha256": "82576a252f6409de6be55ce987b36c2990f4f8759b7a36815e9b0ca55066b1da",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/perfumery.html",
+      "status": 200,
+      "bytes": 67285,
+      "remoteBytes": 67285,
+      "sha256": "49a9d287700777741049ebe64cb112cd4b78f0d15de5a8630c9f0929c737dfac",
+      "remoteSha256": "49a9d287700777741049ebe64cb112cd4b78f0d15de5a8630c9f0929c737dfac",
+      "exactByteMatch": true
+    }
+  ]
+}

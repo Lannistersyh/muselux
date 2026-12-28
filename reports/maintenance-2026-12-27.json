@@ -1,0 +1,106 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-27",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-28T01:37:08Z",
+  "focus": "watches",
+  "secondaryFocus": "perfumery & beauty lipstick container references (stale static-accessible entries)",
+  "updates": [
+    {
+      "productId": "byredo-redolence",
+      "collection": "perfumery-lipstick-prices",
+      "reference": "0065212517",
+      "name": "Lipstick Satin — Redolence",
+      "currentUSD": 60,
+      "priceStatus": "official-snapshot",
+      "availability": "InStock",
+      "source": "https://www.byredo.com/us_en/p/lipstick-satin?sku=0065212517",
+      "evidence": "tools/research/watches-review-2026-12-27.json",
+      "finding": "Direct curl GET and ProductGroup JSON-LD hasVariant retrieved (HTTP 200). Variant SKU 0065212517 (Redolence) remains USD 60 before tax with InStock Offer and byte-identical primary official image (SHA-256 37ee8ac13eb9025498a97081924600382e0e47a25c5dbe9e776afc68d77482b8, unchanged from 2026-11-08). Refreshed checkedAt and imageCheckedAt to 2026-12-27 only."
+    },
+    {
+      "productId": "prada",
+      "collection": "perfumery-lipstick-prices",
+      "reference": "1A2002_2IAF_FB106_P_OOO",
+      "name": "Monochrome Soft Matte — B106 Caramel",
+      "currentUSD": 50,
+      "priceStatus": "official-snapshot",
+      "availability": "https://schema.org/OutOfStock",
+      "source": "https://www.prada.com/us/en/p/prada-monochrome-soft-matte-lipstick/1A2002_2IAF_FB106_P_OOO",
+      "evidence": "tools/research/watches-review-2026-12-27.json",
+      "finding": "Direct curl GET and Product JSON-LD retrieved (HTTP 200). SKU 1A2002_2IAF_FB106_P_OOO (B106 - CARAMEL) remains USD 50.00 before tax (OutOfStock in Offer JSON-LD at review) with byte-identical primary official image (SHA-256 19474dd7a3d0f4d3e188c255c12b44891196ba94e79ab7aa2e3b04db298b09db, unchanged from 2026-11-08). Refreshed checkedAt and imageCheckedAt to 2026-12-27 only."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "cartier-tank-must-small-wsta0135",
+      "collection": "style-edit (watches)",
+      "reference": "WSTA0135",
+      "status": "HTTP 403 Access Denied; BROWSER_UNAVAILABLE (conversation is not open in any Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (3750)."
+    },
+    {
+      "productId": "cartier-santos-medium-wssa0029",
+      "collection": "style-edit (watches)",
+      "reference": "WSSA0029",
+      "status": "HTTP 403 Access Denied; BROWSER_UNAVAILABLE (conversation is not open in any Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (8400)."
+    },
+    {
+      "productId": "hermes-cape-cod-41-etoupe-w044350ww00",
+      "collection": "style-edit (watches)",
+      "reference": "W044350WW00",
+      "status": "HTTP 403 Cloudflare challenge; BROWSER_UNAVAILABLE (conversation is not open in any Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (4150)."
+    },
+    {
+      "productId": "hermes-heure-h-medium-etoupe-w404223ww00",
+      "collection": "style-edit (watches)",
+      "reference": "W404223WW00",
+      "status": "HTTP 403 Cloudflare challenge; BROWSER_UNAVAILABLE (conversation is not open in any Hub window) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (4000)."
+    },
+    {
+      "productId": "hublot-tributo-white-gold-38-262-wx-6870-rx-mdm",
+      "collection": "style-edit (watches)",
+      "reference": "262.WX.6870.RX.MDM",
+      "status": "HTTP 403 Access Denied; BROWSER_UNAVAILABLE (conversation is not open in any Hub window) — Not retried; preserved checkedAt (2026-12-15) and priceUSD (30900)."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "HTTP 200 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Catalog page /c/10102US lists 161 1BA* SKU tokens including Small Saffiano (1BA896_NZV_F0002_V_EOO / 1BA274_NZV...) and Medium calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 remains absent. — Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "other-beauty-static-blocked",
+      "reference": "prada-u000 / prada-astral / tomford-blush / ysl-nm / ysl-loveshine / guerlain-kisskiss / valentino-spike / louboutin-velvet / louboutin-stiletto",
+      "status": "HTTP 403 (Prada Beauty, Guerlain, YSL Beauté, Valentino Beauty, Christian Louboutin Under maintenance) or HTTP 429 (Tom Ford Beauty) — Not retried; all existing prices and checkedAt dates preserved."
+    }
+  ],
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "4f589a580b80240e8be30065cb95ea80b4b83138",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52203270405",
+    "changedPathsVerified": 6,
+    "publicFilesChecked": 18,
+    "publicFilesMatching": 18,
+    "publicVerificationReport": "reports/public-verification-2026-12-27.json"
+  }
+}
