@@ -1,0 +1,112 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-28",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-29T01:23:39Z",
+  "focus": "fragrance",
+  "secondaryFocus": "monitored Prada Galleria (1BA896_2CYS_F0002_V_YO0), Baccarat MFK secondary corroboration, and untested lipstick static accessibility",
+  "updates": [
+    {
+      "productId": "byredo-havana-tonka-extract-70ml-0065207005",
+      "collection": "style-edit",
+      "reference": "0065207005",
+      "name": "Havana Tonka Perfume Extract, 70 ml",
+      "currentUSD": 465,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
+      "evidence": "tools/research/fragrance-review-2026-12-28.json",
+      "finding": "Direct curl GET and Product JSON-LD retrieved (HTTP 200). SKU 0065207005 (70 ml perfume extract) remains USD 465 before tax with InStock Offer and byte-identical primary and secondary official JPEG images (SHA-256 f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed and 5e9a26e68d9a7af1553b7647724595312893bad0703b963f49cea87cc8ade9bb, unchanged from 2026-12-16). Refreshed checkedAt and priceEvidence only."
+    },
+    {
+      "productId": "prada-paradoxe-edp-90ml-1a1351",
+      "collection": "style-edit",
+      "reference": "1A1351_2HDZ_F0Z99_P_ML090",
+      "name": "Prada Paradoxe Eau de Parfum, 90 ml",
+      "currentUSD": 185,
+      "priceStatus": "live",
+      "availability": "https://schema.org/InStock",
+      "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
+      "evidence": "tools/research/fragrance-review-2026-12-28.json",
+      "finding": "Direct curl GET and Product JSON-LD retrieved (HTTP 200). SKU 1A1351_2HDZ_F0Z99_P_ML090 (Paradoxe EDP 90 ml - Neutral) remains USD 185.00 before tax with InStock Offer and byte-identical primary and secondary official image renditions (SHA-256 8a9d3e91390bd549c180625ce8ff867de3435b33991780127287b577a26af7d4 and a53d2381c7901ffb1ea52f460d413d88a21cd0253dddb58ebfff592af21afb18, unchanged from 2026-12-22). Refreshed checkedAt and priceEvidence only."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "dior-jadore-edp-100ml-c099800246",
+      "collection": "style-edit (fragrance)",
+      "reference": "C099800246",
+      "status": "HTTP 403 static; BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (185)."
+    },
+    {
+      "productId": "gucci-bloom-edp-100ml-488830",
+      "collection": "style-edit (fragrance)",
+      "reference": "488830 99999 0099",
+      "status": "HTTP 403 static; BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (168)."
+    },
+    {
+      "productId": "hermes-terre-edt-338oz-v107188v0",
+      "collection": "style-edit (fragrance)",
+      "reference": "V107188V0",
+      "status": "HTTP 403 Cloudflare challenge; BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened) — Not retried; preserved checkedAt (2026-10-19) and priceUSD (145)."
+    },
+    {
+      "productId": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
+      "collection": "style-edit (fragrance)",
+      "reference": "TAMDAOP75CV1",
+      "status": "HTTP 429 static; BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened) — Not retried; preserved checkedAt (2026-10-27) and priceUSD (260)."
+    },
+    {
+      "productId": "mfk-baccarat-rouge-540-edp-70ml-ra12232",
+      "collection": "style-edit (fragrance)",
+      "reference": "RA12232",
+      "status": "Primary MFK URL HTTP 403 static; BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened). Secondary Baccarat U.S. Product JSON-LD (mpn 2810839) returned HTTP 200 showing USD 360.00 InStock. Primary checkedAt (2026-10-27) and priceUSD (360) preserved."
+    },
+    {
+      "productId": "jo-malone-wood-sage-sea-salt-cologne-100ml-l41501",
+      "collection": "style-edit (fragrance)",
+      "reference": "L41501",
+      "status": "HTTP 403 static; BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened) — Not retried; preserved checkedAt (2026-10-27) and priceUSD (175)."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "HTTP 301 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Catalog page /c/10102US (HTTP 200) lists 169 1BA* SKU tokens including Small Saffiano (1BA896_NZV_F0002_V_EOO) and Medium calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 remains absent. — Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "other-lipstick-static-blocked",
+      "reference": "lv-rouge (LLA042) / chanel (160212)",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-11-08) and existing prices."
+    }
+  ],
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "8eb6fba3077afddaee4ac4d82e5f097a9abf386f",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52424547233",
+    "changedPathsVerified": 30,
+    "publicFilesChecked": 42,
+    "publicFilesMatching": 42,
+    "publicVerificationReport": "reports/public-verification-2026-12-28.json"
+  }
+}
