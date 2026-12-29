@@ -5588,7 +5588,7 @@
       ],
       "priceUSD": 185,
       "priceStatus": "live",
-      "priceEvidence": "Direct official U.S. product HTML retrieved on 22 December 2026 contains Product JSON-LD for SKU 1A1351_2HDZ_F0Z99_P_ML090 (Paradoxe EDP 90 ml - Neutral) with offers.price 185.00, priceCurrency USD, and availability InStock. Price is unchanged from 19 October 2026; this is a listed retail reference, not a checkout or stock guarantee.",
+      "priceEvidence": "Direct official U.S. product HTML retrieved on 28 December 2026 contains Product JSON-LD for SKU 1A1351_2HDZ_F0Z99_P_ML090 (Paradoxe EDP 90 ml - Neutral) with offers.price 185.00, priceCurrency USD, and availability InStock (unchanged from 22 December 2026); stored primary and secondary image renditions match official assets byte-for-byte. This is a listed retail reference, not a checkout or stock guarantee.",
       "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
       "image": "assets/img/products/fragrance-prada-paradoxe-90ml.jpg",
       "imageWidth": 600,
@@ -5603,7 +5603,7 @@
       "born": "Contemporary collection",
       "designer": "House design studio",
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-28",
       "imageSource": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.600.600.jpg",
       "imageCredit": "© Prada, official product imagery",
       "imageRightsNote": "Official product image supplied on the brand’s public product page. No open reuse license or redistribution grant was identified; copyright remains with the rights holder.",
@@ -5623,7 +5623,7 @@
         "The heart includes neroli, orange blossom and jasmine sambac.",
         "The base lists amber, benzoin, vanilla and white musk accords."
       ],
-      "priceContextEn": "Official U.S. product page · checked 22 December 2026",
+      "priceContextEn": "Official U.S. product page · checked 28 December 2026",
       "priceRange": "US$185, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-12"
@@ -6708,7 +6708,7 @@
       ],
       "priceUSD": 465,
       "priceStatus": "live",
-      "priceEvidence": "The official U.S. Byredo product page returned the exact SKU 0065207005, identifies Havana Tonka as a 70 ml perfume extract, and exposes an in-stock USD offer at $465 in product structured data. The visible U.S. page provides an Add to cart action. Retrieved 16 December 2026.",
+      "priceEvidence": "Direct official U.S. Byredo HTML and Product JSON-LD retrieved on 2026-12-28 return the exact SKU 0065207005, identify Havana Tonka as a 70 ml perfume extract, and expose an InStock USD offer at $465 before tax (unchanged from 2026-12-16); both official gallery JPEG images match the stored files byte-for-byte.",
       "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
       "introEn": "Havana Tonka brings Byredo’s Night Veils collection into a warm, concentrated register. The brand frames it as an extrait, opening with bergamot, rum, pink peppercorn and crème brûlée before moving through tobacco leaves, violet, cashmere woods and white suede. Roasted tonka absolute, skin musks, patchouli and benzoin resinoid shape the base. Its amber liquid and polished gold-tone cap give the clear 70 ml bottle a quiet richness; the exact reference is a high-concentration format rather than an Eau de Parfum. Try it on skin first, since the official note list describes the composition but not how it wears on an individual.",
       "featuresEn": [
@@ -6733,7 +6733,7 @@
       "imageSha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
       "imageOriginalSha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-28",
       "editorialNote": "Original editorial introduction and styling suggestion; no product testing is implied.",
       "introWordCount": 101,
       "stylingWordCount": 40,
@@ -6746,7 +6746,7 @@
         "Top notes: bergamot, rum, pink peppercorn and crème brûlée.",
         "Heart and base notes include tobacco leaves, violet, cashmere woods, white suede, skin musks, roasted tonka absolute, patchouli and benzoin resinoid."
       ],
-      "priceContextEn": "Official U.S. product page · checked 16 December 2026",
+      "priceContextEn": "Official U.S. product page · checked 28 December 2026",
       "priceRange": "US$465, pictured variant, before tax. 仅供参考，请以品牌官方渠道为准。",
       "relatedArticles": [
         "mag-12"
@@ -7349,7 +7349,7 @@
     }
   ],
   "styleEdit": {
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-28",
     "currency": "USD",
     "products": 49,
     "perCategory": {

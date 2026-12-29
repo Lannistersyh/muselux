@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-28",
   "products": [
     {
       "id": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
@@ -265,7 +265,7 @@
       ],
       "priceUSD": 465,
       "priceStatus": "live",
-      "priceEvidence": "The official U.S. Byredo product page returned the exact SKU 0065207005, identifies Havana Tonka as a 70 ml perfume extract, and exposes an in-stock USD offer at $465 in product structured data. The visible U.S. page provides an Add to cart action. Retrieved 16 December 2026.",
+      "priceEvidence": "Direct official U.S. Byredo HTML and Product JSON-LD retrieved on 2026-12-28 return the exact SKU 0065207005, identify Havana Tonka as a 70 ml perfume extract, and expose an InStock USD offer at $465 before tax (unchanged from 2026-12-16); both official gallery JPEG images match the stored files byte-for-byte.",
       "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
       "introEn": "Havana Tonka brings Byredo’s Night Veils collection into a warm, concentrated register. The brand frames it as an extrait, opening with bergamot, rum, pink peppercorn and crème brûlée before moving through tobacco leaves, violet, cashmere woods and white suede. Roasted tonka absolute, skin musks, patchouli and benzoin resinoid shape the base. Its amber liquid and polished gold-tone cap give the clear 70 ml bottle a quiet richness; the exact reference is a high-concentration format rather than an Eau de Parfum. Try it on skin first, since the official note list describes the composition but not how it wears on an individual.",
       "featuresEn": [
@@ -290,7 +290,7 @@
       "imageSha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
       "imageOriginalSha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-28",
       "editorialNote": "Original editorial introduction and styling suggestion; no product testing is implied.",
       "introWordCount": 101,
       "stylingWordCount": 40
@@ -323,6 +323,12 @@
       "checkedAt": "2026-12-26",
       "evidence": "jewelry-review-2026-12-26.json",
       "update": "Rechecked official Byredo U.S. HTML and ProductGroup JSON-LD directly. Variant SKU 0065204863 (100 ml) remains USD 330 before tax with InStock Offer and unchanged primary official image URL; refreshed review date and evidence only."
+    },
+    {
+      "id": "byredo-havana-tonka-extract-70ml-0065207005",
+      "checkedAt": "2026-12-28",
+      "evidence": "fragrance-review-2026-12-28.json",
+      "update": "Rechecked official Byredo U.S. HTML and Product JSON-LD directly. SKU 0065207005 (70 ml perfume extract) remains USD 465 before tax with InStock Offer and byte-identical official source images; refreshed review date and evidence only."
     }
   ]
 }

@@ -1,0 +1,205 @@
+{
+  "capturedAt": "2026-12-28",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "fragrance",
+  "secondaryCheck": "monitored Prada Galleria (1BA896_2CYS_F0002_V_YO0), Baccarat MFK secondary corroboration, and untested lipstick static accessibility",
+  "verifiedItems": [
+    {
+      "productId": "byredo-havana-tonka-extract-70ml-0065207005",
+      "collection": "style-edit",
+      "brand": "Byredo",
+      "reference": "0065207005",
+      "sku": "0065207005",
+      "source": "https://www.byredo.com/us_en/p/havana-tonka-night-veils-perfume-extract-70ml?sku=0065207005",
+      "method": "Direct curl GET and Product JSON-LD parsing; exact official primary and secondary JPEG image download SHA-256 check.",
+      "httpStatus": 200,
+      "htmlBytes": 1111586,
+      "htmlSha256": "6ce089144fc3e95ca94d4ac9b697b9d9701685a21e22e94ba71fc1bcf7364bfe",
+      "previous": {
+        "priceUSD": 465,
+        "checkedAt": "2026-12-16"
+      },
+      "factsVerified": {
+        "name": "Havana Tonka",
+        "sku": "0065207005",
+        "size": "70 ml",
+        "priceUSD": 465,
+        "currency": "USD",
+        "availability": "InStock"
+      },
+      "sourceImages": [
+        {
+          "url": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_26_70ml_rewamp_havanatonka_asset01_0070.jpg",
+          "httpStatus": 200,
+          "bytes": 209963,
+          "sha256": "f4381cbb5d912fa8940f755d11037cd84c72a127d7b3b41008c66a7fe92350ed",
+          "localPath": "assets/img/products/fragrance-byredo-havana-tonka-extract-70ml-0065207005.jpg",
+          "matchesLocalBytes": true
+        },
+        {
+          "url": "https://www.byredo.com/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/b/y/byr_26_70ml_havanatonka_asset03_0296.jpg",
+          "httpStatus": 200,
+          "bytes": 466519,
+          "sha256": "5e9a26e68d9a7af1553b7647724595312893bad0703b963f49cea87cc8ade9bb",
+          "localPath": "assets/img/views/fragrance-byredo-havana-tonka-extract-70ml-0065207005-alt.jpg",
+          "matchesLocalBytes": true
+        }
+      ],
+      "observation": "Listed U.S. retail price for Havana Tonka Perfume Extract 70 ml (SKU 0065207005) remains USD 465 before tax with InStock Offer and byte-identical primary and secondary official images (unchanged from 2026-12-16). Refreshed review date and evidence only; local photography and editorial copy unchanged.",
+      "limitation": "A Product JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees."
+    },
+    {
+      "productId": "prada-paradoxe-edp-90ml-1a1351",
+      "collection": "style-edit",
+      "brand": "Prada",
+      "reference": "1A1351_2HDZ_F0Z99_P_ML090",
+      "sku": "1A1351_2HDZ_F0Z99_P_ML090",
+      "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
+      "method": "Direct curl GET and Product JSON-LD parsing; exact official primary and secondary JPEG rendition SHA-256 check.",
+      "httpStatus": 200,
+      "htmlBytes": 844842,
+      "htmlSha256": "9f97221f4b3c8854dc59a0b45fb7c56a13ebea4c2d1f3a08845d6c787068cf26",
+      "previous": {
+        "priceUSD": 185,
+        "checkedAt": "2026-12-22"
+      },
+      "factsVerified": {
+        "name": "Paradoxe EDP 90 ml - Neutral",
+        "sku": "1A1351_2HDZ_F0Z99_P_ML090",
+        "size": "90 ml",
+        "priceUSD": 185,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImages": [
+        {
+          "url": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.600.600.jpg",
+          "httpStatus": 200,
+          "bytes": 33419,
+          "sha256": "8a9d3e91390bd549c180625ce8ff867de3435b33991780127287b577a26af7d4",
+          "localPath": "assets/img/products/fragrance-prada-paradoxe-90ml.jpg",
+          "matchesLocalBytes": true
+        },
+        {
+          "url": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLDA.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1000.1000.jpg",
+          "httpStatus": 200,
+          "bytes": 113179,
+          "sha256": "a53d2381c7901ffb1ea52f460d413d88a21cd0253dddb58ebfff592af21afb18",
+          "localPath": "assets/img/views/root-prada-paradoxe-edp-90ml-1a1351.jpg",
+          "matchesLocalBytes": true
+        }
+      ],
+      "observation": "Listed U.S. retail price for Paradoxe EDP 90 ml (SKU 1A1351_2HDZ_F0Z99_P_ML090) remains USD 185.00 before tax with InStock Offer and byte-identical primary and secondary official image renditions (unchanged from 2026-12-22). Refreshed review date and evidence only; local photography and editorial copy unchanged.",
+      "limitation": "A Product JSON-LD Offer and InStock status are point-in-time observations, not checkout or inventory guarantees."
+    }
+  ],
+  "recentlyVerifiedUnchangedNotRewritten": [
+    {
+      "productId": "le-labo-santal-33-edp-100ml-100ps33100",
+      "reference": "100PS33100",
+      "checkedAtPreserved": "2026-12-26",
+      "priceUSD": 348,
+      "note": "Recently verified two days earlier on 2026-12-26; left untouched."
+    },
+    {
+      "productId": "byredo-bal-dafrique-edp-100ml-0065204863",
+      "reference": "0065204863",
+      "checkedAtPreserved": "2026-12-26",
+      "priceUSD": 330,
+      "note": "Recently verified two days earlier on 2026-12-26; left untouched."
+    }
+  ],
+  "secondaryCorroborationObservedNotUpdated": [
+    {
+      "productId": "mfk-baccarat-rouge-540-edp-70ml-ra12232",
+      "secondarySource": "https://www.baccarat.com/en_us/fragrance/all-fragrance/perfumes/baccarat-rouge-540-eau-de-parfum-70-ml--2.4-fl.oz.--2810839.html",
+      "httpStatus": 200,
+      "htmlBytes": 1309301,
+      "htmlSha256": "59313d4d735c5f15494f34ff7b0543fc759be54544be49df73eb6204458dc08d",
+      "priceUSD": 360,
+      "availability": "http://schema.org/InStock",
+      "checkedAtPreserved": "2026-10-27",
+      "note": "Baccarat U.S. Product JSON-LD (mpn 2810839) still shows USD 360.00 InStock, while primary MFK URL returned HTTP 403 today; primary MFK checkedAt preserved."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "dior-jadore-edp-100ml-c099800246",
+      "collection": "style-edit (fragrance)",
+      "reference": "C099800246",
+      "source": "https://www.dior.com/en_us/beauty/products/j%E2%80%99adore-eau-de-parfum-Y0998031.html",
+      "staticStatus": "HTTP 403",
+      "browserStatus": "BLOCKED / BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (185)."
+    },
+    {
+      "productId": "gucci-bloom-edp-100ml-488830",
+      "collection": "style-edit (fragrance)",
+      "reference": "488830 99999 0099",
+      "source": "https://www.gucci.com/us/en/pr/beauty/fragrances/fragrances-for-women/gucci-bloom-100ml-eau-de-parfum-p-488830999990099",
+      "staticStatus": "HTTP 403",
+      "browserStatus": "BLOCKED / BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (168)."
+    },
+    {
+      "productId": "hermes-terre-edt-338oz-v107188v0",
+      "collection": "style-edit (fragrance)",
+      "reference": "V107188V0",
+      "source": "https://www.hermes.com/us/en/product/terre-d-hermes-eau-de-toilette-V107188V0/",
+      "staticStatus": "HTTP 403 Cloudflare challenge",
+      "browserStatus": "BLOCKED / BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened)",
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (145)."
+    },
+    {
+      "productId": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
+      "collection": "style-edit (fragrance)",
+      "reference": "TAMDAOP75CV1",
+      "source": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+      "staticStatus": "HTTP 429",
+      "browserStatus": "BLOCKED / BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened)",
+      "action": "Not retried; preserved checkedAt (2026-10-27) and priceUSD (260)."
+    },
+    {
+      "productId": "mfk-baccarat-rouge-540-edp-70ml-ra12232",
+      "collection": "style-edit (fragrance)",
+      "reference": "RA12232",
+      "source": "https://www.franciskurkdjian.com/us-en/p/baccarat-rouge-540-eau-de-parfum-RA12232.html",
+      "staticStatus": "HTTP 403",
+      "browserStatus": "BLOCKED / BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened)",
+      "action": "Not retried; preserved checkedAt (2026-10-27) and priceUSD (360)."
+    },
+    {
+      "productId": "jo-malone-wood-sage-sea-salt-cologne-100ml-l41501",
+      "collection": "style-edit (fragrance)",
+      "reference": "L41501",
+      "source": "https://www.jomalone.com/product/25946/32241/colognes/wood-sage-sea-salt-cologne",
+      "staticStatus": "HTTP 403",
+      "browserStatus": "BLOCKED / BROWSER_UNAVAILABLE (conversation is not open in any Hub window; 0 tabs opened)",
+      "action": "Not retried; preserved checkedAt (2026-10-27) and priceUSD (175)."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "staticStatus": "HTTP 301 redirected to Prada U.S. homepage (https://www.prada.com/us/en.html)",
+      "catalogCheck": {
+        "url": "https://www.prada.com/us/en/womens/essentials/prada-galleria/c/10102US",
+        "httpStatus": 200,
+        "htmlBytes": 1310464,
+        "htmlSha256": "d828d5a0d6f10e7e0a1776275a90e8a16779dac1fff44a60dbc2fff6e227395",
+        "finding": "Catalog page lists 169 1BA* SKU tokens including Small Saffiano (1BA896_NZV_F0002_V_EOO) and Medium calfskin (1BA457_2CYS_F0002_V_YO0), while 1BA896_2CYS_F0002_V_YO0 remains absent."
+      },
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "other-lipstick-static-blocked",
+      "reference": "lv-rouge (LLA042) / chanel (160212)",
+      "staticStatus": "HTTP 403",
+      "action": "Not retried; preserved checkedAt (2026-11-08) and existing prices."
+    }
+  ],
+  "fragranceNoveltiesNote": "Web search noted 2026 releases and seasonal editions across Dior (Miss Dior Eau de Parfum 2026), Prada (Paradigme Le Parfum), Gucci (The Alchemist's Garden additions), Hermès (Barénia Pleine Fleur EDP), Le Labo (Shiu 25 City Exclusive), Byredo (Future Memories), Diptyque (Summer Water Garden / Eau Rose Holiday Edition), and Jo Malone London (Holiday colognes). The fragrance Style Edit already holds 10 items (its configured cap in tools/style_policy.py) and has no annual yearbook, so no fragrance item was added or replaced.",
+  "browserTabsOpened": 0,
+  "browserTabsClosed": 0,
+  "yearbookPreservation": "No 2022–2025 archive entry, 2026 selection, or 2026 evidence cutoff (2026-10-19) changed; only verified Byredo Havana Tonka Perfume Extract 70 ml (0065207005) and Prada Paradoxe EDP 90 ml (1A1351_2HDZ_F0Z99_P_ML090) review metadata updated."
+}

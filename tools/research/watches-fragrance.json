@@ -297,7 +297,7 @@
       ],
       "priceUSD": 185,
       "priceStatus": "live",
-      "priceEvidence": "Direct official U.S. product HTML retrieved on 22 December 2026 contains Product JSON-LD for SKU 1A1351_2HDZ_F0Z99_P_ML090 (Paradoxe EDP 90 ml - Neutral) with offers.price 185.00, priceCurrency USD, and availability InStock. Price is unchanged from 19 October 2026; this is a listed retail reference, not a checkout or stock guarantee.",
+      "priceEvidence": "Direct official U.S. product HTML retrieved on 28 December 2026 contains Product JSON-LD for SKU 1A1351_2HDZ_F0Z99_P_ML090 (Paradoxe EDP 90 ml - Neutral) with offers.price 185.00, priceCurrency USD, and availability InStock (unchanged from 22 December 2026); stored primary and secondary image renditions match official assets byte-for-byte. This is a listed retail reference, not a checkout or stock guarantee.",
       "source": "https://www.prada.com/us/en/p/paradoxe-edp-90-ml/1A1351_2HDZ_F0Z99_P_ML090",
       "image": "assets/img/products/fragrance-prada-paradoxe-90ml.jpg",
       "imageWidth": 600,
@@ -312,7 +312,7 @@
       "born": "Contemporary collection",
       "designer": "House design studio",
       "priceLabel": "U.S. retail reference, before tax",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-28",
       "imageSource": "https://www.prada.com/content/dam/pradabkg_products/1/1A1/1A1351/2HDZF0Z99/1A1351_2HDZ_F0Z99_P_ML090_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.600.600.jpg",
       "imageCredit": "© Prada, official product imagery",
       "imageRightsNote": "Official product image supplied on the brand’s public product page. No open reuse license or redistribution grant was identified; copyright remains with the rights holder.",
@@ -443,6 +443,12 @@
       "checkedAt": "2026-12-22",
       "evidence": "prada-paradoxe-2026-12-22-evidence.json",
       "update": "Rechecked exact official U.S. product HTML and Product JSON-LD directly. SKU 1A1351_2HDZ_F0Z99_P_ML090 remains USD 185.00 before tax and InStock. Updated only the checked date and evidence; price, copy and local image are unchanged."
+    },
+    {
+      "id": "prada-paradoxe-edp-90ml-1a1351",
+      "checkedAt": "2026-12-28",
+      "evidence": "fragrance-review-2026-12-28.json",
+      "update": "Rechecked exact official U.S. product HTML and Product JSON-LD directly. SKU 1A1351_2HDZ_F0Z99_P_ML090 remains USD 185.00 before tax and InStock with byte-identical official image renditions; refreshed review date and evidence only."
     }
   ]
 }
