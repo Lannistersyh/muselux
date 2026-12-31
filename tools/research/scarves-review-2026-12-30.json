@@ -1,0 +1,144 @@
+{
+  "capturedAt": "2026-12-30",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "scarves",
+  "secondaryCheck": "monitored Prada Galleria (1BA896_2CYS_F0002_V_YO0), Prada Scarf 55 redirect, and stale static-429 entries (Moynat Hobo, The Row Soft Margaux 15, Diptyque Tam Dao)",
+  "verifiedItems": [
+    {
+      "productId": "moynat-hotel-silk-scarf-70-multicolor-us",
+      "collection": "style-edit",
+      "brand": "Moynat",
+      "reference": "C30663-0001",
+      "variantId": "59928339710297",
+      "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
+      "method": "Single-tab browser verification after static urllib requests returned HTTP 429 (not retried statically); CDN primary image SHA-256 check.",
+      "previous": {
+        "priceUSD": 400,
+        "checkedAt": "2026-12-22"
+      },
+      "factsVerified": {
+        "name": "SCARF SQUARE - HOTEL MOYNAT",
+        "sku": "C30663-0001",
+        "variantId": "59928339710297",
+        "dimensions": "70 cm silk scarf with hand-rolled edges",
+        "editionDescription": "Part of the limited-edition Hôtel Moynat capsule; no numbered quantity stated",
+        "priceUSD": 400,
+        "currency": "USD",
+        "availability": "InStock in Product JSON-LD; ADD TO BAG button displayed on United States / USD storefront"
+      },
+      "sourceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0539/5339/6921/files/2026-09-29MOYNATE-COMSCARFFRONT.png?v=1792093016&width=900",
+        "httpStatus": 200,
+        "bytes": 1097696,
+        "sha256": "b0777571e78bc1536994749740565684ad86d172d57a752ea0662eb26b40c8be",
+        "matchesOriginalSha256": true
+      },
+      "observation": "Listed U.S. retail price remains USD 400.00 before tax with InStock Product JSON-LD Offer and ADD TO BAG button (unchanged from 2026-12-22). Refreshed checkedAt and priceAsOf to 2026-12-30; local images and editorial copy unchanged.",
+      "limitation": "Point-in-time storefront observation is not a checkout total or inventory guarantee."
+    },
+    {
+      "productId": "moynat-hotel-hobo-brown-ci3625-0760",
+      "collection": "style-edit",
+      "brand": "Moynat",
+      "reference": "CI3625-0760",
+      "variantId": "59928233115993",
+      "source": "https://www.moynat.com/en-us/collections/hotel-moynat-collection/products/hobo-bag-hotel-moynat",
+      "method": "Single-tab browser verification after static HTTP 429 on Moynat storefront; CDN primary image SHA-256 check.",
+      "previous": {
+        "priceUSD": 2550,
+        "checkedAt": "2026-10-24"
+      },
+      "factsVerified": {
+        "name": "HOBO BAG - HOTEL MOYNAT",
+        "sku": "CI3625-0760",
+        "variantId": "59928233115993",
+        "color": "Brown",
+        "priceUSD": 2550,
+        "currency": "USD",
+        "availability": "InStock in Product JSON-LD; ADD TO BAG button displayed"
+      },
+      "sourceImage": {
+        "url": "https://cdn.shopify.com/s/files/1/0539/5339/6921/files/2026-09-29MOYNATE-COMHOBOFRONT.png?v=1792092636",
+        "httpStatus": 200,
+        "bytes": 2526649,
+        "sha256": "0886c869f8aa6f3e77eed5be183f3f2f518a6646e8b0d5c14290e1579af1d2a4",
+        "matchesOriginalSha256": true
+      },
+      "observation": "Listed U.S. retail price remains USD 2,550.00 before tax with InStock Product JSON-LD Offer and ADD TO BAG button (unchanged from 2026-10-24). Refreshed checkedAt and priceAsOf to 2026-12-30; local images and editorial copy unchanged.",
+      "limitation": "Point-in-time storefront observation is not a checkout total or inventory guarantee."
+    },
+    {
+      "productId": "the-row-soft-margaux15-black-w1255l133blpl",
+      "collection": "style-edit",
+      "brand": "The Row",
+      "reference": "W1255L133BLPL1SZ",
+      "variantId": "40520094974057",
+      "source": "https://www.therow.com/products/soft-margaux-15-black",
+      "method": "Single-tab browser verification after prior static HTTP 429; CDN primary image SHA-256 check.",
+      "previous": {
+        "priceUSD": 4700,
+        "checkedAt": "2026-10-29"
+      },
+      "factsVerified": {
+        "name": "Soft Margaux 15 Bag",
+        "sku": "W1255L133BLPL1SZ",
+        "variant": "Black / One Size / W1255L133BLPL",
+        "priceUSD": 4700,
+        "currency": "USD",
+        "availability": "https://schema.org/OutOfStock; Sold Out button displayed"
+      },
+      "sourceImage": {
+        "url": "https://www.therow.com/cdn/shop/products/W1255L133BLPLF_a7456523-a46a-4be1-a7f0-349b38bd9f4f.jpg?v=1744226478",
+        "httpStatus": 200,
+        "bytes": 303498,
+        "sha256": "e586587704618b005d6604ea94b81a708b66f7d130f1212dc6b64469ac04f2eb",
+        "matchesOriginalSha256": true
+      },
+      "observation": "Listed U.S. retail price remains USD 4,700.00 before tax and OutOfStock / Sold Out (unchanged from 2026-10-29). Refreshed checkedAt, priceAsOf, priceEvidence, and availabilityEn to reflect 2026-12-30 recheck; local images and editorial prose unchanged.",
+      "limitation": "Listed retail reference does not imply online stock; confirm availability directly with The Row."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-triangle-silk-scarf-55-alabaster-us",
+      "reference": "1FF004_2DTP_F0V4C",
+      "source": "https://www.prada.com/us/en/p/printed-silk-twill-scarf-55/1FF004_2DTP_F0V4C",
+      "status": "Static GET redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Silks and scarves catalog /c/10085US (HTTP 200) did not list 1FF004_2DTP_F0V4C. Not treated as delisting, not retried; checkedAt (2026-12-22) and priceUSD (360) preserved."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "status": "Static GET redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); /c/10102US redirected to /c/10062US listing 125 1BA* tokens including 1BA896_NZV_F0002_V_EOO while 1BA896_2CYS_F0002_V_YO0 remains absent. Not treated as delisting, not retried; checkedAt (2026-10-19) and priceUSD (5100) preserved."
+    },
+    {
+      "productId": "hermes-please-hold-line-90-blue-us",
+      "reference": "H004187S 09",
+      "source": "https://www.hermes.com/us/en/product/please-hold-the-line-scarf-90-H004187Sv09/",
+      "status": "HTTP 403 static (prior DataDome CAPTCHA in browser; not opened in browser, not retried); checkedAt (2026-10-19) and priceUSD (660) preserved."
+    },
+    {
+      "productId": "dior-oblique-mitzah-navy-us",
+      "reference": "15DOB106I600_C541",
+      "source": "https://www.dior.com/en_us/fashion/products/15DOB106I600_C541",
+      "status": "HTTP 403 static; not retried; checkedAt (2026-10-19) and priceUSD (250) preserved."
+    },
+    {
+      "productId": "gucci-flora-silk-carre-pink-us",
+      "reference": "602585 3G001 9772",
+      "source": "https://www.gucci.com/us/en/pr/women/accessories-for-women/silks-and-scarves-for-women/square-scarves-for-women/printed-flora-silk-twill-carre-p-6025853G0019772",
+      "status": "HTTP 403 static; not retried; checkedAt (2026-10-19) and priceUSD (540) preserved."
+    }
+  ],
+  "observedNotUpdated": [
+    {
+      "productId": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
+      "reference": "TAMDAOP75CV1",
+      "source": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+      "observation": "Single-tab browser visit showed Tam Dao Eau de parfum 75 MLT at US $260 with Add to bag button; Product JSON-LD offers tail was truncated in eval output, so checkedAt (2026-10-27) and priceUSD (260) were left untouched."
+    }
+  ],
+  "browserTabsOpened": 1,
+  "browserTabsClosed": 1,
+  "yearbookPreservation": "No 2022–2026 yearbook entry, historical price, or 2026 evidence cutoff changed."
+}

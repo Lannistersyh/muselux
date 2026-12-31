@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checkedAt": "2026-12-29",
+  "checkedAt": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "method": "Node VM executing actual generated HTML and data.js/render.js/main.js using a dependency-free minimal DOM fixture",
   "scope": "Behavior and offline URL checks only; no browser engine, layout, CSS or assistive-technology verification. No network calls.",
@@ -164,7 +164,7 @@
     "assets/js/render.js": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
     "assets/js/main.js": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4"
   },
-  "contentHash": "d1acfb423815536d73da0c22eb6eda9f2ddfd57ed68428f44971a3dd1e650d28",
+  "contentHash": "11324027599c23954a79c49e2cd3e7e978ff8a23d2e0b6e5fee7b3edd7230bdf",
   "fixtureHashes": {
     "search.html": "baa6fd5a40118545e7c6a6c21228933cd60cb9f756b0efb5fd1e6ded3639456b",
     "perfumery.html": "72ade4810a3bbabab40943363b4c7eb603caac5aae09fb4456a1e4ba68125c0b",
@@ -174,7 +174,7 @@
     "style/heiress.html": "e8ee60ef69a4798fb56f3db1e2a7bce76b3b77074c4d9dc6b9576ebc7204e74a",
     "brands.html": "6bf2b8ce8a9c287f35efa8d2627202e2225bdbbb6d8608833e891d10eddfb0fa",
     "bags-by-year.html": "a160c56afd0c24f6ad0e5610971aa60c5afbb7a49fcab8c08acb7648c2ca8fa4",
-    "item/dior-small-lady-dior-black-us.html": "48f9f92d863a6c76877bd66be1ec3916194e0bb2a11bb585fc4832a324030b31",
+    "item/dior-small-lady-dior-black-us.html": "212dd28b9c9265a1e3ae9cd6b3b432d31e6d2f17cfdc511feb1d633bda375c2d",
     "item/bag-2022-prada-re-edition-2000.html": "4f9b5fa590c36f516f17b5631daf4a1580c28ce2073d878fced330d5748b5090",
     "item/birkin.html": "666ff83022a4ab8b98d92b0a72c3346992d1819051e7ee7aec3cd2ce744ff394",
     "404.html": "091a50e2300bf94fd95cea990ad877eb5768a09c2906d2f3ab4e20aef78f9209",
@@ -187,6 +187,6 @@
     "cat/jewelry.html": "4592a0cdb0b039cbabdc12eb9842900941e1b6fed9193e651b442fbfb55beda5",
     "necklaces-by-year.html": "40ef7b7f3b5c713e5abd4ed266aaa21d60636de86d41abf507e32fef036b9727",
     "item/cartier-trinity-classic-ring-size53-b4234253.html": "24e07a5cc6a5a1551647d724071fb60e5ef5d7da0c497a0ff545951bab29e881",
-    "index.html": "79c03d59df44ff5fb74096b6e411d7ab8609b4f26480b7af3643cfd6dbe506de"
+    "index.html": "1fe3d107875f293529706dcfeb5f9a2cb7ecf9f68a736595475baf99fb57d33c"
   }
 }

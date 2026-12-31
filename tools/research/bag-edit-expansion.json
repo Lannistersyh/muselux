@@ -140,8 +140,9 @@
       "nameZh": "The Row 黑色粒面小牛皮 Margaux 15 手提包",
       "reference": "W1255L133BLPL1SZ",
       "priceLabel": "U.S. retail listed-price reference, before tax",
-      "checkedAt": "2026-10-29",
-      "priceEvidence": "Official product JSON-LD matched SKU W1255L133BLPL1SZ, price 4700.0, currency USD and OutOfStock on 2026-10-29.",
+      "checkedAt": "2026-12-30",
+      "priceAsOf": "2026-12-30",
+      "priceEvidence": "Official U.S. product page and Product JSON-LD verified via single-tab browser on 30 December 2026 match SKU W1255L133BLPL1SZ (variant 40520094974057, Black / One Size / W1255L133BLPL), price 4700.0, currency USD, https://schema.org/OutOfStock availability, and visible Sold Out button; official primary image (SHA-256 e586587704618b005d6604ea94b81a708b66f7d130f1212dc6b64469ac04f2eb, ?v=1744226478) is byte-identical to the 2026-10-29 capture.",
       "priceStatus": "live",
       "image": "assets/img/bag-edit/the-row-margaux-1.webp",
       "imageSource": "https://www.therow.com/cdn/shop/products/W1255L133BLPLF_a7456523-a46a-4be1-a7f0-349b38bd9f4f.jpg?v=1744226478",
@@ -159,7 +160,7 @@
       "born": "Contemporary collection",
       "designer": "House design studio",
       "verificationLimitations": [],
-      "availabilityEn": "The official U.S. page listed this black grained-calfskin variant at US$4,700 and marked it sold out when checked on 29 October 2026. This is a listed-price reference; confirm any later availability with The Row."
+      "availabilityEn": "The official U.S. page listed this black grained-calfskin variant at US$4,700 and marked it sold out when rechecked on 30 December 2026 (unchanged from 29 October 2026). This is a listed-price reference; confirm any later availability with The Row."
     },
     {
       "brand": "miu-miu",

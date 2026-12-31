@@ -395,9 +395,9 @@
       ],
       "priceUSD": 2550,
       "priceLabel": "U.S. retail reference, before tax; exact brown reference",
-      "checkedAt": "2026-10-24",
-      "priceAsOf": "2026-10-24",
-      "priceEvidence": "Directly retrieved official United States product HTML displays SKU CI3625-0760 and $2,550.00 USD. Official /en-us/ collection products JSON independently supplies variant59928233115993, Brown, SKU CI3625-0760 and price2550.00. US localization and checkout-tax wording were read from the same product page.",
+      "checkedAt": "2026-12-30",
+      "priceAsOf": "2026-12-30",
+      "priceEvidence": "Official U.S. product page verified via single-tab browser on 30 December 2026 identifies HOBO BAG - HOTEL MOYNAT, SKU CI3625-0760, Brown, variant 59928233115993, displaying $2,550.00 USD with an ADD TO BAG button and Product JSON-LD Offer InStock at 2550.0 USD. The official primary image (SHA-256 0886c869f8aa6f3e77eed5be183f3f2f518a6646e8b0d5c14290e1579af1d2a4, ?v=1792092636) is byte-identical to the original 2026-10-24 download. Stock and checkout availability may change.",
       "priceStatus": "live",
       "source": "https://www.moynat.com/en-us/collections/hotel-moynat-collection/products/hobo-bag-hotel-moynat",
       "image": "assets/img/products/bags-moynat-hotel-hobo-brown-ci3625-0760.webp",
@@ -463,10 +463,10 @@
         "Silk"
       ],
       "priceUSD": 400,
-      "priceLabel": "U.S. retail reference, before tax; shown available online when checked on 22 December 2026",
-      "checkedAt": "2026-12-22",
-      "priceAsOf": "2026-12-22",
-      "priceEvidence": "Official U.S. product page (United States / USD, HTTP 200) verified on 22 December 2026 identifies SCARF SQUARE - HOTEL MOYNAT, reference C30663-0001, Multicolor, variant 59928339710297, 70 × 70 cm silk with hand-rolled edges, part of the limited-edition Hôtel Moynat capsule (no unit count stated). The page displays $400.00 USD with an Add to bag button and JSON-LD Offer InStock at 400.0 USD; the image asset version (?v=1792093016) is unchanged from the 2026-10-27 review. Stock and checkout availability may change.",
+      "priceLabel": "U.S. retail reference, before tax; shown available online when checked on 30 December 2026",
+      "checkedAt": "2026-12-30",
+      "priceAsOf": "2026-12-30",
+      "priceEvidence": "Official U.S. product page (United States / USD) verified via single-tab browser on 30 December 2026 identifies SCARF SQUARE - HOTEL MOYNAT, reference C30663-0001, Multicolor, variant 59928339710297, 70 × 70 cm silk with hand-rolled edges, part of the limited-edition Hôtel Moynat capsule (no unit count stated). The page displays $400.00 USD with an ADD TO BAG button and Product JSON-LD Offer InStock at 400.0 USD; the official primary image (SHA-256 b0777571e78bc1536994749740565684ad86d172d57a752ea0662eb26b40c8be, ?v=1792093016) is byte-identical to the prior source capture. Stock and checkout availability may change.",
       "priceStatus": "live",
       "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
       "image": "assets/img/products/scarves-moynat-hotel-silk-scarf-70-multicolor.webp",
@@ -485,7 +485,7 @@
       "born": "Hôtel Moynat capsule (2026)",
       "designer": "Hôtel Moynat capsule collaboration with Storm Pablo and Marvin Douglas",
       "verificationLimitations": [
-        "The exact U.S. variant was shown available online at a US$400 retail reference on 22 December 2026. This point-in-time observation is not a stock, shipping or checkout guarantee.",
+        "The exact U.S. variant was shown available online at a US$400 retail reference on 30 December 2026. This point-in-time observation is not a stock, shipping or checkout guarantee.",
         "The product page describes a limited-edition capsule but publishes no unit count or numbered run.",
         "LVMH’s 23 October 2026 article is a news publication date. The brand’s product record gives 15 October 2026 as its publication date; neither is asserted as a verified first retail release date.",
         "The exact product page specifies silk and 70 × 70 cm. It does not state a fibre percentage."
@@ -519,7 +519,7 @@
           "bytes": 1097696
         }
       },
-      "priceAsOf": "2026-12-22",
+      "priceAsOf": "2026-12-30",
       "editionType": "seasonal-capsule",
       "editionLabelEn": "Limited collaboration capsule",
       "editionSource": "https://www.lvmh.com/en/news-lvmh/hotel-moynat-reimagines-the-art-of-travelc"
@@ -548,9 +548,15 @@
     },
     {
       "id": "moynat-hotel-silk-scarf-70-multicolor-us",
-      "checkedAt": "2026-12-22",
-      "evidence": "scarves-review-2026-12-22.json",
-      "update": "Rechecked exact Moynat U.S. product page via single-tab browser after static HTTP 429. SKU C30663-0001 (variant 59928339710297) remains USD 400.00 before tax with InStock Offer and Add to bag control; image version unchanged. Refreshed review date and evidence only."
+      "checkedAt": "2026-12-30",
+      "evidence": "scarves-review-2026-12-30.json",
+      "update": "Rechecked exact Moynat U.S. product page via single-tab browser after static HTTP 429. SKU C30663-0001 (variant 59928339710297) remains USD 400.00 before tax with InStock Offer and ADD TO BAG button; official primary image SHA-256 unchanged. Refreshed review date and evidence only."
+    },
+    {
+      "id": "moynat-hotel-hobo-brown-ci3625-0760",
+      "checkedAt": "2026-12-30",
+      "evidence": "scarves-review-2026-12-30.json",
+      "update": "Rechecked exact Moynat U.S. product page via single-tab browser after static HTTP 429. SKU CI3625-0760 (variant 59928233115993) remains USD 2,550.00 before tax with InStock Offer and ADD TO BAG button; official primary image SHA-256 unchanged from 2026-10-24. Refreshed review date and evidence only."
     }
   ]
 }
