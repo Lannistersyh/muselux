@@ -1,0 +1,581 @@
+{
+  "commit": "182c648e541654940d9c2022827deb21ac98a0f2",
+  "checkedAt": "2026-12-30",
+  "checkedAtUTC": "2026-12-31T01:20:16.192769Z",
+  "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52877532523",
+  "method": "HTTPS GET each changed tracked path plus core runtime assets, Moynat/The Row brand pages, sitemap, and verified product/view image assets with exact local byte/SHA-256 comparison",
+  "changedPaths": 47,
+  "totalFiles": 63,
+  "verifiedFiles": 63,
+  "passed": true,
+  "failures": [],
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 62307,
+      "remoteBytes": 62307,
+      "sha256": "099bcde1d752469b2ffd5c5349b342865a2b6f83a7382f5930159ecdbcfad994",
+      "remoteSha256": "099bcde1d752469b2ffd5c5349b342865a2b6f83a7382f5930159ecdbcfad994",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "status": 200,
+      "bytes": 96663,
+      "remoteBytes": 96663,
+      "sha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "remoteSha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-edit/the-row-margaux-1.webp",
+      "status": 200,
+      "bytes": 280666,
+      "remoteBytes": 280666,
+      "sha256": "6a13bd7231ba9c2b89c9ffb9930f3a22d5594b398aed2035862b9542bcf2ef64",
+      "remoteSha256": "6a13bd7231ba9c2b89c9ffb9930f3a22d5594b398aed2035862b9542bcf2ef64",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-edit/the-row-margaux-2.webp",
+      "status": 200,
+      "bytes": 196916,
+      "remoteBytes": 196916,
+      "sha256": "7f228ae21a33cf4090e66ac9bde8be2e13a7d8614b44f1b4e9ee031befa07d3c",
+      "remoteSha256": "7f228ae21a33cf4090e66ac9bde8be2e13a7d8614b44f1b4e9ee031befa07d3c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/products/bags-moynat-hotel-hobo-brown-ci3625-0760.webp",
+      "status": 200,
+      "bytes": 173132,
+      "remoteBytes": 173132,
+      "sha256": "420e85915cc93b286543e8a9ffae30151cac1ce0a26f18bfd09a3ea36fdf9dea",
+      "remoteSha256": "420e85915cc93b286543e8a9ffae30151cac1ce0a26f18bfd09a3ea36fdf9dea",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/products/scarves-moynat-hotel-silk-scarf-70-multicolor.webp",
+      "status": 200,
+      "bytes": 206226,
+      "remoteBytes": 206226,
+      "sha256": "ba65eee62dfa8cf01192f092f6db7298d85f7acab6ee8735d39346b5c5f42fff",
+      "remoteSha256": "ba65eee62dfa8cf01192f092f6db7298d85f7acab6ee8735d39346b5c5f42fff",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/views/moynat-hobo-brown-ci3625-0760-side.webp",
+      "status": 200,
+      "bytes": 141086,
+      "remoteBytes": 141086,
+      "sha256": "15cde0e3a7c2437696c0cb6cb293b744d9b4386dff25a05383ccb66df162f714",
+      "remoteSha256": "15cde0e3a7c2437696c0cb6cb293b744d9b4386dff25a05383ccb66df162f714",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/views/moynat-scarf-hotel-70-multicolor-reverse.webp",
+      "status": 200,
+      "bytes": 206340,
+      "remoteBytes": 206340,
+      "sha256": "d266d594afbca4ed28aaa29d52cad15658b164a1c4070334da278836c513f0bd",
+      "remoteSha256": "d266d594afbca4ed28aaa29d52cad15658b164a1c4070334da278836c513f0bd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.js",
+      "status": 200,
+      "bytes": 42271,
+      "remoteBytes": 42271,
+      "sha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "remoteSha256": "2535062d37dc0f8ce225627db9cbcf3d78701a4285254f0aab299d6e17287be1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.zh.js",
+      "status": 200,
+      "bytes": 40899,
+      "remoteBytes": 40899,
+      "sha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "remoteSha256": "7f505c6321c741198409b02d0b7f994dea471d91de06e7426eba0999c5dad10b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/main.js",
+      "status": 200,
+      "bytes": 11862,
+      "remoteBytes": 11862,
+      "sha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "remoteSha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/render.js",
+      "status": 200,
+      "bytes": 3617,
+      "remoteBytes": 3617,
+      "sha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "remoteSha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/moynat.html",
+      "status": 200,
+      "bytes": 18159,
+      "remoteBytes": 18159,
+      "sha256": "044c5dc3234a297c4fbb00d2c7b0c48efa43d785c8c2795b282b8ee562572b4e",
+      "remoteSha256": "044c5dc3234a297c4fbb00d2c7b0c48efa43d785c8c2795b282b8ee562572b4e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/the-row.html",
+      "status": 200,
+      "bytes": 16927,
+      "remoteBytes": 16927,
+      "sha256": "5e4501404d256da8dbc14c0743bab11ca4d401a014ba44680395be638900c60d",
+      "remoteSha256": "5e4501404d256da8dbc14c0743bab11ca4d401a014ba44680395be638900c60d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/bags.html",
+      "status": 200,
+      "bytes": 35311,
+      "remoteBytes": 35311,
+      "sha256": "530c0a6ee1d4df81afd214e811472c6e9b5578e3083084fdae2896efad31320d",
+      "remoteSha256": "530c0a6ee1d4df81afd214e811472c6e9b5578e3083084fdae2896efad31320d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/scarves.html",
+      "status": 200,
+      "bytes": 15741,
+      "remoteBytes": 15741,
+      "sha256": "12f688d0fe81cf473a214d6dbc78668b45d7bf49019bd879e18bf90700c52742",
+      "remoteSha256": "12f688d0fe81cf473a214d6dbc78668b45d7bf49019bd879e18bf90700c52742",
+      "exactByteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 88810,
+      "remoteBytes": 88810,
+      "sha256": "1fe3d107875f293529706dcfeb5f9a2cb7ecf9f68a736595475baf99fb57d33c",
+      "remoteSha256": "1fe3d107875f293529706dcfeb5f9a2cb7ecf9f68a736595475baf99fb57d33c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/alaia-le-teckel-medium-black-aa1s06033i061999u.html",
+      "status": 200,
+      "bytes": 23752,
+      "remoteBytes": 23752,
+      "sha256": "5b8dcbec6ca7bdff42fd291eccf9a75adc51fc5465f8fd800e86e4cc2890a488",
+      "remoteSha256": "5b8dcbec6ca7bdff42fd291eccf9a75adc51fc5465f8fd800e86e4cc2890a488",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/balenciaga-rodeo-medium-black-7897722aa4u1000.html",
+      "status": 200,
+      "bytes": 23837,
+      "remoteBytes": 23837,
+      "sha256": "c1e58a822e6dac9dcbb5613b4fb7cddb3131387fc514c867fec1ca4c8618faf3",
+      "remoteSha256": "c1e58a822e6dac9dcbb5613b4fb7cddb3131387fc514c867fec1ca4c8618faf3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bottega-small-andiamo-black-766014vcpp11249.html",
+      "status": 200,
+      "bytes": 23667,
+      "remoteBytes": 23667,
+      "sha256": "9c39e9acb388ed23975f2f6dcb7da7bd86b2c07b6d3ceb916f0722996027834e",
+      "remoteSha256": "9c39e9acb388ed23975f2f6dcb7da7bd86b2c07b6d3ceb916f0722996027834e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/dior-oblique-mitzah-navy-us.html",
+      "status": 200,
+      "bytes": 17329,
+      "remoteBytes": 17329,
+      "sha256": "747b803d507b5ec6f2e42b11ff13ea4688053b15fe719e99a10c9cb38e12d337",
+      "remoteSha256": "747b803d507b5ec6f2e42b11ff13ea4688053b15fe719e99a10c9cb38e12d337",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/dior-small-lady-dior-black-us.html",
+      "status": 200,
+      "bytes": 24189,
+      "remoteBytes": 24189,
+      "sha256": "212dd28b9c9265a1e3ae9cd6b3b432d31e6d2f17cfdc511feb1d633bda375c2d",
+      "remoteSha256": "212dd28b9c9265a1e3ae9cd6b3b432d31e6d2f17cfdc511feb1d633bda375c2d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/fendi-baguette-tobacco-ff-us.html",
+      "status": 200,
+      "bytes": 23878,
+      "remoteBytes": 23878,
+      "sha256": "fcd0081c2001c274bc4cfdfd08a2e4b5c94289ab96f0755ce92e24b892688605",
+      "remoteSha256": "fcd0081c2001c274bc4cfdfd08a2e4b5c94289ab96f0755ce92e24b892688605",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/gucci-flora-silk-carre-pink-us.html",
+      "status": 200,
+      "bytes": 18263,
+      "remoteBytes": 18263,
+      "sha256": "7a345b39bcf24789d0de81c973f008b75cc6f7aa4ac9e0ab87503aa1d9ef6fd9",
+      "remoteSha256": "7a345b39bcf24789d0de81c973f008b75cc6f7aa4ac9e0ab87503aa1d9ef6fd9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/gucci-jackie-small-black-gg-us.html",
+      "status": 200,
+      "bytes": 24074,
+      "remoteBytes": 24074,
+      "sha256": "d4176cfd4cd45ccfa56fd38c6dea588f76729db776d919263d5e97718b4c7da0",
+      "remoteSha256": "d4176cfd4cd45ccfa56fd38c6dea588f76729db776d919263d5e97718b4c7da0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-please-hold-line-90-blue-us.html",
+      "status": 200,
+      "bytes": 17552,
+      "remoteBytes": 17552,
+      "sha256": "6e7d7977af9738b0646d1c10dc5c3e2ec98d5524e143f5650a070a4201de59c8",
+      "remoteSha256": "6e7d7977af9738b0646d1c10dc5c3e2ec98d5524e143f5650a070a4201de59c8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/loewe-amazona180-large-black-a039asrx02.html",
+      "status": 200,
+      "bytes": 23748,
+      "remoteBytes": 23748,
+      "sha256": "b4214b20edc905f90698a2e28c662225131f1f7df11ed7e3e9d52d51c809e300",
+      "remoteSha256": "b4214b20edc905f90698a2e28c662225131f1f7df11ed7e3e9d52d51c809e300",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/louis-vuitton-speedy20-green-m27530.html",
+      "status": 200,
+      "bytes": 24094,
+      "remoteBytes": 24094,
+      "sha256": "20ac87e3d2511fff03d9a737497c8e3dd962a4d349155bd39843fbd00a19a699",
+      "remoteSha256": "20ac87e3d2511fff03d9a737497c8e3dd962a4d349155bd39843fbd00a19a699",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/miu-miu-wander-black-5bc125-an88.html",
+      "status": 200,
+      "bytes": 23751,
+      "remoteBytes": 23751,
+      "sha256": "80c77a5d1ec076c0397d60007636293d2e90b8fe0857af47d28c235b62d70f67",
+      "remoteSha256": "80c77a5d1ec076c0397d60007636293d2e90b8fe0857af47d28c235b62d70f67",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/moynat-hotel-hobo-brown-ci3625-0760.html",
+      "status": 200,
+      "bytes": 24300,
+      "remoteBytes": 24300,
+      "sha256": "3970cc747415540a310861f6ff7550b96d5a1376c3da6294f5c5535c3193cfdd",
+      "remoteSha256": "3970cc747415540a310861f6ff7550b96d5a1376c3da6294f5c5535c3193cfdd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/moynat-hotel-silk-scarf-70-multicolor-us.html",
+      "status": 200,
+      "bytes": 17726,
+      "remoteBytes": 17726,
+      "sha256": "2a1d91ea511d419d9140a5ffa829553707ff3b60b09bde63499bec4d647e746c",
+      "remoteSha256": "2a1d91ea511d419d9140a5ffa829553707ff3b60b09bde63499bec4d647e746c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/prada-galleria-small-black-leather-us.html",
+      "status": 200,
+      "bytes": 23931,
+      "remoteBytes": 23931,
+      "sha256": "1333e1b98ff3126bd06d81198a1abf158fa8997044c2fcd83a213dbb52145ae1",
+      "remoteSha256": "1333e1b98ff3126bd06d81198a1abf158fa8997044c2fcd83a213dbb52145ae1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/prada-triangle-silk-scarf-55-alabaster-us.html",
+      "status": 200,
+      "bytes": 17674,
+      "remoteBytes": 17674,
+      "sha256": "6aa75b05805c54495656b741599506764a501fae9f5fc319745c4047706bfb78",
+      "remoteSha256": "6aa75b05805c54495656b741599506764a501fae9f5fc319745c4047706bfb78",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/the-row-soft-margaux15-black-w1255l133blpl.html",
+      "status": 200,
+      "bytes": 23861,
+      "remoteBytes": 23861,
+      "sha256": "385e4aa618e80d6fbb16b61eea8ba9e47568bf2516c2c4ff0b68743b3b13ba5f",
+      "remoteSha256": "385e4aa618e80d6fbb16b61eea8ba9e47568bf2516c2c4ff0b68743b3b13ba5f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/frontend-code-validation.json",
+      "status": 200,
+      "bytes": 11236,
+      "remoteBytes": 11236,
+      "sha256": "614a299d53d456cc172e0458dc02bd22f726105a01cd3ef1f84cfbc306c9c0ba",
+      "remoteSha256": "614a299d53d456cc172e0458dc02bd22f726105a01cd3ef1f84cfbc306c9c0ba",
+      "exactByteMatch": true
+    },
+    {
+      "path": "reports/product-sources.json",
+      "status": 200,
+      "bytes": 43830,
+      "remoteBytes": 43830,
+      "sha256": "ec3f08745e6321836ebbec1ac73592f1722c57ccc157ab45eeb45923319748d8",
+      "remoteSha256": "ec3f08745e6321836ebbec1ac73592f1722c57ccc157ab45eeb45923319748d8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 48223,
+      "remoteBytes": 48223,
+      "sha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "remoteSha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/content.json",
+      "status": 200,
+      "bytes": 948367,
+      "remoteBytes": 948367,
+      "sha256": "11324027599c23954a79c49e2cd3e7e978ff8a23d2e0b6e5fee7b3edd7230bdf",
+      "remoteSha256": "11324027599c23954a79c49e2cd3e7e978ff8a23d2e0b6e5fee7b3edd7230bdf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/bag-edit-expansion.json",
+      "status": 200,
+      "bytes": 21467,
+      "remoteBytes": 21467,
+      "sha256": "6d1ce6742bdbc0c85c2d356c2c41bb88bf774e23d756dd06ffb0fa31428bf07e",
+      "remoteSha256": "6d1ce6742bdbc0c85c2d356c2c41bb88bf774e23d756dd06ffb0fa31428bf07e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/bags-scarves.json",
+      "status": 200,
+      "bytes": 40382,
+      "remoteBytes": 40382,
+      "sha256": "327716e2e8d4cfc3e41ff4b975d5e7980fb445523e94c08f04ba747b09eac7c8",
+      "remoteSha256": "327716e2e8d4cfc3e41ff4b975d5e7980fb445523e94c08f04ba747b09eac7c8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "tools/research/scarves-review-2026-12-30.json",
+      "status": 200,
+      "bytes": 7846,
+      "remoteBytes": 7846,
+      "sha256": "bf1832bb99e5d6bb07480d7ec32d779c4d16d579715c65787b42f237a22cffd6",
+      "remoteSha256": "bf1832bb99e5d6bb07480d7ec32d779c4d16d579715c65787b42f237a22cffd6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/moynat.html",
+      "status": 200,
+      "bytes": 17868,
+      "remoteBytes": 17868,
+      "sha256": "5d48ff20fb159784bd9954fda13bdce0d34617168203fa1f0d112bfc60ea1924",
+      "remoteSha256": "5d48ff20fb159784bd9954fda13bdce0d34617168203fa1f0d112bfc60ea1924",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/the-row.html",
+      "status": 200,
+      "bytes": 16612,
+      "remoteBytes": 16612,
+      "sha256": "474172a135785b62e54beaf7956403c8a92c3bde69266d329436e62c780e9c12",
+      "remoteSha256": "474172a135785b62e54beaf7956403c8a92c3bde69266d329436e62c780e9c12",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/bags.html",
+      "status": 200,
+      "bytes": 34637,
+      "remoteBytes": 34637,
+      "sha256": "53a12be40915241e2d628f90ce4b7a1dd05189ee04340dafeda21f4f94de6aa9",
+      "remoteSha256": "53a12be40915241e2d628f90ce4b7a1dd05189ee04340dafeda21f4f94de6aa9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/scarves.html",
+      "status": 200,
+      "bytes": 15425,
+      "remoteBytes": 15425,
+      "sha256": "9f342708b94285ec9b49d053d3a4683c8cd096553f05414769fde1028e583d16",
+      "remoteSha256": "9f342708b94285ec9b49d053d3a4683c8cd096553f05414769fde1028e583d16",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/index.html",
+      "status": 200,
+      "bytes": 87768,
+      "remoteBytes": 87768,
+      "sha256": "bb26831888dfccf375377559b8386e531c4ca4601234d2b6a6f634bb54a9035d",
+      "remoteSha256": "bb26831888dfccf375377559b8386e531c4ca4601234d2b6a6f634bb54a9035d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/alaia-le-teckel-medium-black-aa1s06033i061999u.html",
+      "status": 200,
+      "bytes": 23188,
+      "remoteBytes": 23188,
+      "sha256": "eb31bec3bc4bcde3f603224da5af018879c30b1b30b37d01c33b83a7301036d8",
+      "remoteSha256": "eb31bec3bc4bcde3f603224da5af018879c30b1b30b37d01c33b83a7301036d8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/balenciaga-rodeo-medium-black-7897722aa4u1000.html",
+      "status": 200,
+      "bytes": 23155,
+      "remoteBytes": 23155,
+      "sha256": "c4b486c1d2d29e45afbd1965841ad1549166e5211d336371084f977796fa2ba4",
+      "remoteSha256": "c4b486c1d2d29e45afbd1965841ad1549166e5211d336371084f977796fa2ba4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bottega-small-andiamo-black-766014vcpp11249.html",
+      "status": 200,
+      "bytes": 23044,
+      "remoteBytes": 23044,
+      "sha256": "304e6431d26a2e5a36c337f6c5a72b2fe4817bd22a677e9e7275a7eb17206dc0",
+      "remoteSha256": "304e6431d26a2e5a36c337f6c5a72b2fe4817bd22a677e9e7275a7eb17206dc0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/dior-oblique-mitzah-navy-us.html",
+      "status": 200,
+      "bytes": 16841,
+      "remoteBytes": 16841,
+      "sha256": "3a82311509403e2576d171f3bb63e112be565fc6c3273fb8c0137c9c6305534c",
+      "remoteSha256": "3a82311509403e2576d171f3bb63e112be565fc6c3273fb8c0137c9c6305534c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/dior-small-lady-dior-black-us.html",
+      "status": 200,
+      "bytes": 23598,
+      "remoteBytes": 23598,
+      "sha256": "1c78cd53df71d94243813d804d93d10e0a5e45504c2ef8e6f81e4978e0a13c1e",
+      "remoteSha256": "1c78cd53df71d94243813d804d93d10e0a5e45504c2ef8e6f81e4978e0a13c1e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/fendi-baguette-tobacco-ff-us.html",
+      "status": 200,
+      "bytes": 23216,
+      "remoteBytes": 23216,
+      "sha256": "31ea1964ee5cbb3fe3bd2bcdb605e89a034d547a865433f7aef1bfbc99baaf51",
+      "remoteSha256": "31ea1964ee5cbb3fe3bd2bcdb605e89a034d547a865433f7aef1bfbc99baaf51",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/gucci-flora-silk-carre-pink-us.html",
+      "status": 200,
+      "bytes": 17712,
+      "remoteBytes": 17712,
+      "sha256": "2875134055b44c7d6befcc7a89b572dd6aa424ab72a35492c2731bf4897e5a07",
+      "remoteSha256": "2875134055b44c7d6befcc7a89b572dd6aa424ab72a35492c2731bf4897e5a07",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/gucci-jackie-small-black-gg-us.html",
+      "status": 200,
+      "bytes": 23418,
+      "remoteBytes": 23418,
+      "sha256": "9ff63414773d50ebff4a35604fcfe744fa5b7cd592cde7a10af72432fb87fb1e",
+      "remoteSha256": "9ff63414773d50ebff4a35604fcfe744fa5b7cd592cde7a10af72432fb87fb1e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-please-hold-line-90-blue-us.html",
+      "status": 200,
+      "bytes": 17075,
+      "remoteBytes": 17075,
+      "sha256": "902418dc540048b8c63f474cd7be3b96780debfe77b965ebda8af05ae015bbac",
+      "remoteSha256": "902418dc540048b8c63f474cd7be3b96780debfe77b965ebda8af05ae015bbac",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/loewe-amazona180-large-black-a039asrx02.html",
+      "status": 200,
+      "bytes": 23100,
+      "remoteBytes": 23100,
+      "sha256": "5c82fc3137456c280995095ce03451f03b6256dc66e6d8d161e2aa968b5735c3",
+      "remoteSha256": "5c82fc3137456c280995095ce03451f03b6256dc66e6d8d161e2aa968b5735c3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/louis-vuitton-speedy20-green-m27530.html",
+      "status": 200,
+      "bytes": 23479,
+      "remoteBytes": 23479,
+      "sha256": "989713c20ab8ad605a2f012b753b6a9efb6472214ddf851efe243f2734feebfb",
+      "remoteSha256": "989713c20ab8ad605a2f012b753b6a9efb6472214ddf851efe243f2734feebfb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/miu-miu-wander-black-5bc125-an88.html",
+      "status": 200,
+      "bytes": 23233,
+      "remoteBytes": 23233,
+      "sha256": "bb34d0ce5acf81cbcdf5cf702d1571de506c22f19e4162bb38f7d8d6c0a91c43",
+      "remoteSha256": "bb34d0ce5acf81cbcdf5cf702d1571de506c22f19e4162bb38f7d8d6c0a91c43",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/moynat-hotel-hobo-brown-ci3625-0760.html",
+      "status": 200,
+      "bytes": 23607,
+      "remoteBytes": 23607,
+      "sha256": "3cbe8d6be4d6a069fc061a0aead18b96415c295e5be68fffff665fcfa1170417",
+      "remoteSha256": "3cbe8d6be4d6a069fc061a0aead18b96415c295e5be68fffff665fcfa1170417",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/moynat-hotel-silk-scarf-70-multicolor-us.html",
+      "status": 200,
+      "bytes": 17111,
+      "remoteBytes": 17111,
+      "sha256": "5239971a6d7793b048f3939fabef517e88ff094b4b80ab29cc367fb1ff096e31",
+      "remoteSha256": "5239971a6d7793b048f3939fabef517e88ff094b4b80ab29cc367fb1ff096e31",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/prada-galleria-small-black-leather-us.html",
+      "status": 200,
+      "bytes": 23287,
+      "remoteBytes": 23287,
+      "sha256": "56319656ec9ebdabb72db5447edc5a74d4e5ac365160bc3caed319b50d317295",
+      "remoteSha256": "56319656ec9ebdabb72db5447edc5a74d4e5ac365160bc3caed319b50d317295",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/prada-triangle-silk-scarf-55-alabaster-us.html",
+      "status": 200,
+      "bytes": 17151,
+      "remoteBytes": 17151,
+      "sha256": "bb0586f3fbe3bf5d78efcb8515dd021c58a8d5862b59ff41160a1feb42f6a411",
+      "remoteSha256": "bb0586f3fbe3bf5d78efcb8515dd021c58a8d5862b59ff41160a1feb42f6a411",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/the-row-soft-margaux15-black-w1255l133blpl.html",
+      "status": 200,
+      "bytes": 23223,
+      "remoteBytes": 23223,
+      "sha256": "172949ff72eecde2f3f5ecddc1a228d88df6f23032fd696e7fd9f6dcc8dcbfdf",
+      "remoteSha256": "172949ff72eecde2f3f5ecddc1a228d88df6f23032fd696e7fd9f6dcc8dcbfdf",
+      "exactByteMatch": true
+    }
+  ]
+}

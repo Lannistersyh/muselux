@@ -1,0 +1,123 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-30",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2026-12-31T01:21:00Z",
+  "focus": "scarves",
+  "secondaryFocus": "monitored Prada Galleria (1BA896_2CYS_F0002_V_YO0), Prada Scarf 55 redirect (1FF004_2DTP_F0V4C), and stale static-429 entries (Moynat Hobo, The Row Soft Margaux 15, Diptyque Tam Dao)",
+  "updates": [
+    {
+      "productId": "moynat-hotel-silk-scarf-70-multicolor-us",
+      "collection": "style-edit",
+      "reference": "C30663-0001",
+      "variantId": "59928339710297",
+      "name": "Hôtel Moynat Silk Scarf 70 — Multicolor",
+      "currentUSD": 400,
+      "priceStatus": "live",
+      "availability": "InStock (ADD TO BAG displayed)",
+      "source": "https://www.moynat.com/en-us/products/scarf-hotel-moynat",
+      "evidence": "tools/research/scarves-review-2026-12-30.json",
+      "finding": "Single-tab browser verification after static HTTP 429 (not retried statically). SKU C30663-0001 (variant 59928339710297) remains USD 400.00 before tax with InStock Product JSON-LD Offer and ADD TO BAG button; official primary CDN image SHA-256 (b0777571e78bc1536994749740565684ad86d172d57a752ea0662eb26b40c8be) matches prior source capture. Refreshed checkedAt and priceAsOf to 2026-12-30."
+    },
+    {
+      "productId": "moynat-hotel-hobo-brown-ci3625-0760",
+      "collection": "style-edit",
+      "reference": "CI3625-0760",
+      "variantId": "59928233115993",
+      "name": "Hôtel Moynat Hobo Bag — Brown M Canvas",
+      "currentUSD": 2550,
+      "priceStatus": "live",
+      "availability": "InStock (ADD TO BAG displayed)",
+      "source": "https://www.moynat.com/en-us/collections/hotel-moynat-collection/products/hobo-bag-hotel-moynat",
+      "evidence": "tools/research/scarves-review-2026-12-30.json",
+      "finding": "Single-tab browser verification after static HTTP 429. SKU CI3625-0760 (variant 59928233115993) remains USD 2,550.00 before tax with InStock Product JSON-LD Offer and ADD TO BAG button; official primary CDN image SHA-256 (0886c869f8aa6f3e77eed5be183f3f2f518a6646e8b0d5c14290e1579af1d2a4) matches original 2026-10-24 download. Refreshed checkedAt and priceAsOf from 2026-10-24 to 2026-12-30."
+    },
+    {
+      "productId": "the-row-soft-margaux15-black-w1255l133blpl",
+      "collection": "style-edit",
+      "reference": "W1255L133BLPL1SZ",
+      "variantId": "40520094974057",
+      "name": "Soft Margaux 15 — Black Grained Calfskin",
+      "currentUSD": 4700,
+      "priceStatus": "live",
+      "availability": "https://schema.org/OutOfStock (Sold Out)",
+      "source": "https://www.therow.com/products/soft-margaux-15-black",
+      "evidence": "tools/research/scarves-review-2026-12-30.json",
+      "finding": "Single-tab browser verification after prior static HTTP 429. SKU W1255L133BLPL1SZ (variant 40520094974057) remains USD 4,700.00 before tax with https://schema.org/OutOfStock availability and Sold Out button; official primary CDN image SHA-256 (e586587704618b005d6604ea94b81a708b66f7d130f1212dc6b64469ac04f2eb) matches original 2026-10-29 capture. Refreshed checkedAt, priceAsOf, priceEvidence, and availabilityEn from 2026-10-29 to 2026-12-30."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-triangle-silk-scarf-55-alabaster-us",
+      "collection": "style-edit (scarves)",
+      "reference": "1FF004_2DTP_F0V4C",
+      "status": "Static GET redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Silks and scarves catalog /c/10085US (HTTP 200) did not list 1FF004_2DTP_F0V4C. — Not treated as delisting; not retried. Preserved checkedAt (2026-12-22), priceUSD (360), and live status."
+    },
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "collection": "style-edit (bags)",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "Static GET redirected to Prada U.S. homepage (https://www.prada.com/us/en.html); Catalog page /c/10102US redirected to /c/10062US listing 125 1BA* SKU tokens including Small Saffiano (1BA896_NZV_F0002_V_EOO), while 1BA896_2CYS_F0002_V_YO0 remains absent. — Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "hermes-please-hold-line-90-blue-us",
+      "collection": "style-edit (scarves)",
+      "reference": "H004187S 09",
+      "status": "HTTP 403 static (prior DataDome CAPTCHA in browser; not opened in browser, not retried) — Preserved checkedAt (2026-10-19) and priceUSD (660)."
+    },
+    {
+      "productId": "dior-oblique-mitzah-navy-us",
+      "collection": "style-edit (scarves)",
+      "reference": "15DOB106I600_C541",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-19) and priceUSD (250)."
+    },
+    {
+      "productId": "gucci-flora-silk-carre-pink-us",
+      "collection": "style-edit (scarves)",
+      "reference": "602585 3G001 9772",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-19) and priceUSD (540)."
+    },
+    {
+      "productId": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
+      "collection": "style-edit (fragrance)",
+      "reference": "TAMDAOP75CV1",
+      "status": "Single-tab browser visit displayed Tam Dao Eau de parfum 75 MLT at US $260 with Add to bag button; Product JSON-LD offers tail was truncated in eval output, so checkedAt (2026-10-27) and priceUSD (260) were preserved."
+    }
+  ],
+  "browserUsage": {
+    "tabsOpened": 1,
+    "tabsClosed": 1,
+    "maxConcurrentTotalTabs": 6,
+    "remainingTabsAfterVerification": 4
+  },
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "182c648e541654940d9c2022827deb21ac98a0f2",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/52877532523",
+    "changedPathsVerified": 47,
+    "publicFilesChecked": 63,
+    "publicFilesMatching": 63,
+    "publicVerificationReport": "reports/public-verification-2026-12-30.json"
+  }
+}
