@@ -101,9 +101,9 @@
       "nameZh": "阿莱亚中号 Le Teckel 黑色横长肩包",
       "reference": "AA1S06033I061999U",
       "priceLabel": "U.S. retail listed-price reference, before tax",
-      "checkedAt": "2026-12-23",
-      "priceAsOf": "2026-12-23",
-      "priceEvidence": "Official U.S. HTML and ProductGroup/Product JSON-LD retrieved on 2026-12-23 identify SKU AA1S06033I061999U (BLACK, smooth calfskin), Offer price 3050.00 USD and InStock availability (unchanged from 2026-10-29).",
+      "checkedAt": "2026-12-31",
+      "priceAsOf": "2026-12-31",
+      "priceEvidence": "Official U.S. HTML and ProductGroup/Product JSON-LD retrieved on 2026-12-31 identify SKU AA1S06033I061999U (BLACK, smooth calfskin), Offer price 3050.00 USD and InStock availability (unchanged from 2026-10-29 and 2026-12-23).",
       "priceStatus": "live",
       "image": "assets/img/bag-edit/alaia-le-teckel-1.webp",
       "imageSource": "https://www.maison-alaia.com/dw/image/v2/BKHJ_PRD/on/demandware.static/-/Sites-alaia-master/default/dw2095b59e/images/all-images/AA1S06033I061999/ZFTQoTLbRDC8yE73AIw9pQ_5649f8b5.jpeg?sw=1250&sfrm=png&q=90",
@@ -180,8 +180,8 @@
       "nameZh": "缪缪黑色 Matelassé 羊皮 Wander 腋下包",
       "reference": "5BC125_AN88_F0002_V_OOY",
       "priceLabel": "U.S. retail listed-price reference, before tax",
-      "checkedAt": "2026-12-23",
-      "priceEvidence": "Direct official U.S. HTML and ProductGroup variant JSON-LD retrieved on 2026-12-23 confirm SKU 5BC125_AN88_F0002_V_OOY (Black) with Offer price 3070 USD and InStock availability (unchanged from 2026-11-21). The earlier $2,950 observation from 29 October 2026 remains in priceHistory.",
+      "checkedAt": "2026-12-31",
+      "priceEvidence": "Direct official U.S. HTML and ProductGroup variant JSON-LD retrieved on 2026-12-31 confirm SKU 5BC125_AN88_F0002_V_OOY (Black) with Offer price 3070 USD and InStock availability (unchanged from 2026-11-21 and 2026-12-23). The earlier $2,950 observation from 29 October 2026 remains in priceHistory.",
       "priceStatus": "live",
       "image": "assets/img/bag-edit/miu-miu-wander-1.webp",
       "imageSource": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BC/5BC125/AN88F0002/5BC125_AN88_F0002_V_OOY_SLF.jpg",
@@ -209,7 +209,7 @@
           "priceAsOf": "2026-10-29"
         }
       ],
-      "priceAsOf": "2026-12-23"
+      "priceAsOf": "2026-12-31"
     },
     {
       "brand": "loewe",
@@ -228,9 +228,9 @@
       "nameZh": "罗意威大号 Amazona 180 黑色软小牛皮手提包",
       "reference": "A039ASRX02-1100",
       "priceLabel": "U.S. retail listed-price reference, before tax",
-      "checkedAt": "2026-12-23",
-      "priceAsOf": "2026-12-23",
-      "priceEvidence": "Official U.S. embedded product state retrieved on 2026-12-23 matches A039ASRX02-1100, Black, currency USD, price 5400 ($5,400.00), and productStock 'In stock' (unchanged from 2026-10-29). Availability flags differed within the state, so no stock claim is made.",
+      "checkedAt": "2026-12-31",
+      "priceAsOf": "2026-12-31",
+      "priceEvidence": "Official U.S. embedded product state retrieved on 2026-12-31 matches A039ASRX02-1100, Black, currency USD, price 5400 ($5,400.00), and productStock 'In stock' (unchanged from 2026-10-29 and 2026-12-23). Availability flags differed within the state, so no stock claim is made.",
       "priceStatus": "live",
       "image": "assets/img/bag-edit/loewe-amazona180-1.webp",
       "imageSource": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwe91bfcbe/images_rd/A039ASRX02/A039ASRX02-1100/A039ASRX02_1100_1F.jpg?sw=1500&q=100",

@@ -1,0 +1,217 @@
+{
+  "capturedAt": "2026-12-31",
+  "clientTimezone": "America/Los_Angeles",
+  "focus": "bags",
+  "secondaryCheck": "monitored Prada Galleria (1BA896_2CYS_F0002_V_YO0), Prada Scarf 55 redirect (1FF004_2DTP_F0V4C), Loewe Lazy Crab 404 (A03918MX26-1104), and Diptyque Tam Dao (TAMDAOP75CV1)",
+  "verifiedItems": [
+    {
+      "productId": "alaia-le-teckel-medium-black-aa1s06033i061999u",
+      "collection": "style-edit",
+      "brand": "Alaïa",
+      "reference": "AA1S06033I061999U",
+      "source": "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-calfskin-AA1S06033I061999U.html",
+      "method": "Direct static HTTP GET and ProductGroup/Product JSON-LD parsing; CDN image HTTP 200 check.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "LE TECKEL MEDIUM BAG IN CALFSKIN",
+        "sku": "AA1S06033I061999U",
+        "color": "BLACK",
+        "material": "MAIN MATERIAL: 100% CALF LEATHER. MAIN LINING: 100% CALF LEATHER. PRODUCT REFERENCE: AA1S06033I061-999",
+        "dimensions": "L 33 x H 11 x D 10 cm",
+        "priceUSD": 3050,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImage": {
+        "url": "https://www.maison-alaia.com/dw/image/v2/BKHJ_PRD/on/demandware.static/-/Sites-alaia-master/default/dwbc7f4a7a/images/all-images/AA1S06033I061999/ZFTQoTLbRDC8yE73AIw9pQ_5649f8b5.jpeg?sw=1250&sfrm=png&q=90",
+        "httpStatus": 200,
+        "bytes": 84092,
+        "sha256": "8e842ffd7d6a495faf43a4fa7b12e5d352547c92e4374afce1155d43adacfeb0"
+      },
+      "observation": "Price remains USD 3,050.00 before tax with InStock Offer (unchanged from 2026-10-29 and 2026-12-23). Refreshed review date and evidence only; local WebP photography unchanged."
+    },
+    {
+      "productId": "miu-miu-wander-black-5bc125-an88",
+      "collection": "style-edit",
+      "brand": "Miu Miu",
+      "reference": "5BC125_AN88_F0002_V_OOY",
+      "source": "https://www.miumiu.com/us/en/p/wander-matelasse-nappa-leather-hobo-bag/5BC125_AN88_F0002_V_OOY",
+      "method": "Direct static HTTP GET and ProductGroup variant JSON-LD parsing; CDN primary image HTTP 200 check.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "Wander matelassé nappa leather hobo bag",
+        "sku": "5BC125_AN88_F0002_V_OOY",
+        "color": "Black",
+        "priceUSD": 3070,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImage": {
+        "url": "https://www.miumiu.com/content/dam/miumiubkg_products/5/5BC/5BC125/AN88F0002/5BC125_AN88_F0002_V_OOY_SLF.jpg",
+        "httpStatus": 200,
+        "bytes": 151609,
+        "sha256": "69d2c47a64a9c876a79ec17d6af68b8535f989b6aba638c3b4b25a838ecd3fdc"
+      },
+      "observation": "Price remains USD 3,070 before tax with InStock Offer (unchanged from 2026-11-21 and 2026-12-23; prior USD 2,950 from 2026-10-29 stays in priceHistory). Refreshed review date and evidence only; local WebP photography unchanged."
+    },
+    {
+      "productId": "loewe-amazona180-large-black-a039asrx02",
+      "collection": "style-edit and bag-years-2026 (bag-2026-loewe-amazona180-large-black)",
+      "brand": "LOEWE",
+      "reference": "A039ASRX02-1100",
+      "source": "https://www.loewe.com/usa/en/women/bags/amazona/large-amazona-180-bag-in-soft-calfskin/A039ASRX02-1100.html",
+      "method": "Direct static HTTP GET and embedded product state parsing; exact 750-px and 1500-px image SHA-256 checks.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "Large Amazona 180 bag in soft calfskin",
+        "colorId": "A039ASRX02-1100",
+        "color": "Black",
+        "priceUSD": 5400,
+        "productStock": "In stock",
+        "c_LW_availability": false
+      },
+      "sourceImage": {
+        "url750": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwe91bfcbe/images_rd/A039ASRX02/A039ASRX02-1100/A039ASRX02_1100_1F.jpg?sw=750&q=100",
+        "httpStatus": 200,
+        "bytes750": 216035,
+        "sha256_750": "d1f14cdeec1ea2ede677ba776ccee1efd5931176dbece6e621a6680257661138",
+        "localYearbookImageMatchesBytes": true,
+        "url1500": "https://www.loewe.com/dw/image/v2/BBPC_PRD/on/demandware.static/-/Sites-Loewe_master/default/dwe91bfcbe/images_rd/A039ASRX02/A039ASRX02-1100/A039ASRX02_1100_1F.jpg?sw=1500&q=100",
+        "bytes1500": 834518,
+        "sha256_1500": "2a9cca0e94fa90f0a8394c99083277f193098077f834b3734bc9491eae557058"
+      },
+      "observation": "Price remains USD 5,400 before tax (unchanged from 2026-10-19, 2026-10-29, and 2026-12-23). Embedded state still mixes productStock 'In stock' with c_LW_availability false, so no stock claim is made. Refreshed review dates on both records; local images and 2026 yearbook cutoff (2026-10-19) unchanged."
+    },
+    {
+      "productId": "bag-2026-prada-bonnie-medium-black",
+      "collection": "bag-years-2026",
+      "brand": "Prada",
+      "reference": "1BA426_2CYR_F0002_V_MOM",
+      "source": "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-bag/1BA426_2CYR_F0002_V_MOM",
+      "method": "Direct static HTTP GET and Product JSON-LD parsing; exact image rendition byte comparison.",
+      "httpStatus": 200,
+      "factsVerified": {
+        "name": "Prada Bonnie medium leather bag - Black",
+        "sku": "1BA426_2CYR_F0002_V_MOM",
+        "color": "Black",
+        "priceUSD": 3700,
+        "currency": "USD",
+        "availability": "https://schema.org/InStock"
+      },
+      "sourceImage": {
+        "url": "https://www.prada.com/content/dam/pradabkg_products/1/1BA/1BA426/2CYRF0002/1BA426_2CYR_F0002_V_MOM_SLF.jpg/_jcr_content/renditions/cq5dam.web.hebebed.1000.1000.jpg",
+        "httpStatus": 200,
+        "bytes": 54251,
+        "sha256": "2912d4342bfffe15c9e4c65f2b5df1241289456570936bd9c591c527395764b8",
+        "localImageMatchesBytes": true
+      },
+      "observation": "Listed U.S. retail price remains USD 3,700.00 before tax with InStock Offer (unchanged from 2026-12-23; prior USD 3,550 from 2026-10-19 remains in priceHistory). Refreshed review date and evidence only; 2026 Bag Yearbook selection and cutoff (2026-10-19) unchanged."
+    }
+  ],
+  "recentlyVerifiedUnchangedNotRewritten": [
+    {
+      "productId": "moynat-hotel-hobo-brown-ci3625-0760",
+      "reference": "CI3625-0760",
+      "checkedAtPreserved": "2026-12-30",
+      "priceUSD": 2550
+    },
+    {
+      "productId": "the-row-soft-margaux15-black-w1255l133blpl",
+      "reference": "W1255L133BLPL1SZ",
+      "checkedAtPreserved": "2026-12-30",
+      "priceUSD": 4700
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "source": "https://www.prada.com/us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0",
+      "staticStatus": "Both /us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0 and /us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0002_V_YO0 redirected to https://www.prada.com/us/en.html (HTTP 200). Galleria catalog /c/10102US (HTTP 200) listed 169 1BA* tokens including Small Saffiano (1BA896_NZV_F0002_V_EOO) and Medium calfskin (1BA457_2CYS_F0002_V_YO0) without 1BA896_2CYS_F0002_V_YO0. However, Prada's global catalog URL https://www.prada.com/ww/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0002_V_YO0 returned HTTP 200 ('Black Prada Galleria Small Leather Bag | PRADA', JSON-LD sku 1BA896_2CYS_F0002_V_YO0, no USD Offer on /ww/en/).",
+      "action": "Confirmed reference exists on Prada global /ww/en/ catalog; not treated as delisting, not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "prada-triangle-silk-scarf-55-alabaster-us",
+      "reference": "1FF004_2DTP_F0V4C",
+      "source": "https://www.prada.com/us/en/p/printed-silk-twill-scarf-55/1FF004_2DTP_F0V4C",
+      "staticStatus": "Redirected to Prada U.S. homepage (https://www.prada.com/us/en.html)",
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-12-22) and priceUSD (360)."
+    },
+    {
+      "productId": "bag-2026-loewe-amazona180-lazy-crab",
+      "reference": "A03918MX26-1104",
+      "source": "https://www.loewe.com/usa/en/women/bags/amazona/medium-amazona-180-lazy-crab-bag-in-buffalino-leather/A03918MX26-1104.html",
+      "staticStatus": 404,
+      "action": "Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5900), and 2026 seasonal artist capsule record."
+    },
+    {
+      "productId": "dior-small-lady-dior-black-us",
+      "reference": "M0618ONGE_M900",
+      "source": "https://www.dior.com/en_us/fashion/products/M0618ONGE_M900",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-12-17) and priceUSD (6200)."
+    },
+    {
+      "productId": "gucci-jackie-small-black-gg-us",
+      "reference": "867156 FAFV4 1000",
+      "source": "https://www.gucci.com/us/en/pr/women/handbags/shoulder-bags-for-women/gucci-jackie-small-shoulder-bag-p-867156FAFV41000",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (1490)."
+    },
+    {
+      "productId": "fendi-baguette-tobacco-ff-us",
+      "reference": "8BR600AFPMF1GL7",
+      "source": "https://www.fendi.com/us-en/woman/bags/baguette-tobacco-brown-ff-jacquard-fabric-bag-8br600afpmf1gl7",
+      "staticStatus": "Timeout (HTTP 000)",
+      "action": "Not retried; preserved checkedAt (2026-12-06) and priceUSD (4000)."
+    },
+    {
+      "productId": "bottega-small-andiamo-black-766014vcpp11249",
+      "reference": "766014VCPP11249",
+      "source": "https://www.bottegaveneta.com/en-us/small-andiamo-black-766014VCPP11249.html",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-29) and priceUSD (4900)."
+    },
+    {
+      "productId": "balenciaga-rodeo-medium-black-7897722aa4u1000",
+      "reference": "7897722AA4U1000",
+      "source": "https://www.balenciaga.com/en-us/rodeo-handbag-medium-black-7897722AA4U1000.html?dwvar_7897722AA4U1000_color=1000",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-29) and priceUSD (4590)."
+    },
+    {
+      "productId": "louis-vuitton-speedy20-green-m27530",
+      "reference": "M27530",
+      "source": "https://us.louisvuitton.com/eng-us/products/speedy-bandouliere-20-autres-toiles-monogram-nvprod7270014v/M27530",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-29 Style Edit / 2026-10-19 Bag Yearbook) and priceUSD (2850)."
+    },
+    {
+      "productId": "bag-2026-chanel-maxi-flap-camel",
+      "reference": "AS6233-B24008-U8390",
+      "source": "https://www.chanel.com/us/fashion/p/AS6233B24008U8390/maxi-flap-bag-grained-calfskin-silver-tone-metal//",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (9600)."
+    },
+    {
+      "productId": "bag-2026-dior-toujours-hobo-small-black",
+      "reference": "M2867ODKZ_M900",
+      "source": "https://www.dior.com/en_us/fashion/products/M2867ODKZ_M900_TU",
+      "staticStatus": 403,
+      "action": "Not retried; preserved checkedAt (2026-10-19) and priceUSD (3700)."
+    },
+    {
+      "productId": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
+      "reference": "TAMDAOP75CV1",
+      "source": "https://us.diptyqueparis.com/en-us/products/eau-de-parfum-tam-dao-tamdaop75cv1",
+      "staticStatus": "BROWSER_UNAVAILABLE in headless session (0 tabs opened, 0 tabs closed)",
+      "action": "Not retried; preserved checkedAt (2026-10-27) and priceUSD (260)."
+    }
+  ],
+  "editorialNewsObserved": [
+    "LOEWE Holiday 2026 capsule with Disney celebrating Tim Burton's The Nightmare Before Christmas launched 2026-11-12; Style Edit bags remains at 12/12 cap and 2026 Bag Yearbook retains its 2026-10-19 cutoff with 4 popular and 2 seasonal capsules."
+  ],
+  "browserTabsOpened": 0,
+  "browserTabsClosed": 0,
+  "yearbookPreservation": "No 2022–2025 archive entry, 2026 selection, or 2026 evidence cutoff (2026-10-19) changed; only review dates and price evidence for verified 2026 items updated with priceHistory preserved."
+}
