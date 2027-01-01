@@ -1,0 +1,4478 @@
+{
+  "commit": "5e94a7850c245e9095a1eec7ed32061e88bd27fc",
+  "checkedAt": "2026-12-31",
+  "checkedAtUTC": "2027-01-01T01:07:04.442529Z",
+  "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/53066608250",
+  "method": "HTTPS GET each changed tracked public path plus core runtime assets, sitemap, and verified bag images with exact local byte/SHA-256 comparison",
+  "changedPaths": 495,
+  "totalFiles": 496,
+  "verifiedFiles": 496,
+  "passed": true,
+  "failures": [],
+  "files": [
+    {
+      "path": "README.md",
+      "status": 200,
+      "bytes": 64674,
+      "remoteBytes": 64674,
+      "sha256": "986856e2c05f2bc92df4f43de8adc3ba12eaacaa009301ce20ed973410f230ba",
+      "remoteSha256": "986856e2c05f2bc92df4f43de8adc3ba12eaacaa009301ce20ed973410f230ba",
+      "exactByteMatch": true
+    },
+    {
+      "path": "about.html",
+      "status": 200,
+      "bytes": 29202,
+      "remoteBytes": 29202,
+      "sha256": "5edc7f1309ee1122cfcd8586f0d4a8c58a8f699e1e5d91091aa5b57c5e19e04b",
+      "remoteSha256": "5edc7f1309ee1122cfcd8586f0d4a8c58a8f699e1e5d91091aa5b57c5e19e04b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/css/main.css",
+      "status": 200,
+      "bytes": 96663,
+      "remoteBytes": 96663,
+      "sha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "remoteSha256": "b7ad232c6fb5ae7a9a792b5d1bffb5965b48b28950648b6548263ffe8e652d04",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-edit/alaia-le-teckel-1.webp",
+      "status": 200,
+      "bytes": 71966,
+      "remoteBytes": 71966,
+      "sha256": "969378f2c785127f07fb1c5c092d93e7254475849b1c81165f4d3a3494285423",
+      "remoteSha256": "969378f2c785127f07fb1c5c092d93e7254475849b1c81165f4d3a3494285423",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-edit/loewe-amazona180-1.webp",
+      "status": 200,
+      "bytes": 141508,
+      "remoteBytes": 141508,
+      "sha256": "727bba37df62091082c62f8a0c1514d5b671c70a20858292eca2965b7ac7c1fd",
+      "remoteSha256": "727bba37df62091082c62f8a0c1514d5b671c70a20858292eca2965b7ac7c1fd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-edit/miu-miu-wander-1.webp",
+      "status": 200,
+      "bytes": 121764,
+      "remoteBytes": 121764,
+      "sha256": "3d434eae3a8f187ef8b9a5dec83e1a31d37aba8e4e5eed197c938c1ed7803f24",
+      "remoteSha256": "3d434eae3a8f187ef8b9a5dec83e1a31d37aba8e4e5eed197c938c1ed7803f24",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-years/2026-loewe-amazona180-large-black.jpg",
+      "status": 200,
+      "bytes": 216035,
+      "remoteBytes": 216035,
+      "sha256": "d1f14cdeec1ea2ede677ba776ccee1efd5931176dbece6e621a6680257661138",
+      "remoteSha256": "d1f14cdeec1ea2ede677ba776ccee1efd5931176dbece6e621a6680257661138",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/img/bag-years/2026-prada-bonnie-medium-black.jpg",
+      "status": 200,
+      "bytes": 54251,
+      "remoteBytes": 54251,
+      "sha256": "2912d4342bfffe15c9e4c65f2b5df1241289456570936bd9c591c527395764b8",
+      "remoteSha256": "2912d4342bfffe15c9e4c65f2b5df1241289456570936bd9c591c527395764b8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.js",
+      "status": 200,
+      "bytes": 42271,
+      "remoteBytes": 42271,
+      "sha256": "75d8ece365d2d4a7119f00fe7f45de72a99c3e3eee7840bff1906ff9c744bceb",
+      "remoteSha256": "75d8ece365d2d4a7119f00fe7f45de72a99c3e3eee7840bff1906ff9c744bceb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/data.zh.js",
+      "status": 200,
+      "bytes": 40899,
+      "remoteBytes": 40899,
+      "sha256": "ff7d9ef0a6dbc5f95e3f304d39a47940b060440889c0246d58aa221bdc3060a0",
+      "remoteSha256": "ff7d9ef0a6dbc5f95e3f304d39a47940b060440889c0246d58aa221bdc3060a0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/main.js",
+      "status": 200,
+      "bytes": 11862,
+      "remoteBytes": 11862,
+      "sha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "remoteSha256": "37c356e7c1ff7914e66ba4d22b2cffadc8b4a32a20fd13b97126ae91899d43e4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "assets/js/render.js",
+      "status": 200,
+      "bytes": 3617,
+      "remoteBytes": 3617,
+      "sha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "remoteSha256": "d50e949b2b35329fc97c01e06f940b0af6d2240c9f8fd811da4c17ec9fa3d203",
+      "exactByteMatch": true
+    },
+    {
+      "path": "bags-by-year.html",
+      "status": 200,
+      "bytes": 49064,
+      "remoteBytes": 49064,
+      "sha256": "ff668c5b8d99a529146c154c5d5da9aae1c7682dd60dd143a42bf52ec867e95c",
+      "remoteSha256": "ff668c5b8d99a529146c154c5d5da9aae1c7682dd60dd143a42bf52ec867e95c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/adidas.html",
+      "status": 200,
+      "bytes": 16878,
+      "remoteBytes": 16878,
+      "sha256": "e2bb066d3d1a7b241f8451202e575db93627d5f988c9f57bd3d8c89493425b19",
+      "remoteSha256": "e2bb066d3d1a7b241f8451202e575db93627d5f988c9f57bd3d8c89493425b19",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/alaia.html",
+      "status": 200,
+      "bytes": 16265,
+      "remoteBytes": 16265,
+      "sha256": "4548a7863705d4a77b5512ec971e1175dc6c0f586c15baa2dbf66606ec51ad94",
+      "remoteSha256": "4548a7863705d4a77b5512ec971e1175dc6c0f586c15baa2dbf66606ec51ad94",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/baccarat.html",
+      "status": 200,
+      "bytes": 15141,
+      "remoteBytes": 15141,
+      "sha256": "0b20ffdc9eaca947efeb2b0e6a6ca8607f1f90761ea7c4e7971628340427f8b5",
+      "remoteSha256": "0b20ffdc9eaca947efeb2b0e6a6ca8607f1f90761ea7c4e7971628340427f8b5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/balenciaga.html",
+      "status": 200,
+      "bytes": 17177,
+      "remoteBytes": 17177,
+      "sha256": "0967259220d7e28e91abf34be484a31852fb59aabddbe669eb57d8918be83270",
+      "remoteSha256": "0967259220d7e28e91abf34be484a31852fb59aabddbe669eb57d8918be83270",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/bottega-veneta.html",
+      "status": 200,
+      "bytes": 15941,
+      "remoteBytes": 15941,
+      "sha256": "b2b1675bca45806ffe03cd69c0cc8a5443d8d00823b8198d589fd025d9e7f374",
+      "remoteSha256": "b2b1675bca45806ffe03cd69c0cc8a5443d8d00823b8198d589fd025d9e7f374",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/boucheron.html",
+      "status": 200,
+      "bytes": 15818,
+      "remoteBytes": 15818,
+      "sha256": "57f2f044997baba54127591cd196e953f3978a42920da7c0bd06ac998fd12393",
+      "remoteSha256": "57f2f044997baba54127591cd196e953f3978a42920da7c0bd06ac998fd12393",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/bulgari.html",
+      "status": 200,
+      "bytes": 21856,
+      "remoteBytes": 21856,
+      "sha256": "3fa72056aad82dfb1b4e3fba0b9e3e301ccff06a0ee243ce7ce7e514b01ddf63",
+      "remoteSha256": "3fa72056aad82dfb1b4e3fba0b9e3e301ccff06a0ee243ce7ce7e514b01ddf63",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/byredo.html",
+      "status": 200,
+      "bytes": 16177,
+      "remoteBytes": 16177,
+      "sha256": "28ff8bf0c4fde36328a6d148bbb69e89b2b91ae66c889a8dbb1e85f85619765b",
+      "remoteSha256": "28ff8bf0c4fde36328a6d148bbb69e89b2b91ae66c889a8dbb1e85f85619765b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/cartier.html",
+      "status": 200,
+      "bytes": 25579,
+      "remoteBytes": 25579,
+      "sha256": "a69f46d2c77c9c2a2f96a48a060da28c5d8c63acf1105c3143b611fc1f55695c",
+      "remoteSha256": "a69f46d2c77c9c2a2f96a48a060da28c5d8c63acf1105c3143b611fc1f55695c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/celine.html",
+      "status": 200,
+      "bytes": 15054,
+      "remoteBytes": 15054,
+      "sha256": "f9fb47723dae52ff3b8bf43e1b58452a1fd1040bb2f37688558d16e76be6d0a1",
+      "remoteSha256": "f9fb47723dae52ff3b8bf43e1b58452a1fd1040bb2f37688558d16e76be6d0a1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/chanel.html",
+      "status": 200,
+      "bytes": 27279,
+      "remoteBytes": 27279,
+      "sha256": "e5898842c5f3febb2426d8056930bc9b45ab384de0cc503d22513d20caae4522",
+      "remoteSha256": "e5898842c5f3febb2426d8056930bc9b45ab384de0cc503d22513d20caae4522",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/chloe.html",
+      "status": 200,
+      "bytes": 14969,
+      "remoteBytes": 14969,
+      "sha256": "4a38821db75d7be9dc9242561d65b04ba762515348c15d6afc805f389457d365",
+      "remoteSha256": "4a38821db75d7be9dc9242561d65b04ba762515348c15d6afc805f389457d365",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/christian-louboutin.html",
+      "status": 200,
+      "bytes": 12071,
+      "remoteBytes": 12071,
+      "sha256": "b2d1adfa424f7a9b32c20c86a8bd7fba5b2cc5a1c11305c0178306e53489349f",
+      "remoteSha256": "b2d1adfa424f7a9b32c20c86a8bd7fba5b2cc5a1c11305c0178306e53489349f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/chrome-hearts.html",
+      "status": 200,
+      "bytes": 23442,
+      "remoteBytes": 23442,
+      "sha256": "0f9864b13d0d1396dfe148ada3702d87424dc6afcbb5958a54f41c8fe20daf5b",
+      "remoteSha256": "0f9864b13d0d1396dfe148ada3702d87424dc6afcbb5958a54f41c8fe20daf5b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/david-yurman.html",
+      "status": 200,
+      "bytes": 17395,
+      "remoteBytes": 17395,
+      "sha256": "0dbc486507d0e37d7c283a009cdd4673f3e67118c73b45ed3bebf4513699539a",
+      "remoteSha256": "0dbc486507d0e37d7c283a009cdd4673f3e67118c73b45ed3bebf4513699539a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/diesel.html",
+      "status": 200,
+      "bytes": 14915,
+      "remoteBytes": 14915,
+      "sha256": "460447de0be83078ca481e74620065449c1e9b37b303cd261427edecc00668ad",
+      "remoteSha256": "460447de0be83078ca481e74620065449c1e9b37b303cd261427edecc00668ad",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/dior.html",
+      "status": 200,
+      "bytes": 19894,
+      "remoteBytes": 19894,
+      "sha256": "818d12dffed28b05761d43270b87b954964263b40e6f10a5b6c946bc2feca9ab",
+      "remoteSha256": "818d12dffed28b05761d43270b87b954964263b40e6f10a5b6c946bc2feca9ab",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/diptyque.html",
+      "status": 200,
+      "bytes": 14456,
+      "remoteBytes": 14456,
+      "sha256": "2c109ccb223c2c097af02a9e140ba6ff9c463eaf76fe48041b740ca1a65d5c5b",
+      "remoteSha256": "2c109ccb223c2c097af02a9e140ba6ff9c463eaf76fe48041b740ca1a65d5c5b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/fendi.html",
+      "status": 200,
+      "bytes": 21378,
+      "remoteBytes": 21378,
+      "sha256": "b7ba384a95ebe8628225d50a7ca6085d2ba9b390eb6a7b8964970086a1790b06",
+      "remoteSha256": "b7ba384a95ebe8628225d50a7ca6085d2ba9b390eb6a7b8964970086a1790b06",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/fragment-design.html",
+      "status": 200,
+      "bytes": 19243,
+      "remoteBytes": 19243,
+      "sha256": "b9e76426b910242a0e0f23f12fb569e93c63248f13583c1736cb01c73301162c",
+      "remoteSha256": "b9e76426b910242a0e0f23f12fb569e93c63248f13583c1736cb01c73301162c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/fred.html",
+      "status": 200,
+      "bytes": 14687,
+      "remoteBytes": 14687,
+      "sha256": "b6f3b8beca6b52a5098e712a4f077bd61a71e635a5b503dfd35b65e219889586",
+      "remoteSha256": "b6f3b8beca6b52a5098e712a4f077bd61a71e635a5b503dfd35b65e219889586",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/gucci.html",
+      "status": 200,
+      "bytes": 23204,
+      "remoteBytes": 23204,
+      "sha256": "a46015ef35629b0783e6a93f222ed488f39f10ad94f4ff64396238b2069c6ebc",
+      "remoteSha256": "a46015ef35629b0783e6a93f222ed488f39f10ad94f4ff64396238b2069c6ebc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/guerlain.html",
+      "status": 200,
+      "bytes": 12105,
+      "remoteBytes": 12105,
+      "sha256": "a4444c822dc63ec66090c02857f15840467d3122b2689b327a04e3ad9a3567ee",
+      "remoteSha256": "a4444c822dc63ec66090c02857f15840467d3122b2689b327a04e3ad9a3567ee",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/hermes.html",
+      "status": 200,
+      "bytes": 22814,
+      "remoteBytes": 22814,
+      "sha256": "99b1d2ff05e4682e669f429aa40d53dde5d97322e3c57cb723af0506162b56ab",
+      "remoteSha256": "99b1d2ff05e4682e669f429aa40d53dde5d97322e3c57cb723af0506162b56ab",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/hublot.html",
+      "status": 200,
+      "bytes": 14675,
+      "remoteBytes": 14675,
+      "sha256": "593ec60995213a81181116b49b6fa332b845cf3884018edbd6974a91be4ed5cd",
+      "remoteSha256": "593ec60995213a81181116b49b6fa332b845cf3884018edbd6974a91be4ed5cd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/jo-malone-london.html",
+      "status": 200,
+      "bytes": 14946,
+      "remoteBytes": 14946,
+      "sha256": "c1e21e10afeb7279a04dabe29f2beb67bc738beeec221238bfa203658318998d",
+      "remoteSha256": "c1e21e10afeb7279a04dabe29f2beb67bc738beeec221238bfa203658318998d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/le-labo.html",
+      "status": 200,
+      "bytes": 14892,
+      "remoteBytes": 14892,
+      "sha256": "85f8940f55436b65ac8272a21c9736c5bec5bd99156fcccbcdb2023968874300",
+      "remoteSha256": "85f8940f55436b65ac8272a21c9736c5bec5bd99156fcccbcdb2023968874300",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/loewe.html",
+      "status": 200,
+      "bytes": 22449,
+      "remoteBytes": 22449,
+      "sha256": "7ac88a9f3da0717b6f1efbd4a7e40e9e20e93107cebf61f5a5b8dff54c7afc1d",
+      "remoteSha256": "7ac88a9f3da0717b6f1efbd4a7e40e9e20e93107cebf61f5a5b8dff54c7afc1d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/louis-vuitton.html",
+      "status": 200,
+      "bytes": 22244,
+      "remoteBytes": 22244,
+      "sha256": "c03ee8adaca85aa16f0c1e3c3466405f3d580bfba6fb06b08deff5f040de2e5f",
+      "remoteSha256": "c03ee8adaca85aa16f0c1e3c3466405f3d580bfba6fb06b08deff5f040de2e5f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/maison-francis-kurkdjian.html",
+      "status": 200,
+      "bytes": 14676,
+      "remoteBytes": 14676,
+      "sha256": "6cf4c39704974d5f28376cca182d77c41c5df7f7eef913f3705a865cb44684ea",
+      "remoteSha256": "6cf4c39704974d5f28376cca182d77c41c5df7f7eef913f3705a865cb44684ea",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/miu-miu.html",
+      "status": 200,
+      "bytes": 19038,
+      "remoteBytes": 19038,
+      "sha256": "d88306d7b880618cad786ed57def5a2bcb706383876c6dd564ade34652469537",
+      "remoteSha256": "d88306d7b880618cad786ed57def5a2bcb706383876c6dd564ade34652469537",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/moynat.html",
+      "status": 200,
+      "bytes": 18159,
+      "remoteBytes": 18159,
+      "sha256": "8981b508bbcffe657c04edbed1dd227818b59da0df4335551301328d7ff23532",
+      "remoteSha256": "8981b508bbcffe657c04edbed1dd227818b59da0df4335551301328d7ff23532",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/omega.html",
+      "status": 200,
+      "bytes": 12147,
+      "remoteBytes": 12147,
+      "sha256": "da25241715e4b0be2c9addccb3cc96a0fc2ba169299f61cab296d89f22fda66e",
+      "remoteSha256": "da25241715e4b0be2c9addccb3cc96a0fc2ba169299f61cab296d89f22fda66e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/pomellato.html",
+      "status": 200,
+      "bytes": 15176,
+      "remoteBytes": 15176,
+      "sha256": "f53b844b941c7351bba590b4ff52facbe4fc0c6a14130490e9a1bc12d7f59d3a",
+      "remoteSha256": "f53b844b941c7351bba590b4ff52facbe4fc0c6a14130490e9a1bc12d7f59d3a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/prada.html",
+      "status": 200,
+      "bytes": 21460,
+      "remoteBytes": 21460,
+      "sha256": "c758d53747cd92c351638c90907f6451db19cac92b4799a86170d1dfabd7f508",
+      "remoteSha256": "c758d53747cd92c351638c90907f6451db19cac92b4799a86170d1dfabd7f508",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/rolex.html",
+      "status": 200,
+      "bytes": 12114,
+      "remoteBytes": 12114,
+      "sha256": "034561fff45641e16b734111732ffe935d55bcb6452dddfa7f7820e2fccc829a",
+      "remoteSha256": "034561fff45641e16b734111732ffe935d55bcb6452dddfa7f7820e2fccc829a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/saint-laurent.html",
+      "status": 200,
+      "bytes": 16255,
+      "remoteBytes": 16255,
+      "sha256": "831db49ff244cb8417926736ed5f5b43b29ddc2e48fa12708abb338c4502e6bd",
+      "remoteSha256": "831db49ff244cb8417926736ed5f5b43b29ddc2e48fa12708abb338c4502e6bd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/swarovski.html",
+      "status": 200,
+      "bytes": 20574,
+      "remoteBytes": 20574,
+      "sha256": "b5a3374d7ff697bd795c0d7c0f2e8c065dd098f36e7f63699fa34162fecb6d25",
+      "remoteSha256": "b5a3374d7ff697bd795c0d7c0f2e8c065dd098f36e7f63699fa34162fecb6d25",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/the-row.html",
+      "status": 200,
+      "bytes": 16927,
+      "remoteBytes": 16927,
+      "sha256": "9183fc5e41736660588c777a6d942358e1613c662f4ae58b222eafacebbe5676",
+      "remoteSha256": "9183fc5e41736660588c777a6d942358e1613c662f4ae58b222eafacebbe5676",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/tiffany.html",
+      "status": 200,
+      "bytes": 33200,
+      "remoteBytes": 33200,
+      "sha256": "3eb9c18e6b21a2d1fa5aa535fcb4edb01b2dea396e21e627983c79cc41c2d91a",
+      "remoteSha256": "3eb9c18e6b21a2d1fa5aa535fcb4edb01b2dea396e21e627983c79cc41c2d91a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/tom-ford.html",
+      "status": 200,
+      "bytes": 13219,
+      "remoteBytes": 13219,
+      "sha256": "db2b21682f5297369a9341fdbc2bb2e56742bc04964478cbe42708308b8acb24",
+      "remoteSha256": "db2b21682f5297369a9341fdbc2bb2e56742bc04964478cbe42708308b8acb24",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/valentino.html",
+      "status": 200,
+      "bytes": 12378,
+      "remoteBytes": 12378,
+      "sha256": "3b18438154a80aafa90cbe160454d92f98bc4cd80de3c8cc8c92f7fc8b1393e1",
+      "remoteSha256": "3b18438154a80aafa90cbe160454d92f98bc4cd80de3c8cc8c92f7fc8b1393e1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/van-cleef-arpels.html",
+      "status": 200,
+      "bytes": 20749,
+      "remoteBytes": 20749,
+      "sha256": "5927b44732544786999c8c36e4f1019f74ee6b45115782c2726f7668a3741f6d",
+      "remoteSha256": "5927b44732544786999c8c36e4f1019f74ee6b45115782c2726f7668a3741f6d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brand/versace.html",
+      "status": 200,
+      "bytes": 17738,
+      "remoteBytes": 17738,
+      "sha256": "93149f7540535d6b4328cb00800d145e71efef5e1ea5270c4742282c0843c919",
+      "remoteSha256": "93149f7540535d6b4328cb00800d145e71efef5e1ea5270c4742282c0843c919",
+      "exactByteMatch": true
+    },
+    {
+      "path": "brands.html",
+      "status": 200,
+      "bytes": 23748,
+      "remoteBytes": 23748,
+      "sha256": "37fc781e97cecf051df48ce2a3f9e7126d49c8453432cdf8aef0bbb405d8264b",
+      "remoteSha256": "37fc781e97cecf051df48ce2a3f9e7126d49c8453432cdf8aef0bbb405d8264b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/bags.html",
+      "status": 200,
+      "bytes": 35311,
+      "remoteBytes": 35311,
+      "sha256": "d0d8c019bef736d2e52c91878eaa889d5be54f63b6b7ce0dee3811f672b205b0",
+      "remoteSha256": "d0d8c019bef736d2e52c91878eaa889d5be54f63b6b7ce0dee3811f672b205b0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/fragrance.html",
+      "status": 200,
+      "bytes": 21408,
+      "remoteBytes": 21408,
+      "sha256": "e3c3195b1796c06f1be97d4f1edade377852e33834432de17e2c4b742ea5dade",
+      "remoteSha256": "e3c3195b1796c06f1be97d4f1edade377852e33834432de17e2c4b742ea5dade",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/jewelry.html",
+      "status": 200,
+      "bytes": 28123,
+      "remoteBytes": 28123,
+      "sha256": "1755ccf403f8bff511955f31e0f3f974d0b2eece0cee2e51cfc18650cd3256f7",
+      "remoteSha256": "1755ccf403f8bff511955f31e0f3f974d0b2eece0cee2e51cfc18650cd3256f7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/necklace.html",
+      "status": 200,
+      "bytes": 24953,
+      "remoteBytes": 24953,
+      "sha256": "c51e7d66f18c1b31b1a0681293ddb2084c71029fad6f2216a3bb4f77f1d797d1",
+      "remoteSha256": "c51e7d66f18c1b31b1a0681293ddb2084c71029fad6f2216a3bb4f77f1d797d1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/scarves.html",
+      "status": 200,
+      "bytes": 15741,
+      "remoteBytes": 15741,
+      "sha256": "2cd50ea62491f02ff526d514b01ee23569aff930f5f9b355eee8e17d378827f2",
+      "remoteSha256": "2cd50ea62491f02ff526d514b01ee23569aff930f5f9b355eee8e17d378827f2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "cat/watches.html",
+      "status": 200,
+      "bytes": 17497,
+      "remoteBytes": 17497,
+      "sha256": "f1264b74d262cd19e676a9bd5c867189807b42778d65f92cc88ff4df65ce19fa",
+      "remoteSha256": "f1264b74d262cd19e676a9bd5c867189807b42778d65f92cc88ff4df65ce19fa",
+      "exactByteMatch": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 88810,
+      "remoteBytes": 88810,
+      "sha256": "d7555d2caf4d626daa08773c9ae692bb1c10079f0ed8503a81c718909d095c1c",
+      "remoteSha256": "d7555d2caf4d626daa08773c9ae692bb1c10079f0ed8503a81c718909d095c1c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/alaia-le-teckel-medium-black-aa1s06033i061999u.html",
+      "status": 200,
+      "bytes": 23752,
+      "remoteBytes": 23752,
+      "sha256": "0bad535cd22c249b9923a619d344fb17a025be643452f637657a76e4e032a4dd",
+      "remoteSha256": "0bad535cd22c249b9923a619d344fb17a025be643452f637657a76e4e032a4dd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/alhambra.html",
+      "status": 200,
+      "bytes": 15588,
+      "remoteBytes": 15588,
+      "sha256": "b14c2420c674cbc28733fa85624ba7ebd007563799e8a55993a2d651a0d28410",
+      "remoteSha256": "b14c2420c674cbc28733fa85624ba7ebd007563799e8a55993a2d651a0d28410",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2022-balenciaga-le-cagole-small.html",
+      "status": 200,
+      "bytes": 17921,
+      "remoteBytes": 17921,
+      "sha256": "57b90ad0b270ae4e8baa18b6f40726a394030181e6705b80957e2742b2deaf2a",
+      "remoteSha256": "57b90ad0b270ae4e8baa18b6f40726a394030181e6705b80957e2742b2deaf2a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2022-diesel-1dr.html",
+      "status": 200,
+      "bytes": 17521,
+      "remoteBytes": 17521,
+      "sha256": "5ce40e7c27d9def32dee61c32ec3a3ecde64e0fb69fcc2963188b8aacfdbbd1e",
+      "remoteSha256": "5ce40e7c27d9def32dee61c32ec3a3ecde64e0fb69fcc2963188b8aacfdbbd1e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2022-gucci-adidas-large-duffle.html",
+      "status": 200,
+      "bytes": 19567,
+      "remoteBytes": 19567,
+      "sha256": "ea8d966282eaf62f389b377ecc330d90f607302143f906fc93c4201f9dc7e771",
+      "remoteSha256": "ea8d966282eaf62f389b377ecc330d90f607302143f906fc93c4201f9dc7e771",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2022-loewe-spirited-away-susuwatari-mini-puzzle.html",
+      "status": 200,
+      "bytes": 19657,
+      "remoteBytes": 19657,
+      "sha256": "82ed74c6132827188191d77cf8f0693b922477842953a7cf11a13896dd4ca38a",
+      "remoteSha256": "82ed74c6132827188191d77cf8f0693b922477842953a7cf11a13896dd4ca38a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2022-miu-miu-wander.html",
+      "status": 200,
+      "bytes": 18225,
+      "remoteBytes": 18225,
+      "sha256": "f8b121571edef7c93a1a4b4f7556ca9912a1c563d1a29ab242fd59e837b14071",
+      "remoteSha256": "f8b121571edef7c93a1a4b4f7556ca9912a1c563d1a29ab242fd59e837b14071",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2022-prada-re-edition-2000.html",
+      "status": 200,
+      "bytes": 17764,
+      "remoteBytes": 17764,
+      "sha256": "ad63669e3ad5cb6489172f2149862cbbd1239a5c5f8cbd9214f217fb10e98100",
+      "remoteSha256": "ad63669e3ad5cb6489172f2149862cbbd1239a5c5f8cbd9214f217fb10e98100",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2023-bottega-andiamo-small.html",
+      "status": 200,
+      "bytes": 18187,
+      "remoteBytes": 18187,
+      "sha256": "052ee11dba5ca961fed83584bc52372a972a4320d43ff0fe7dfc3521bfd12f44",
+      "remoteSha256": "052ee11dba5ca961fed83584bc52372a972a4320d43ff0fe7dfc3521bfd12f44",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2023-loewe-calcifer-mini-puzzle.html",
+      "status": 200,
+      "bytes": 19591,
+      "remoteBytes": 19591,
+      "sha256": "52da24ed263e8c16c165d06863c1d62dd7ea8edd814825ac0ba1a7aaf7f7a4db",
+      "remoteSha256": "52da24ed263e8c16c165d06863c1d62dd7ea8edd814825ac0ba1a7aaf7f7a4db",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2023-loewe-font-tote.html",
+      "status": 200,
+      "bytes": 18016,
+      "remoteBytes": 18016,
+      "sha256": "22433280a78984e269a0e519c6ecdb6729823a80669ac4845597725ce062bb14",
+      "remoteSha256": "22433280a78984e269a0e519c6ecdb6729823a80669ac4845597725ce062bb14",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2023-lv-yayoi-kusama-neverfull.html",
+      "status": 200,
+      "bytes": 19376,
+      "remoteBytes": 19376,
+      "sha256": "5b5097c9ef715a93b511282cf3bfc15e4605efee102ea34234c796eddffa66d6",
+      "remoteSha256": "5b5097c9ef715a93b511282cf3bfc15e4605efee102ea34234c796eddffa66d6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2023-miu-miu-arcadie.html",
+      "status": 200,
+      "bytes": 18250,
+      "remoteBytes": 18250,
+      "sha256": "72b5bfc2abf8c11bd2048b5628a9a97e21b28dc2dd28c0444535d61d8c0233c4",
+      "remoteSha256": "72b5bfc2abf8c11bd2048b5628a9a97e21b28dc2dd28c0444535d61d8c0233c4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2023-the-row-margaux-15.html",
+      "status": 200,
+      "bytes": 17809,
+      "remoteBytes": 17809,
+      "sha256": "e273b25ec500021ac01bc1098833498daf180cdf05eabf631b6238755cb663b8",
+      "remoteSha256": "e273b25ec500021ac01bc1098833498daf180cdf05eabf631b6238755cb663b8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2024-alaia-le-teckel-medium.html",
+      "status": 200,
+      "bytes": 17867,
+      "remoteBytes": 17867,
+      "sha256": "ca2af571cbdb749223d4d6d17cc08ea827d6ca987a5e90fc9580ec5b430069d7",
+      "remoteSha256": "ca2af571cbdb749223d4d6d17cc08ea827d6ca987a5e90fc9580ec5b430069d7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2024-balenciaga-rodeo-medium.html",
+      "status": 200,
+      "bytes": 18038,
+      "remoteBytes": 18038,
+      "sha256": "3af277253e857990abb6d13d8fc7c4a93df5177194dea67babd6f338bfa90778",
+      "remoteSha256": "3af277253e857990abb6d13d8fc7c4a93df5177194dea67babd6f338bfa90778",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2024-fendi-frgmt-pokemon-beaded-baguette.html",
+      "status": 200,
+      "bytes": 19259,
+      "remoteBytes": 19259,
+      "sha256": "786026dbcc5e9eea90cdff2282c83000c4c695d7e600f32884bf8ee46b353d33",
+      "remoteSha256": "786026dbcc5e9eea90cdff2282c83000c4c695d7e600f32884bf8ee46b353d33",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2024-loewe-puzzle-fold-medium.html",
+      "status": 200,
+      "bytes": 18116,
+      "remoteBytes": 18116,
+      "sha256": "01cf00e8acf96c169b3a54969498ade2a74c55c556f6b2527be3a952b832eedf",
+      "remoteSha256": "01cf00e8acf96c169b3a54969498ade2a74c55c556f6b2527be3a952b832eedf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2024-louis-vuitton-tyler-keepall25.html",
+      "status": 200,
+      "bytes": 19505,
+      "remoteBytes": 19505,
+      "sha256": "73be982625f982d38fca22da8e71bafd6a53719c38b074a7e7e61b3727d9cd67",
+      "remoteSha256": "73be982625f982d38fca22da8e71bafd6a53719c38b074a7e7e61b3727d9cd67",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2024-miu-miu-arcadie-suede.html",
+      "status": 200,
+      "bytes": 17651,
+      "remoteBytes": 17651,
+      "sha256": "5a825c04b419520e67e1a10e9c64458e0e6efe37a68198440249f6b78b8a9a3a",
+      "remoteSha256": "5a825c04b419520e67e1a10e9c64458e0e6efe37a68198440249f6b78b8a9a3a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2025-chloe-paddington-grained.html",
+      "status": 200,
+      "bytes": 17956,
+      "remoteBytes": 17956,
+      "sha256": "34e457641135fa41196994839801cddb41eb0d27fd0b69706fb37c177379e378",
+      "remoteSha256": "34e457641135fa41196994839801cddb41eb0d27fd0b69706fb37c177379e378",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2025-loewe-puzzle10-confetti.html",
+      "status": 200,
+      "bytes": 19026,
+      "remoteBytes": 19026,
+      "sha256": "6280c578c1fe0b2e7105af29430b00c99a03191ef5dfb1a84214bcd9c9b608c0",
+      "remoteSha256": "6280c578c1fe0b2e7105af29430b00c99a03191ef5dfb1a84214bcd9c9b608c0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2025-loewe-puzzle10-plumeria.html",
+      "status": 200,
+      "bytes": 19002,
+      "remoteBytes": 19002,
+      "sha256": "0453e61d7c0b8da333f16a068495bd0dccc9f5aa2d387b42d018847466cd5fb2",
+      "remoteSha256": "0453e61d7c0b8da333f16a068495bd0dccc9f5aa2d387b42d018847466cd5fb2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2025-miu-miu-suede-pouch.html",
+      "status": 200,
+      "bytes": 17486,
+      "remoteBytes": 17486,
+      "sha256": "a5928bac3e71b15eefcbbe389dac4f01efcef87eb8241cb5359b3c2b769c8f85",
+      "remoteSha256": "a5928bac3e71b15eefcbbe389dac4f01efcef87eb8241cb5359b3c2b769c8f85",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2025-prada-dada-small.html",
+      "status": 200,
+      "bytes": 17696,
+      "remoteBytes": 17696,
+      "sha256": "6895017b89e8b7da15244b4cd6ffa13559d802a53c81a7a6712438e63976f702",
+      "remoteSha256": "6895017b89e8b7da15244b4cd6ffa13559d802a53c81a7a6712438e63976f702",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2025-saint-laurent-gaby-vanity.html",
+      "status": 200,
+      "bytes": 18232,
+      "remoteBytes": 18232,
+      "sha256": "d3e3f4247eea2a75589f744ce1f139d8ffa563d775bd9a30ff5c8f29117a8f54",
+      "remoteSha256": "d3e3f4247eea2a75589f744ce1f139d8ffa563d775bd9a30ff5c8f29117a8f54",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2026-chanel-maxi-flap-camel.html",
+      "status": 200,
+      "bytes": 18576,
+      "remoteBytes": 18576,
+      "sha256": "6429050a4363f9fd1d123f35cc8ff46ffeeda58256fbf049da9fb386be8d4a82",
+      "remoteSha256": "6429050a4363f9fd1d123f35cc8ff46ffeeda58256fbf049da9fb386be8d4a82",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2026-dior-toujours-hobo-small-black.html",
+      "status": 200,
+      "bytes": 18429,
+      "remoteBytes": 18429,
+      "sha256": "6e1acc00d7b370e0684f4dd62e17ab6c6085697658c4bb6b010dea375473f0cc",
+      "remoteSha256": "6e1acc00d7b370e0684f4dd62e17ab6c6085697658c4bb6b010dea375473f0cc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2026-loewe-amazona180-large-black.html",
+      "status": 200,
+      "bytes": 18526,
+      "remoteBytes": 18526,
+      "sha256": "ea3c70402c284447f3a15bc7a0e5ed9b9db0e600a837e3336017ffb294be353c",
+      "remoteSha256": "ea3c70402c284447f3a15bc7a0e5ed9b9db0e600a837e3336017ffb294be353c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2026-loewe-amazona180-lazy-crab.html",
+      "status": 200,
+      "bytes": 19314,
+      "remoteBytes": 19314,
+      "sha256": "fb77f4bb18269576368b84a0424b429fc124899fd61ba03fa21d73883be4dcb0",
+      "remoteSha256": "fb77f4bb18269576368b84a0424b429fc124899fd61ba03fa21d73883be4dcb0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2026-lv-speedy20-monogram-origine-green.html",
+      "status": 200,
+      "bytes": 19750,
+      "remoteBytes": 19750,
+      "sha256": "aabccf8cec245626432da7970bdd503518093b8405883bcb64a6fae811565138",
+      "remoteSha256": "aabccf8cec245626432da7970bdd503518093b8405883bcb64a6fae811565138",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bag-2026-prada-bonnie-medium-black.html",
+      "status": 200,
+      "bytes": 18443,
+      "remoteBytes": 18443,
+      "sha256": "0d288710064bbb476a3629a174f39cefaee04e182f944282e0538fe49e1a1134",
+      "remoteSha256": "0d288710064bbb476a3629a174f39cefaee04e182f944282e0538fe49e1a1134",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/baguette.html",
+      "status": 200,
+      "bytes": 14692,
+      "remoteBytes": 14692,
+      "sha256": "b08719bc586749194f3ecabbc54cfb174d922880fa4646bd5d3134503434855a",
+      "remoteSha256": "b08719bc586749194f3ecabbc54cfb174d922880fa4646bd5d3134503434855a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/balenciaga-rodeo-medium-black-7897722aa4u1000.html",
+      "status": 200,
+      "bytes": 23837,
+      "remoteBytes": 23837,
+      "sha256": "62b86485aab54d1b26face9d9bdf6998998083dec0cf67a001d077d69df20437",
+      "remoteSha256": "62b86485aab54d1b26face9d9bdf6998998083dec0cf67a001d077d69df20437",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/birkin.html",
+      "status": 200,
+      "bytes": 15503,
+      "remoteBytes": 15503,
+      "sha256": "c8681227adbd7fb511ffa8b86e3b212c41a287c83c1ebf516fa02513b86288c1",
+      "remoteSha256": "c8681227adbd7fb511ffa8b86e3b212c41a287c83c1ebf516fa02513b86288c1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bottega-small-andiamo-black-766014vcpp11249.html",
+      "status": 200,
+      "bytes": 23667,
+      "remoteBytes": 23667,
+      "sha256": "773764955d43083c8b3f7d8cdc587263da0b81f643479977cffe02953b2baf00",
+      "remoteSha256": "773764955d43083c8b3f7d8cdc587263da0b81f643479977cffe02953b2baf00",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/boy.html",
+      "status": 200,
+      "bytes": 13548,
+      "remoteBytes": 13548,
+      "sha256": "216c8cc5d5f224df812a1415ece31bf47840189d5228ea40a2eddbd5e3d6cbb2",
+      "remoteSha256": "216c8cc5d5f224df812a1415ece31bf47840189d5228ea40a2eddbd5e3d6cbb2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bulgari-bzero1-gold-steel-ring-an860830.html",
+      "status": 200,
+      "bytes": 21480,
+      "remoteBytes": 21480,
+      "sha256": "e468ac13a32b82955005c2fad1b840bfeb2ff7c39a7e93b4a998c35b9b9eb138",
+      "remoteSha256": "e468ac13a32b82955005c2fad1b840bfeb2ff7c39a7e93b4a998c35b9b9eb138",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bulgari-bzero1-necklace-white-gold-352815.html",
+      "status": 200,
+      "bytes": 21182,
+      "remoteBytes": 21182,
+      "sha256": "94d7e8ec74111ec08f8b8c524d530f8a68c0fe7713e6aeced23168119660a387",
+      "remoteSha256": "94d7e8ec74111ec08f8b8c524d530f8a68c0fe7713e6aeced23168119660a387",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+      "status": 200,
+      "bytes": 21292,
+      "remoteBytes": 21292,
+      "sha256": "f0a68f102e3ef8aad084e5a7876eab4d90dcbd982ba88d29d8a8842a5b3d6264",
+      "remoteSha256": "f0a68f102e3ef8aad084e5a7876eab4d90dcbd982ba88d29d8a8842a5b3d6264",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/byredo-bal-dafrique-edp-100ml-0065204863.html",
+      "status": 200,
+      "bytes": 22003,
+      "remoteBytes": 22003,
+      "sha256": "2ff6839b7678f8c77000531603bc8e01b1b0eb0328253001663c877315f4ba63",
+      "remoteSha256": "2ff6839b7678f8c77000531603bc8e01b1b0eb0328253001663c877315f4ba63",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/byredo-havana-tonka-extract-70ml-0065207005.html",
+      "status": 200,
+      "bytes": 22697,
+      "remoteBytes": 22697,
+      "sha256": "4d5c3e11ce576ad75c0b3ddb8f8885b1b4c4275ebd26b011ca6d61b964e0e570",
+      "remoteSha256": "4d5c3e11ce576ad75c0b3ddb8f8885b1b4c4275ebd26b011ca6d61b964e0e570",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/bzero1.html",
+      "status": 200,
+      "bytes": 15031,
+      "remoteBytes": 15031,
+      "sha256": "b50b1374e6d8089cc7cc02843accfbdacc3d1f9a00694b57822fa36564747377",
+      "remoteSha256": "b50b1374e6d8089cc7cc02843accfbdacc3d1f9a00694b57822fa36564747377",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/carre90.html",
+      "status": 200,
+      "bytes": 14702,
+      "remoteBytes": 14702,
+      "sha256": "c293de08b12e85e68d824a5c6487d5ab868f54790813e9e19c34b0a113d14063",
+      "remoteSha256": "c293de08b12e85e68d824a5c6487d5ab868f54790813e9e19c34b0a113d14063",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-love-pendant-yellow-gold-b7014200.html",
+      "status": 200,
+      "bytes": 21235,
+      "remoteBytes": 21235,
+      "sha256": "79e8af2af344e0ade2cc5085ceeb33d8231afb5dddbae18ee116f44f3c1ba521",
+      "remoteSha256": "79e8af2af344e0ade2cc5085ceeb33d8231afb5dddbae18ee116f44f3c1ba521",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-santos-medium-wssa0029.html",
+      "status": 200,
+      "bytes": 17818,
+      "remoteBytes": 17818,
+      "sha256": "fbb66047d19037ec64fd92b3967743eda2a12712754bb2acbd4936ed4a9ba330",
+      "remoteSha256": "fbb66047d19037ec64fd92b3967743eda2a12712754bb2acbd4936ed4a9ba330",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-tank-must-small-wsta0135.html",
+      "status": 200,
+      "bytes": 17854,
+      "remoteBytes": 17854,
+      "sha256": "92e6c59c5a77801d1ffd09394c8f98838856e543744219f2249a45f956ae03fc",
+      "remoteSha256": "92e6c59c5a77801d1ffd09394c8f98838856e543744219f2249a45f956ae03fc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/cartier-trinity-classic-ring-size53-b4234253.html",
+      "status": 200,
+      "bytes": 21128,
+      "remoteBytes": 21128,
+      "sha256": "dd37f61a773f5d9dc15d3cd8964790ac31bafc3770a142e8d8fdfaf90cb7e309",
+      "remoteSha256": "dd37f61a773f5d9dc15d3cd8964790ac31bafc3770a142e8d8fdfaf90cb7e309",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chanel-255.html",
+      "status": 200,
+      "bytes": 14574,
+      "remoteBytes": 14574,
+      "sha256": "d8f32605bce704174a47ef255cffb775b99f788f7bd69be4271747fe9d4d4a76",
+      "remoteSha256": "d8f32605bce704174a47ef255cffb775b99f788f7bd69be4271747fe9d4d4a76",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 22034,
+      "remoteBytes": 22034,
+      "sha256": "3ade8f5873a04e9e91b2e6f2dffd5b23c2984ef692e63e058eb1a763a2338174",
+      "remoteSha256": "3ade8f5873a04e9e91b2e6f2dffd5b23c2984ef692e63e058eb1a763a2338174",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+      "status": 200,
+      "bytes": 21421,
+      "remoteBytes": 21421,
+      "sha256": "0d64eb91f722db5a4c257c802ba4837847e65072a120a1c0eec36d02d5b569b3",
+      "remoteSha256": "0d64eb91f722db5a4c257c802ba4837847e65072a120a1c0eec36d02d5b569b3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chanel-symboles-medal-mother-of-pearl-j13863.html",
+      "status": 200,
+      "bytes": 22029,
+      "remoteBytes": 22029,
+      "sha256": "901826cb1a20164dec40330ecfd9193deeaf7d41fcf62b38727e42bfbf14cd3f",
+      "remoteSha256": "901826cb1a20164dec40330ecfd9193deeaf7d41fcf62b38727e42bfbf14cd3f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-baby-fat-silver-jr-10417229988154.html",
+      "status": 200,
+      "bytes": 23077,
+      "remoteBytes": 23077,
+      "sha256": "ef2f0bd39722c915404fbb5108849ec9ee2602426f8d5b82f43dac2e1d330333",
+      "remoteSha256": "ef2f0bd39722c915404fbb5108849ec9ee2602426f8d5b82f43dac2e1d330333",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167.html",
+      "status": 200,
+      "bytes": 21942,
+      "remoteBytes": 21942,
+      "sha256": "d038153bf26d99fc887433dccf7d48942ac240c011ddb24313a147cf36bda6f8",
+      "remoteSha256": "d038153bf26d99fc887433dccf7d48942ac240c011ddb24313a147cf36bda6f8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-ch-forever-ring-us11-justin-reed-5263256526.html",
+      "status": 200,
+      "bytes": 21743,
+      "remoteBytes": 21743,
+      "sha256": "f12511737fe207a7a9fda0da27748af86b517d698b56e3a9a1ec3ef7081fd70c",
+      "remoteSha256": "f12511737fe207a7a9fda0da27748af86b517d698b56e3a9a1ec3ef7081fd70c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-dagger-silver-jr-15409514479930.html",
+      "status": 200,
+      "bytes": 21867,
+      "remoteBytes": 21867,
+      "sha256": "ef9de86dbf9ece3b0e51b4a7550503e39399782fd14b12c7eaa14c5e42821303",
+      "remoteSha256": "ef9de86dbf9ece3b0e51b4a7550503e39399782fd14b12c7eaa14c5e42821303",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-paper-chain-bracelet-7in-justin-reed-64684684.html",
+      "status": 200,
+      "bytes": 21841,
+      "remoteBytes": 21841,
+      "sha256": "0943baef9441e0515ba24baf09f77d00d0274186ab625114da3035de0d2633a0",
+      "remoteSha256": "0943baef9441e0515ba24baf09f77d00d0274186ab625114da3035de0d2633a0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522.html",
+      "status": 200,
+      "bytes": 23476,
+      "remoteBytes": 23476,
+      "sha256": "6c4e80f175b22f6e9206fdcbac9d4d4a0b81007bec44ce3703634c065da93a3d",
+      "remoteSha256": "6c4e80f175b22f6e9206fdcbac9d4d4a0b81007bec44ce3703634c065da93a3d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/classic-box.html",
+      "status": 200,
+      "bytes": 14752,
+      "remoteBytes": 14752,
+      "sha256": "6fb82e38c16108de347fe8f77245a1b92e81bf8491948779f4c2186086d2717a",
+      "remoteSha256": "6fb82e38c16108de347fe8f77245a1b92e81bf8491948779f4c2186086d2717a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/classic-flap.html",
+      "status": 200,
+      "bytes": 14791,
+      "remoteBytes": 14791,
+      "sha256": "22518e8a071ab7623632f9f1fc042d4690ed7dd3d497338c3e37037d2d18fecd",
+      "remoteSha256": "22518e8a071ab7623632f9f1fc042d4690ed7dd3d497338c3e37037d2d18fecd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/coco-crush.html",
+      "status": 200,
+      "bytes": 15192,
+      "remoteBytes": 15192,
+      "sha256": "68bbaa6da0decc4d4faeb970d977720e5580327b73711b575f66dbc5f4666865",
+      "remoteSha256": "68bbaa6da0decc4d4faeb970d977720e5580327b73711b575f66dbc5f4666865",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/dior-jadore-edp-100ml-c099800246.html",
+      "status": 200,
+      "bytes": 21849,
+      "remoteBytes": 21849,
+      "sha256": "11a96713830d7f1fdc90a4b4908b274376722341c30aedd95e7711913e7f56ad",
+      "remoteSha256": "11a96713830d7f1fdc90a4b4908b274376722341c30aedd95e7711913e7f56ad",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/dior-oblique-mitzah-navy-us.html",
+      "status": 200,
+      "bytes": 17329,
+      "remoteBytes": 17329,
+      "sha256": "551def9ec624a0ab7af7ccd16ba16a2518f4c1b23a1000d7f8f712c5a96a5c29",
+      "remoteSha256": "551def9ec624a0ab7af7ccd16ba16a2518f4c1b23a1000d7f8f712c5a96a5c29",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/dior-small-lady-dior-black-us.html",
+      "status": 200,
+      "bytes": 24189,
+      "remoteBytes": 24189,
+      "sha256": "925c7cc8a1e610979fd792d2577fbf1227dd2e94c6a3dcfa6c4773903d3ba339",
+      "remoteSha256": "925c7cc8a1e610979fd792d2577fbf1227dd2e94c6a3dcfa6c4773903d3ba339",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/diptyque-tam-dao-edp-75ml-tamdaop75cv1.html",
+      "status": 200,
+      "bytes": 22986,
+      "remoteBytes": 22986,
+      "sha256": "6babda7b7143a8f3cb862f471eecca53d4270ea86f5accfb87c6207015b6b1d2",
+      "remoteSha256": "6babda7b7143a8f3cb862f471eecca53d4270ea86f5accfb87c6207015b6b1d2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/fendi-baguette-tobacco-ff-us.html",
+      "status": 200,
+      "bytes": 23878,
+      "remoteBytes": 23878,
+      "sha256": "d0e317abb96950ad218c8678f29c552db7f6356a942751cc7954182e5bc51aaf",
+      "remoteSha256": "d0e317abb96950ad218c8678f29c552db7f6356a942751cc7954182e5bc51aaf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/galleria.html",
+      "status": 200,
+      "bytes": 14729,
+      "remoteBytes": 14729,
+      "sha256": "1877febaa07366e34e1e875d47dc14025c1371acd52cabd032c3a5010207aff7",
+      "remoteSha256": "1877febaa07366e34e1e875d47dc14025c1371acd52cabd032c3a5010207aff7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/gucci-bloom-edp-100ml-488830.html",
+      "status": 200,
+      "bytes": 21773,
+      "remoteBytes": 21773,
+      "sha256": "bf3f3f7e818d74d239196bedcfb5081b13773e7807890fd2509e67ec47404bab",
+      "remoteSha256": "bf3f3f7e818d74d239196bedcfb5081b13773e7807890fd2509e67ec47404bab",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/gucci-flora-silk-carre-pink-us.html",
+      "status": 200,
+      "bytes": 18263,
+      "remoteBytes": 18263,
+      "sha256": "6f954fd131e369f85eb68e67f03618179c1d0818e94649e794099afe13efdf83",
+      "remoteSha256": "6f954fd131e369f85eb68e67f03618179c1d0818e94649e794099afe13efdf83",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/gucci-jackie-small-black-gg-us.html",
+      "status": 200,
+      "bytes": 24074,
+      "remoteBytes": 24074,
+      "sha256": "27f7f5bb4a1a010f2995d5ed1126475125b23eddec014cb16b1d5e2338892109",
+      "remoteSha256": "27f7f5bb4a1a010f2995d5ed1126475125b23eddec014cb16b1d5e2338892109",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-cape-cod-41-etoupe-w044350ww00.html",
+      "status": 200,
+      "bytes": 17771,
+      "remoteBytes": 17771,
+      "sha256": "210039bbd80412cbee81c52f311a4a4305068247578ef70b190c87f54bb92dc7",
+      "remoteSha256": "210039bbd80412cbee81c52f311a4a4305068247578ef70b190c87f54bb92dc7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-heure-h-medium-etoupe-w404223ww00.html",
+      "status": 200,
+      "bytes": 17704,
+      "remoteBytes": 17704,
+      "sha256": "dc1babcfaf615ef2dc2a65ab98fcaf411329e1d70fec7eeb3718185435fd00d2",
+      "remoteSha256": "dc1babcfaf615ef2dc2a65ab98fcaf411329e1d70fec7eeb3718185435fd00d2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-please-hold-line-90-blue-us.html",
+      "status": 200,
+      "bytes": 17552,
+      "remoteBytes": 17552,
+      "sha256": "1287409172c3d542eeef92632866472a867f1668218107259f87cc0484405fd9",
+      "remoteSha256": "1287409172c3d542eeef92632866472a867f1668218107259f87cc0484405fd9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hermes-terre-edt-338oz-v107188v0.html",
+      "status": 200,
+      "bytes": 21694,
+      "remoteBytes": 21694,
+      "sha256": "e2e660d094b4c1e91239766100d3ea2f1577ccfba2cd156ff4222ff658740683",
+      "remoteSha256": "e2e660d094b4c1e91239766100d3ea2f1577ccfba2cd156ff4222ff658740683",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/horsebit-loafer.html",
+      "status": 200,
+      "bytes": 15047,
+      "remoteBytes": 15047,
+      "sha256": "b8165af5d7fd241b233c5ab67f9cd34882737de9085b950a8dc9c352ada9884a",
+      "remoteSha256": "b8165af5d7fd241b233c5ab67f9cd34882737de9085b950a8dc9c352ada9884a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/hublot-tributo-white-gold-38-262-wx-6870-rx-mdm.html",
+      "status": 200,
+      "bytes": 18197,
+      "remoteBytes": 18197,
+      "sha256": "b7cd5c6b66d44b60492dbba6198965b9f44a17e8f30cf18192c20dfdb092b6a9",
+      "remoteSha256": "b7cd5c6b66d44b60492dbba6198965b9f44a17e8f30cf18192c20dfdb092b6a9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jackie.html",
+      "status": 200,
+      "bytes": 14701,
+      "remoteBytes": 14701,
+      "sha256": "6834a631e36445a9709478804f32356e85661dac282d47c6e50a4884b5dd0822",
+      "remoteSha256": "6834a631e36445a9709478804f32356e85661dac282d47c6e50a4884b5dd0822",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2022-cartier-love-classic-bracelet.html",
+      "status": 200,
+      "bytes": 18770,
+      "remoteBytes": 18770,
+      "sha256": "de9322ed56055b189e675ffe96e89ea628af71287315e2852a36a163d4c33fcf",
+      "remoteSha256": "de9322ed56055b189e675ffe96e89ea628af71287315e2852a36a163d4c33fcf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2022-david-yurman-classic-cable.html",
+      "status": 200,
+      "bytes": 18928,
+      "remoteBytes": 18928,
+      "sha256": "551e0ec4e213c5bed2337cb50c9a23ec8887531f497e4158441955ae550a38c0",
+      "remoteSha256": "551e0ec4e213c5bed2337cb50c9a23ec8887531f497e4158441955ae550a38c0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2022-fendace-hoop-earrings.html",
+      "status": 200,
+      "bytes": 19753,
+      "remoteBytes": 19753,
+      "sha256": "c9f8769e4abbb6a914415499fbf981c4174355653e83df5dfcd2d32bc7c7e75f",
+      "remoteSha256": "c9f8769e4abbb6a914415499fbf981c4174355653e83df5dfcd2d32bc7c7e75f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2022-tiffany-arsham-lock-ensemble.html",
+      "status": 200,
+      "bytes": 20218,
+      "remoteBytes": 20218,
+      "sha256": "ad318dc57280809c56e7ef78f3c0ce76b89a96b8635de93cfd9c3dd63c94cbc8",
+      "remoteSha256": "ad318dc57280809c56e7ef78f3c0ce76b89a96b8635de93cfd9c3dd63c94cbc8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2022-tiffany-hardwear-bracelet.html",
+      "status": 200,
+      "bytes": 18735,
+      "remoteBytes": 18735,
+      "sha256": "9ba48b02ed726d8cbb9c2c74acfa1fea5affaed5be8e296b2b136c5ca805987e",
+      "remoteSha256": "9ba48b02ed726d8cbb9c2c74acfa1fea5affaed5be8e296b2b136c5ca805987e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2022-vca-alhambra-mother-pearl-bracelet.html",
+      "status": 200,
+      "bytes": 19862,
+      "remoteBytes": 19862,
+      "sha256": "d52a1fc75427d910848dd5eabe285ad3a532bc6f673c1dc37325ceded6c9cdb1",
+      "remoteSha256": "d52a1fc75427d910848dd5eabe285ad3a532bc6f673c1dc37325ceded6c9cdb1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2023-cartier-juste-un-clou-small.html",
+      "status": 200,
+      "bytes": 18472,
+      "remoteBytes": 18472,
+      "sha256": "db700927936636c51b87315f46d071286ec6bd8342b64ee6037ff6c1726fab8c",
+      "remoteSha256": "db700927936636c51b87315f46d071286ec6bd8342b64ee6037ff6c1726fab8c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2023-cartier-love-small-ring.html",
+      "status": 200,
+      "bytes": 18537,
+      "remoteBytes": 18537,
+      "sha256": "3edec97f4a3e338f5074120f01289119a017fde75a18e366e5f5b972efb3c77a",
+      "remoteSha256": "3edec97f4a3e338f5074120f01289119a017fde75a18e366e5f5b972efb3c77a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2023-chanel-coco-crush-ring.html",
+      "status": 200,
+      "bytes": 18453,
+      "remoteBytes": 18453,
+      "sha256": "b3e97b78324dedb5c8ffd296558495cd93e1291f64385ec9f20e599b00c1b02b",
+      "remoteSha256": "b3e97b78324dedb5c8ffd296558495cd93e1291f64385ec9f20e599b00c1b02b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2023-lv-kusama-pumpkin-bracelet.html",
+      "status": 200,
+      "bytes": 19478,
+      "remoteBytes": 19478,
+      "sha256": "5d04a1a110a65ff7dbaf1c2f999581417939f0b5a28c82c6722e36f4b76cc73e",
+      "remoteSha256": "5d04a1a110a65ff7dbaf1c2f999581417939f0b5a28c82c6722e36f4b76cc73e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2023-tiffany-lock-rose-bangle.html",
+      "status": 200,
+      "bytes": 18608,
+      "remoteBytes": 18608,
+      "sha256": "4878e13d57a9f07b9e0bd7bb8a35960ee54d1f942a26246fb93915f7e46ed9ab",
+      "remoteSha256": "4878e13d57a9f07b9e0bd7bb8a35960ee54d1f942a26246fb93915f7e46ed9ab",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2023-tiffany-rose-lock-bangle.html",
+      "status": 200,
+      "bytes": 19484,
+      "remoteBytes": 19484,
+      "sha256": "60b124b524574fb32f4ee06e7b24ed239aa8e4d89336a262590c2c9d8a9bd97c",
+      "remoteSha256": "60b124b524574fb32f4ee06e7b24ed239aa8e4d89336a262590c2c9d8a9bd97c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2024-bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+      "status": 200,
+      "bytes": 18743,
+      "remoteBytes": 18743,
+      "sha256": "78fc9a2a7f0a3b7716b190f81baba0992136c929e85c1018804fa35204b53ff4",
+      "remoteSha256": "78fc9a2a7f0a3b7716b190f81baba0992136c929e85c1018804fa35204b53ff4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2024-cartier-trinity-classic-ring-size53-b4234253.html",
+      "status": 200,
+      "bytes": 18870,
+      "remoteBytes": 18870,
+      "sha256": "6e8e8e32ad297de048d9c97e0aa2af72976d30a560efcce63ae0226c10755e28",
+      "remoteSha256": "6e8e8e32ad297de048d9c97e0aa2af72976d30a560efcce63ae0226c10755e28",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2024-chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+      "status": 200,
+      "bytes": 18739,
+      "remoteBytes": 18739,
+      "sha256": "7e2fb3373e347258e66115dbf34a6dbaee3c8a3e8531773c9c7c540395561d73",
+      "remoteSha256": "7e2fb3373e347258e66115dbf34a6dbaee3c8a3e8531773c9c7c540395561d73",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2024-fendi-frgmt-pokemon-earrings-gold.html",
+      "status": 200,
+      "bytes": 19466,
+      "remoteBytes": 19466,
+      "sha256": "98438f0f686a49b9c427ec1eda2716d7e84a57b2a4caf9c5287faa7092d5fa4f",
+      "remoteSha256": "98438f0f686a49b9c427ec1eda2716d7e84a57b2a4caf9c5287faa7092d5fa4f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2024-fendi-frgmt-ring-gold.html",
+      "status": 200,
+      "bytes": 19018,
+      "remoteBytes": 19018,
+      "sha256": "688c5b16485fda2d640eeec976ea2b18af4e1f35a6a5b5e95ccd40ea76838443",
+      "remoteSha256": "688c5b16485fda2d640eeec976ea2b18af4e1f35a6a5b5e95ccd40ea76838443",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2024-tiffany-hardwear-small-link-medium-silver-60153085.html",
+      "status": 200,
+      "bytes": 19098,
+      "remoteBytes": 19098,
+      "sha256": "af08c3687d0673832ef7e593801129c7bdb1b076eee5b97bae2599fc221c2f7b",
+      "remoteSha256": "af08c3687d0673832ef7e593801129c7bdb1b076eee5b97bae2599fc221c2f7b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2025-cartier-love-small-yellow-gold-size17.html",
+      "status": 200,
+      "bytes": 19546,
+      "remoteBytes": 19546,
+      "sha256": "6dd687ec28424711a8ed7bfef18c69f33af9cbec0f67d22b12f810614dd2f95d",
+      "remoteSha256": "6dd687ec28424711a8ed7bfef18c69f33af9cbec0f67d22b12f810614dd2f95d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2025-david-yurman-classic-cable-blue-topaz-diamonds.html",
+      "status": 200,
+      "bytes": 19766,
+      "remoteBytes": 19766,
+      "sha256": "cd6cb18b1a977fdc3abc2f1140c4c6060672b3b6b17e106a09cb1250af6dbb17",
+      "remoteSha256": "cd6cb18b1a977fdc3abc2f1140c4c6060672b3b6b17e106a09cb1250af6dbb17",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2025-hermes-clic-clac-h-blanc-rose-gold.html",
+      "status": 200,
+      "bytes": 18965,
+      "remoteBytes": 18965,
+      "sha256": "824c8e727b4ef3160e02fc241b8f89068496cd76eb8296e6ca58201a792c3ed5",
+      "remoteSha256": "824c8e727b4ef3160e02fc241b8f89068496cd76eb8296e6ca58201a792c3ed5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2025-louis-vuitton-murakami-superflat-earrings.html",
+      "status": 200,
+      "bytes": 19896,
+      "remoteBytes": 19896,
+      "sha256": "1df072b2b396b93162aec1ff1e3135323a8d194c08ebee9b43ed439c620a95f0",
+      "remoteSha256": "1df072b2b396b93162aec1ff1e3135323a8d194c08ebee9b43ed439c620a95f0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2025-swarovski-ariana-grande-heart-bracelet.html",
+      "status": 200,
+      "bytes": 19950,
+      "remoteBytes": 19950,
+      "sha256": "ad14acdb0a2f8519e65931445750a1139f66e6b0ef2d0014dc10378490a094a8",
+      "remoteSha256": "ad14acdb0a2f8519e65931445750a1139f66e6b0ef2d0014dc10378490a094a8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2025-van-cleef-vintage-alhambra-five-motifs-mother-of-pearl.html",
+      "status": 200,
+      "bytes": 19930,
+      "remoteBytes": 19930,
+      "sha256": "91126ce4c16c4bed5334c16d5867284b83025a1f56ebd86b26ebbf1be6afc2d6",
+      "remoteSha256": "91126ce4c16c4bed5334c16d5867284b83025a1f56ebd86b26ebbf1be6afc2d6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2026-boucheron-quatre-classique-xs.html",
+      "status": 200,
+      "bytes": 19411,
+      "remoteBytes": 19411,
+      "sha256": "acdf3dc5eff51c6594bc79098ec288941e64dc52ea057c0ac507cc1b1d405801",
+      "remoteSha256": "acdf3dc5eff51c6594bc79098ec288941e64dc52ea057c0ac507cc1b1d405801",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2026-pomellato-together-triple-band.html",
+      "status": 200,
+      "bytes": 19358,
+      "remoteBytes": 19358,
+      "sha256": "b1a7e3af0610f9a5bd14faee5541df68774bbb5e9a293944569d7b066d53870e",
+      "remoteSha256": "b1a7e3af0610f9a5bd14faee5541df68774bbb5e9a293944569d7b066d53870e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2026-swarovski-ariana-dragonfly-bangle.html",
+      "status": 200,
+      "bytes": 20543,
+      "remoteBytes": 20543,
+      "sha256": "9f222a427d82bef183bd061270af5486cc8f1ea78c3636a89193133a53ef8c73",
+      "remoteSha256": "9f222a427d82bef183bd061270af5486cc8f1ea78c3636a89193133a53ef8c73",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2026-swarovski-ariana-dragonfly-earrings.html",
+      "status": 200,
+      "bytes": 20672,
+      "remoteBytes": 20672,
+      "sha256": "33cafb5107628c06436e373fa2445f8c36d128ea3570a35731218e6ce5970339",
+      "remoteSha256": "33cafb5107628c06436e373fa2445f8c36d128ea3570a35731218e6ce5970339",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2026-tiffany-hardwear-medium-earrings-yellow-gold.html",
+      "status": 200,
+      "bytes": 19632,
+      "remoteBytes": 19632,
+      "sha256": "f9ce4c78ce7e2f23ebe9a8eb07a50b95fa62abbe2589ba1ba239077e8900d477",
+      "remoteSha256": "f9ce4c78ce7e2f23ebe9a8eb07a50b95fa62abbe2589ba1ba239077e8900d477",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jewelry-2026-tiffany-hardwear-micro-yellow-gold.html",
+      "status": 200,
+      "bytes": 19592,
+      "remoteBytes": 19592,
+      "sha256": "07b85b225a3b4295d5be8509ce48f0be447df5460b4ca257568a8390c19c07be",
+      "remoteSha256": "07b85b225a3b4295d5be8509ce48f0be447df5460b4ca257568a8390c19c07be",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jo-malone-wood-sage-sea-salt-cologne-100ml-l41501.html",
+      "status": 200,
+      "bytes": 22018,
+      "remoteBytes": 22018,
+      "sha256": "1b0039de76f0cca059864ba3d577bce639f217d6d1c1a3047c42d6a722ec8489",
+      "remoteSha256": "1b0039de76f0cca059864ba3d577bce639f217d6d1c1a3047c42d6a722ec8489",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/jodie.html",
+      "status": 200,
+      "bytes": 14401,
+      "remoteBytes": 14401,
+      "sha256": "6a620c85bc7a6e1ad1c2b323de0d8dd1f21a65a56713703749f3a145231c5bb4",
+      "remoteSha256": "6a620c85bc7a6e1ad1c2b323de0d8dd1f21a65a56713703749f3a145231c5bb4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/juste-un-clou.html",
+      "status": 200,
+      "bytes": 15243,
+      "remoteBytes": 15243,
+      "sha256": "2c5b5f27759d0dc95059f2a7b65e56d0d670ffe93dddc8c3f3b8b4d3d06d4713",
+      "remoteSha256": "2c5b5f27759d0dc95059f2a7b65e56d0d670ffe93dddc8c3f3b8b4d3d06d4713",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/kelly.html",
+      "status": 200,
+      "bytes": 14486,
+      "remoteBytes": 14486,
+      "sha256": "71fb0e03a3195098ab78191e0d89d7fff9ebc4b3034bc1cc21282b813c4c94ff",
+      "remoteSha256": "71fb0e03a3195098ab78191e0d89d7fff9ebc4b3034bc1cc21282b813c4c94ff",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/lady-dior.html",
+      "status": 200,
+      "bytes": 14601,
+      "remoteBytes": 14601,
+      "sha256": "6f70ad36db20e005d11a65cdc0c6a74c8c13d2ac5a4fc58ff240ec7e59d43b88",
+      "remoteSha256": "6f70ad36db20e005d11a65cdc0c6a74c8c13d2ac5a4fc58ff240ec7e59d43b88",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/le-labo-santal-33-edp-100ml-100ps33100.html",
+      "status": 200,
+      "bytes": 22939,
+      "remoteBytes": 22939,
+      "sha256": "adb5a22559d52a08f4ae9d0bcadc38bd970acaf01cd570f66a6aae96b50c78ac",
+      "remoteSha256": "adb5a22559d52a08f4ae9d0bcadc38bd970acaf01cd570f66a6aae96b50c78ac",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/loewe-amazona180-large-black-a039asrx02.html",
+      "status": 200,
+      "bytes": 23748,
+      "remoteBytes": 23748,
+      "sha256": "3e5ea3c52fd740b65b32fb441d5bd598e73ee549e5690b21e0750e506db9625c",
+      "remoteSha256": "3e5ea3c52fd740b65b32fb441d5bd598e73ee549e5690b21e0750e506db9625c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/louis-vuitton-speedy20-green-m27530.html",
+      "status": 200,
+      "bytes": 24094,
+      "remoteBytes": 24094,
+      "sha256": "a39613b37ffb9682cccb297b812029117b2638c21354897608c5e903bf51b4c4",
+      "remoteSha256": "a39613b37ffb9682cccb297b812029117b2638c21354897608c5e903bf51b4c4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/love.html",
+      "status": 200,
+      "bytes": 15092,
+      "remoteBytes": 15092,
+      "sha256": "43751917c732bbbe9d44053de1f2c18281a268918d717e489e5f8be3a2ac205b",
+      "remoteSha256": "43751917c732bbbe9d44053de1f2c18281a268918d717e489e5f8be3a2ac205b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/mfk-baccarat-rouge-540-edp-70ml-ra12232.html",
+      "status": 200,
+      "bytes": 22546,
+      "remoteBytes": 22546,
+      "sha256": "bb137f8c6484b64b654a252c056c2502c41ef3e2c3ef6785026c390356d53783",
+      "remoteSha256": "bb137f8c6484b64b654a252c056c2502c41ef3e2c3ef6785026c390356d53783",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/miu-miu-wander-black-5bc125-an88.html",
+      "status": 200,
+      "bytes": 23751,
+      "remoteBytes": 23751,
+      "sha256": "7aa4e4f489f7d881f223d74d233c29fefda839b6d90827c3670489538f43e041",
+      "remoteSha256": "7aa4e4f489f7d881f223d74d233c29fefda839b6d90827c3670489538f43e041",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/moynat-hotel-hobo-brown-ci3625-0760.html",
+      "status": 200,
+      "bytes": 24300,
+      "remoteBytes": 24300,
+      "sha256": "a828964007dc7a0f8fb42c75e3bc88911cc00a08e8736544e6b918ded4d7f5b1",
+      "remoteSha256": "a828964007dc7a0f8fb42c75e3bc88911cc00a08e8736544e6b918ded4d7f5b1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/moynat-hotel-silk-scarf-70-multicolor-us.html",
+      "status": 200,
+      "bytes": 17726,
+      "remoteBytes": 17726,
+      "sha256": "4290fd156dcc2dec8f700836786644e42ce8cb6b80229430421a91d15dcd0558",
+      "remoteSha256": "4290fd156dcc2dec8f700836786644e42ce8cb6b80229430421a91d15dcd0558",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2022-adidas-gucci-gourmette.html",
+      "status": 200,
+      "bytes": 19713,
+      "remoteBytes": 19713,
+      "sha256": "21d8f696d55fc7d1f47d4de5d4099c31df7a537f8071fe3e8162051ac1f6ddd0",
+      "remoteSha256": "21d8f696d55fc7d1f47d4de5d4099c31df7a537f8071fe3e8162051ac1f6ddd0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2022-cartier-love-pendant.html",
+      "status": 200,
+      "bytes": 17999,
+      "remoteBytes": 17999,
+      "sha256": "f8c4fdf0993fa1edbc05f45ab8851cf96ee5fba985e70991502cd4487b979a7c",
+      "remoteSha256": "f8c4fdf0993fa1edbc05f45ab8851cf96ee5fba985e70991502cd4487b979a7c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2022-david-yurman-cable-linked.html",
+      "status": 200,
+      "bytes": 18662,
+      "remoteBytes": 18662,
+      "sha256": "d5f4356986285a6661d2759aeeb5f1d44cc78680bd4d76f2dfa3894a06eefdbe",
+      "remoteSha256": "d5f4356986285a6661d2759aeeb5f1d44cc78680bd4d76f2dfa3894a06eefdbe",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2022-fendace-chain-necklace.html",
+      "status": 200,
+      "bytes": 19691,
+      "remoteBytes": 19691,
+      "sha256": "2c087e0f3d24ed5ab424c6e73a3b92bb0088f8c3ef291ba3cd7c30474ec83462",
+      "remoteSha256": "2c087e0f3d24ed5ab424c6e73a3b92bb0088f8c3ef291ba3cd7c30474ec83462",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2022-tiffany-hardwear-necklace.html",
+      "status": 200,
+      "bytes": 18689,
+      "remoteBytes": 18689,
+      "sha256": "e1703c2acd9f60f42bfc34b68dd2ed566e9ff21b61c1f9998fd566c4f20ad2de",
+      "remoteSha256": "e1703c2acd9f60f42bfc34b68dd2ed566e9ff21b61c1f9998fd566c4f20ad2de",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2022-vca-alhambra-mother-pearl.html",
+      "status": 200,
+      "bytes": 18982,
+      "remoteBytes": 18982,
+      "sha256": "b6fb0bad6a73f3d59b7993c93261d4e4e6719278f7da19beee43b61c4cf6ca83",
+      "remoteSha256": "b6fb0bad6a73f3d59b7993c93261d4e4e6719278f7da19beee43b61c4cf6ca83",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2023-chanel-coco-crush-pendant.html",
+      "status": 200,
+      "bytes": 18520,
+      "remoteBytes": 18520,
+      "sha256": "16e4d2487be2332b52eeaa4477f1d77e01d7c8b905d1386ea8e8d4c623b135b3",
+      "remoteSha256": "16e4d2487be2332b52eeaa4477f1d77e01d7c8b905d1386ea8e8d4c623b135b3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2023-tiffany-arsham-pokemon-pikachu.html",
+      "status": 200,
+      "bytes": 20538,
+      "remoteBytes": 20538,
+      "sha256": "41e1616ee74e57748b91f3f38e739dc043775b48b20b2753ddf2a36c2d7e7650",
+      "remoteSha256": "41e1616ee74e57748b91f3f38e739dc043775b48b20b2753ddf2a36c2d7e7650",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2023-tiffany-lock-rose-diamond.html",
+      "status": 200,
+      "bytes": 19125,
+      "remoteBytes": 19125,
+      "sha256": "6a7c19faebb21cd6cf17f4bead16d4ba8101abf19d8d76072b1bee58b7486072",
+      "remoteSha256": "6a7c19faebb21cd6cf17f4bead16d4ba8101abf19d8d76072b1bee58b7486072",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2023-tiffany-rose-lock-pendant.html",
+      "status": 200,
+      "bytes": 19640,
+      "remoteBytes": 19640,
+      "sha256": "e70d0bbfb87150d230721e45df5ba408b38be8a153e04397b5f701e87e8f458f",
+      "remoteSha256": "e70d0bbfb87150d230721e45df5ba408b38be8a153e04397b5f701e87e8f458f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2023-tiffany-t-smile.html",
+      "status": 200,
+      "bytes": 18588,
+      "remoteBytes": 18588,
+      "sha256": "0c6d1c702099863ee8a49eb0f4216acff37b65ea19fad9b0326c39b4319610d8",
+      "remoteSha256": "0c6d1c702099863ee8a49eb0f4216acff37b65ea19fad9b0326c39b4319610d8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2023-vca-alhambra-onyx.html",
+      "status": 200,
+      "bytes": 19031,
+      "remoteBytes": 19031,
+      "sha256": "bde0a04c1569eb628cf85a9566a0b53abbb63a8a501aaa59e79171bcbcae64ef",
+      "remoteSha256": "bde0a04c1569eb628cf85a9566a0b53abbb63a8a501aaa59e79171bcbcae64ef",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2024-bulgari-bzero1-necklace-white-gold-352815.html",
+      "status": 200,
+      "bytes": 18399,
+      "remoteBytes": 18399,
+      "sha256": "2cd9ec139bbeabaace4b20c671420409aa99f67ba5cb442dc5f102cfe00f4924",
+      "remoteSha256": "2cd9ec139bbeabaace4b20c671420409aa99f67ba5cb442dc5f102cfe00f4924",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2024-chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 18854,
+      "remoteBytes": 18854,
+      "sha256": "9867413b483e20b001a7d14ee1e2a38e5645b66f99123a3d4c9c5debbf2a860a",
+      "remoteSha256": "9867413b483e20b001a7d14ee1e2a38e5645b66f99123a3d4c9c5debbf2a860a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2024-fendi-frgmt-pokemon-pokeball-necklace.html",
+      "status": 200,
+      "bytes": 19396,
+      "remoteBytes": 19396,
+      "sha256": "1a45b6064ca9713b593a3f1a8cbc03690a0565907f722d0e1ab87fe5c79f6d63",
+      "remoteSha256": "1a45b6064ca9713b593a3f1a8cbc03690a0565907f722d0e1ab87fe5c79f6d63",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2024-tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 18888,
+      "remoteBytes": 18888,
+      "sha256": "22edfdcabf3f25864d65be6db68e4b3f8fa0b7c8b9f97af1c095d0e123fefed9",
+      "remoteSha256": "22edfdcabf3f25864d65be6db68e4b3f8fa0b7c8b9f97af1c095d0e123fefed9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2024-van-cleef-holiday-guilloche-rose-white-gold.html",
+      "status": 200,
+      "bytes": 20218,
+      "remoteBytes": 20218,
+      "sha256": "7869e6576dfea7a000c37e537bb79cbcafa77af69acbbcc6769f06789f5c3fd4",
+      "remoteSha256": "7869e6576dfea7a000c37e537bb79cbcafa77af69acbbcc6769f06789f5c3fd4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2024-van-cleef-vintage-alhambra-mother-of-pearl.html",
+      "status": 200,
+      "bytes": 19982,
+      "remoteBytes": 19982,
+      "sha256": "77becc872a5aa9d64719ed5970eb2faac00a6fd54832a7289a120f6107f6d605",
+      "remoteSha256": "77becc872a5aa9d64719ed5970eb2faac00a6fd54832a7289a120f6107f6d605",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2025-bulgari-divas-dream-mother-of-pearl-diamonds.html",
+      "status": 200,
+      "bytes": 19109,
+      "remoteBytes": 19109,
+      "sha256": "53250d716d10d1d5c225f553d4c71e7f8bc2dd7a8ef49829e36a43bad7a47bee",
+      "remoteSha256": "53250d716d10d1d5c225f553d4c71e7f8bc2dd7a8ef49829e36a43bad7a47bee",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2025-chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 18908,
+      "remoteBytes": 18908,
+      "sha256": "0ea1bed48829975e7e815db1d1de2810e48ee945c830adb5631fed25351b5b76",
+      "remoteSha256": "0ea1bed48829975e7e815db1d1de2810e48ee945c830adb5631fed25351b5b76",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2025-gucci-trademark-heart-silver.html",
+      "status": 200,
+      "bytes": 18975,
+      "remoteBytes": 18975,
+      "sha256": "d740cd2036eaa7443375de10234ead2962baf3a2e69e3e154e1115733af1854d",
+      "remoteSha256": "d740cd2036eaa7443375de10234ead2962baf3a2e69e3e154e1115733af1854d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2025-louis-vuitton-murakami-superflat-necklace.html",
+      "status": 200,
+      "bytes": 19890,
+      "remoteBytes": 19890,
+      "sha256": "ff359d343a46849df11f0955f58e421347e6bf66667bee978aa29860a504c439",
+      "remoteSha256": "ff359d343a46849df11f0955f58e421347e6bf66667bee978aa29860a504c439",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2025-swarovski-ariana-grande-heart-necklace.html",
+      "status": 200,
+      "bytes": 19752,
+      "remoteBytes": 19752,
+      "sha256": "ef15277e2bcdacd5373331a1f57907f293ca7ad9e3b61056a5ef00d9f5a41402",
+      "remoteSha256": "ef15277e2bcdacd5373331a1f57907f293ca7ad9e3b61056a5ef00d9f5a41402",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2025-tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 18978,
+      "remoteBytes": 18978,
+      "sha256": "e8863cc4cb37c9293e243721ea808a8f6843bdd4f35a394bb0b2dbb3e8b63814",
+      "remoteSha256": "e8863cc4cb37c9293e243721ea808a8f6843bdd4f35a394bb0b2dbb3e8b63814",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2026-bulgari-serpenti-viper-yellow-gold.html",
+      "status": 200,
+      "bytes": 19069,
+      "remoteBytes": 19069,
+      "sha256": "4cc7d9906cd44665a5124e3f5da466aaee6d54e2c1f92939b9abcfeec3c428bf",
+      "remoteSha256": "4cc7d9906cd44665a5124e3f5da466aaee6d54e2c1f92939b9abcfeec3c428bf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2026-fred-force10-rise-yellow-gold.html",
+      "status": 200,
+      "bytes": 19962,
+      "remoteBytes": 19962,
+      "sha256": "15cc8e1cca399ae0bae4e9c400682c83d5c46a77af5940c2fa6cbbd81300776e",
+      "remoteSha256": "15cc8e1cca399ae0bae4e9c400682c83d5c46a77af5940c2fa6cbbd81300776e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2026-swarovski-ariana-dragonfly-pendant.html",
+      "status": 200,
+      "bytes": 20567,
+      "remoteBytes": 20567,
+      "sha256": "9dd7aab50f018069462baff6c2bebe06b397502626629c6e84fac51999cc93bc",
+      "remoteSha256": "9dd7aab50f018069462baff6c2bebe06b397502626629c6e84fac51999cc93bc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2026-swarovski-ariana-dragonfly-y.html",
+      "status": 200,
+      "bytes": 20851,
+      "remoteBytes": 20851,
+      "sha256": "690bf5570d8ecd373a2ae5135f744abe383cedbf34deef93056aadc121bd2e7a",
+      "remoteSha256": "690bf5570d8ecd373a2ae5135f744abe383cedbf34deef93056aadc121bd2e7a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2026-tiffany-hardwear-double-link-yellow-gold.html",
+      "status": 200,
+      "bytes": 19970,
+      "remoteBytes": 19970,
+      "sha256": "b1811588bca3c3d6cc4894aaa77e7f8964a1f2c9ed36706a37f45318b1c1d930",
+      "remoteSha256": "b1811588bca3c3d6cc4894aaa77e7f8964a1f2c9ed36706a37f45318b1c1d930",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/necklace-2026-tiffany-hardwear-medium-yellow-gold.html",
+      "status": 200,
+      "bytes": 19808,
+      "remoteBytes": 19808,
+      "sha256": "237f2ea7171da553a7512b9917d1bfecbaf1b0ecefdebe284db6c59d6707a551",
+      "remoteSha256": "237f2ea7171da553a7512b9917d1bfecbaf1b0ecefdebe284db6c59d6707a551",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/no5.html",
+      "status": 200,
+      "bytes": 13674,
+      "remoteBytes": 13674,
+      "sha256": "e31d8ef461e0254f4c8d8eb40433abd4f624dc1c44dcaf55ece4e07280e69308",
+      "remoteSha256": "e31d8ef461e0254f4c8d8eb40433abd4f624dc1c44dcaf55ece4e07280e69308",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/prada-galleria-small-black-leather-us.html",
+      "status": 200,
+      "bytes": 23931,
+      "remoteBytes": 23931,
+      "sha256": "761dc6b1ea96924e8cab220032a552dbaf521ba2fe2fdf81106d97d48744fd52",
+      "remoteSha256": "761dc6b1ea96924e8cab220032a552dbaf521ba2fe2fdf81106d97d48744fd52",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/prada-paradoxe-edp-90ml-1a1351.html",
+      "status": 200,
+      "bytes": 22000,
+      "remoteBytes": 22000,
+      "sha256": "eef172fcedb940246d5c7f128730ad8f56973b55cc78ca55ef6fd91db550f294",
+      "remoteSha256": "eef172fcedb940246d5c7f128730ad8f56973b55cc78ca55ef6fd91db550f294",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/prada-triangle-silk-scarf-55-alabaster-us.html",
+      "status": 200,
+      "bytes": 17674,
+      "remoteBytes": 17674,
+      "sha256": "79926d191bbaaf1339b3e5872ae4aafe345ad669ccf371f693582e0d386cd6c2",
+      "remoteSha256": "79926d191bbaaf1339b3e5872ae4aafe345ad669ccf371f693582e0d386cd6c2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/serpenti.html",
+      "status": 200,
+      "bytes": 15145,
+      "remoteBytes": 15145,
+      "sha256": "968bd9acdf13565d6b6282b3348171c9d317688baa0a7953933474f943c11683",
+      "remoteSha256": "968bd9acdf13565d6b6282b3348171c9d317688baa0a7953933474f943c11683",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/speedmaster.html",
+      "status": 200,
+      "bytes": 13783,
+      "remoteBytes": 13783,
+      "sha256": "d98cc13434ddfdb0a3feb6720c3b7e82af3b2d4f09db4e2423a82726bd50eb90",
+      "remoteSha256": "d98cc13434ddfdb0a3feb6720c3b7e82af3b2d4f09db4e2423a82726bd50eb90",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/speedy.html",
+      "status": 200,
+      "bytes": 14901,
+      "remoteBytes": 14901,
+      "sha256": "27caf5cc5245f533e464eeb944bb57bf52d68ce3704a918dba6756c0b6e6fc42",
+      "remoteSha256": "27caf5cc5245f533e464eeb944bb57bf52d68ce3704a918dba6756c0b6e6fc42",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/submariner.html",
+      "status": 200,
+      "bytes": 13750,
+      "remoteBytes": 13750,
+      "sha256": "038a98fd0ef5202d37a3d58e79d37e54dceb255f262612f79f10dd81743a1cd4",
+      "remoteSha256": "038a98fd0ef5202d37a3d58e79d37e54dceb255f262612f79f10dd81743a1cd4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tank.html",
+      "status": 200,
+      "bytes": 14659,
+      "remoteBytes": 14659,
+      "sha256": "0ec4a1ee6da41d819835124306bc7355b286a98059f7d287a0c4ae31669a1669",
+      "remoteSha256": "0ec4a1ee6da41d819835124306bc7355b286a98059f7d287a0c4ae31669a1669",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/the-row-soft-margaux15-black-w1255l133blpl.html",
+      "status": 200,
+      "bytes": 23861,
+      "remoteBytes": 23861,
+      "sha256": "19b6fc683ff9d4dc099602db6b40742ef15a191f5fa66b7974e7fb54c9dcfb6e",
+      "remoteSha256": "19b6fc683ff9d4dc099602db6b40742ef15a191f5fa66b7974e7fb54c9dcfb6e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-hardwear-small-link-medium-silver-60153085.html",
+      "status": 200,
+      "bytes": 21329,
+      "remoteBytes": 21329,
+      "sha256": "5523a6f515736e35625279b7f53484e523b3afb9eb77462e942da93ca7cc5d08",
+      "remoteSha256": "5523a6f515736e35625279b7f53484e523b3afb9eb77462e942da93ca7cc5d08",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-keys.html",
+      "status": 200,
+      "bytes": 15207,
+      "remoteBytes": 15207,
+      "sha256": "a015b99a387868d14a14ac4ebfe6080b748cfca7c70d7e1eec3e5c574fa82266",
+      "remoteSha256": "a015b99a387868d14a14ac4ebfe6080b748cfca7c70d7e1eec3e5c574fa82266",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-return-mini-heart-tag-sterling-silver-1154188192.html",
+      "status": 200,
+      "bytes": 22360,
+      "remoteBytes": 22360,
+      "sha256": "17b90d969392f44462231836a6abdd17d24019c1b1b7fd3020fe4f2c1f3c3268",
+      "remoteSha256": "17b90d969392f44462231836a6abdd17d24019c1b1b7fd3020fe4f2c1f3c3268",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 21684,
+      "remoteBytes": 21684,
+      "sha256": "24e86fe2dcde05e1c1a71311846837b9a1dd610cf434ad40df7e9fffbbe14a0d",
+      "remoteSha256": "24e86fe2dcde05e1c1a71311846837b9a1dd610cf434ad40df7e9fffbbe14a0d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/tiffany-t.html",
+      "status": 200,
+      "bytes": 15384,
+      "remoteBytes": 15384,
+      "sha256": "7ec743438d58b00b9fce4c183cd83d931671aec4adac43580f5c082a39ba8b7f",
+      "remoteSha256": "7ec743438d58b00b9fce4c183cd83d931671aec4adac43580f5c082a39ba8b7f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/trinity.html",
+      "status": 200,
+      "bytes": 15092,
+      "remoteBytes": 15092,
+      "sha256": "6d0dcb617d5459d6dfddc55ee379fc13bedacd9907774d4baa75b691615b9dd9",
+      "remoteSha256": "6d0dcb617d5459d6dfddc55ee379fc13bedacd9907774d4baa75b691615b9dd9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "item/triomphe-sunglasses.html",
+      "status": 200,
+      "bytes": 14327,
+      "remoteBytes": 14327,
+      "sha256": "b1a7027030c5c76ff8f4d2d7f0abeec530cb80bd6f3d87196c2f24d030db66a3",
+      "remoteSha256": "b1a7027030c5c76ff8f4d2d7f0abeec530cb80bd6f3d87196c2f24d030db66a3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "jewelry-by-year.html",
+      "status": 200,
+      "bytes": 49990,
+      "remoteBytes": 49990,
+      "sha256": "ca07a490c858a6dd3c2979cc19566ce800e90471c342855332c3ab3bbbb7189b",
+      "remoteSha256": "ca07a490c858a6dd3c2979cc19566ce800e90471c342855332c3ab3bbbb7189b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "jewelry.html",
+      "status": 200,
+      "bytes": 13862,
+      "remoteBytes": 13862,
+      "sha256": "e24a38ad65e89971f07f45465bd91af4387772d7c4d0a3d25d643c504bf30b6c",
+      "remoteSha256": "e24a38ad65e89971f07f45465bd91af4387772d7c4d0a3d25d643c504bf30b6c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-01.html",
+      "status": 200,
+      "bytes": 16767,
+      "remoteBytes": 16767,
+      "sha256": "e38085e5593365bf553257c4324ccd41ac5cc67a44c297894eaf44b98d01ca40",
+      "remoteSha256": "e38085e5593365bf553257c4324ccd41ac5cc67a44c297894eaf44b98d01ca40",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-02.html",
+      "status": 200,
+      "bytes": 16350,
+      "remoteBytes": 16350,
+      "sha256": "73d634994ec4b95a376a2979f1a61c0fc9c90edebeadcde98357c220663d6e83",
+      "remoteSha256": "73d634994ec4b95a376a2979f1a61c0fc9c90edebeadcde98357c220663d6e83",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-03.html",
+      "status": 200,
+      "bytes": 17291,
+      "remoteBytes": 17291,
+      "sha256": "3021ff842c6d936048d96d63d0b4d7f1e71c83e299caabbbec708a9c526c8d7c",
+      "remoteSha256": "3021ff842c6d936048d96d63d0b4d7f1e71c83e299caabbbec708a9c526c8d7c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-04.html",
+      "status": 200,
+      "bytes": 17087,
+      "remoteBytes": 17087,
+      "sha256": "2e37a4fda750760c1f0a269e745acb01763d9933e8e326ac395cd570b86d5921",
+      "remoteSha256": "2e37a4fda750760c1f0a269e745acb01763d9933e8e326ac395cd570b86d5921",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-05.html",
+      "status": 200,
+      "bytes": 17132,
+      "remoteBytes": 17132,
+      "sha256": "ddccecbbe3f7fe5a3959705adabecd13a156ff601f906e37296fa3e73a0a2ba5",
+      "remoteSha256": "ddccecbbe3f7fe5a3959705adabecd13a156ff601f906e37296fa3e73a0a2ba5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-06.html",
+      "status": 200,
+      "bytes": 16704,
+      "remoteBytes": 16704,
+      "sha256": "3593022574c95c333b0d7f2fe8f27a951f464deafca769afe4cf582f393eda0b",
+      "remoteSha256": "3593022574c95c333b0d7f2fe8f27a951f464deafca769afe4cf582f393eda0b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-07.html",
+      "status": 200,
+      "bytes": 16994,
+      "remoteBytes": 16994,
+      "sha256": "49361aa7dfccdf4a99b6fe59df33a246c5b5cfdfa14c39773192a31ebc0a29a3",
+      "remoteSha256": "49361aa7dfccdf4a99b6fe59df33a246c5b5cfdfa14c39773192a31ebc0a29a3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-08.html",
+      "status": 200,
+      "bytes": 16764,
+      "remoteBytes": 16764,
+      "sha256": "25e2af827408e7d721c715d2c9068d7fb88992daf5e15e1caebb0ac995f4120a",
+      "remoteSha256": "25e2af827408e7d721c715d2c9068d7fb88992daf5e15e1caebb0ac995f4120a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-09.html",
+      "status": 200,
+      "bytes": 16802,
+      "remoteBytes": 16802,
+      "sha256": "66dfe2c647977f2fa7b815554fcc12047c94a2bc8bb98fe597917efb09293348",
+      "remoteSha256": "66dfe2c647977f2fa7b815554fcc12047c94a2bc8bb98fe597917efb09293348",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-10.html",
+      "status": 200,
+      "bytes": 17247,
+      "remoteBytes": 17247,
+      "sha256": "dc3522017cfb19a5d9e823462c0a76edb08452884f5314a2536002726ec0907a",
+      "remoteSha256": "dc3522017cfb19a5d9e823462c0a76edb08452884f5314a2536002726ec0907a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-11.html",
+      "status": 200,
+      "bytes": 16824,
+      "remoteBytes": 16824,
+      "sha256": "7262bced78eceead10873b402c4b951351640b810aa8b0fbf3f7151ce0dacad0",
+      "remoteSha256": "7262bced78eceead10873b402c4b951351640b810aa8b0fbf3f7151ce0dacad0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "mag/mag-12.html",
+      "status": 200,
+      "bytes": 16761,
+      "remoteBytes": 16761,
+      "sha256": "52eba6462e5d4d48c36f9d3d0ea6b5d7d7b186809ba3ee7754629a7c9195fd4e",
+      "remoteSha256": "52eba6462e5d4d48c36f9d3d0ea6b5d7d7b186809ba3ee7754629a7c9195fd4e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "necklaces-by-year.html",
+      "status": 200,
+      "bytes": 51177,
+      "remoteBytes": 51177,
+      "sha256": "f454109f863fd79563c4dca22090103cc98054f4425c26828b2d506761700524",
+      "remoteSha256": "f454109f863fd79563c4dca22090103cc98054f4425c26828b2d506761700524",
+      "exactByteMatch": true
+    },
+    {
+      "path": "perfumery.html",
+      "status": 200,
+      "bytes": 69520,
+      "remoteBytes": 69520,
+      "sha256": "597cfce79d1540cde84e4f20367a8c71996164f6b0da93d66edd709cbec2c035",
+      "remoteSha256": "597cfce79d1540cde84e4f20367a8c71996164f6b0da93d66edd709cbec2c035",
+      "exactByteMatch": true
+    },
+    {
+      "path": "search.html",
+      "status": 200,
+      "bytes": 9414,
+      "remoteBytes": 9414,
+      "sha256": "db9cfa7320e4d8fec5020a01fd8c8133aac8cecc341a9bca0ca61ad3932e914b",
+      "remoteSha256": "db9cfa7320e4d8fec5020a01fd8c8133aac8cecc341a9bca0ca61ad3932e914b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "sitemap.xml",
+      "status": 200,
+      "bytes": 48223,
+      "remoteBytes": 48223,
+      "sha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "remoteSha256": "cffa9182165d5571152bab6c48ea503182d31bc4bdd8154fa720cea5019c0a3e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "style/heiress.html",
+      "status": 200,
+      "bytes": 32478,
+      "remoteBytes": 32478,
+      "sha256": "9cf2ac478275a10b16138c4cd4803c11f7e1a684654684071470b0c2e5798056",
+      "remoteSha256": "9cf2ac478275a10b16138c4cd4803c11f7e1a684654684071470b0c2e5798056",
+      "exactByteMatch": true
+    },
+    {
+      "path": "style/mob-wife.html",
+      "status": 200,
+      "bytes": 33034,
+      "remoteBytes": 33034,
+      "sha256": "fc9c8a2c17b02da08a38628cde970438a5c85bca28a050508ec2734ac9089323",
+      "remoteSha256": "fc9c8a2c17b02da08a38628cde970438a5c85bca28a050508ec2734ac9089323",
+      "exactByteMatch": true
+    },
+    {
+      "path": "style/napoleon-core.html",
+      "status": 200,
+      "bytes": 33520,
+      "remoteBytes": 33520,
+      "sha256": "74e3a851ce49fb584dbfe654764c749f99f0a46c58e268ba7b9eadd095d59db6",
+      "remoteSha256": "74e3a851ce49fb584dbfe654764c749f99f0a46c58e268ba7b9eadd095d59db6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "womens-style.html",
+      "status": 200,
+      "bytes": 46917,
+      "remoteBytes": 46917,
+      "sha256": "f1b77c12fe698f561abd0f63bf76e95533c3be26ad7c016d78c37e076126e93e",
+      "remoteSha256": "f1b77c12fe698f561abd0f63bf76e95533c3be26ad7c016d78c37e076126e93e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/about.html",
+      "status": 200,
+      "bytes": 28527,
+      "remoteBytes": 28527,
+      "sha256": "4336df910ef1002d2cf70fda3cdde1c2b9773f0ea73d682bf9925439bc9c9701",
+      "remoteSha256": "4336df910ef1002d2cf70fda3cdde1c2b9773f0ea73d682bf9925439bc9c9701",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/bags-by-year.html",
+      "status": 200,
+      "bytes": 48817,
+      "remoteBytes": 48817,
+      "sha256": "329ae24231ea80a8701a2ae33d820d593797115bff75afc76e09f140879ca2ef",
+      "remoteSha256": "329ae24231ea80a8701a2ae33d820d593797115bff75afc76e09f140879ca2ef",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/adidas.html",
+      "status": 200,
+      "bytes": 16626,
+      "remoteBytes": 16626,
+      "sha256": "f1f3e57a978b1d29e9958b2fa35f29d822827519b4f0439001cbe908495fbabf",
+      "remoteSha256": "f1f3e57a978b1d29e9958b2fa35f29d822827519b4f0439001cbe908495fbabf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/alaia.html",
+      "status": 200,
+      "bytes": 15978,
+      "remoteBytes": 15978,
+      "sha256": "7c3e17d26126ff8b23aac2ee0d4f9459482007194f0b197a0e378ee1759bbeee",
+      "remoteSha256": "7c3e17d26126ff8b23aac2ee0d4f9459482007194f0b197a0e378ee1759bbeee",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/baccarat.html",
+      "status": 200,
+      "bytes": 14758,
+      "remoteBytes": 14758,
+      "sha256": "3dcd17e4149137d68a984fafddb16520a29d13e3a70172e43c8d42a96eb9e40c",
+      "remoteSha256": "3dcd17e4149137d68a984fafddb16520a29d13e3a70172e43c8d42a96eb9e40c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/balenciaga.html",
+      "status": 200,
+      "bytes": 16932,
+      "remoteBytes": 16932,
+      "sha256": "81155f36bbf0a12985d0881ce44eae1ddced62aaf7cc4f40dd954d82e457f8d1",
+      "remoteSha256": "81155f36bbf0a12985d0881ce44eae1ddced62aaf7cc4f40dd954d82e457f8d1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/bottega-veneta.html",
+      "status": 200,
+      "bytes": 15746,
+      "remoteBytes": 15746,
+      "sha256": "62a48ac73b9e8790ee8d5aba3a06509c1aa84803b64760658873cb63358c997c",
+      "remoteSha256": "62a48ac73b9e8790ee8d5aba3a06509c1aa84803b64760658873cb63358c997c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/boucheron.html",
+      "status": 200,
+      "bytes": 15514,
+      "remoteBytes": 15514,
+      "sha256": "06083c4bd66fef84992e68839c6d34e9c7b61599b3ebe8974040a0c1b2409823",
+      "remoteSha256": "06083c4bd66fef84992e68839c6d34e9c7b61599b3ebe8974040a0c1b2409823",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/bulgari.html",
+      "status": 200,
+      "bytes": 21474,
+      "remoteBytes": 21474,
+      "sha256": "69faf65a4e61728cca3e09f9d2cde822fc757ca604e62b6e330bf8337c5bd108",
+      "remoteSha256": "69faf65a4e61728cca3e09f9d2cde822fc757ca604e62b6e330bf8337c5bd108",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/byredo.html",
+      "status": 200,
+      "bytes": 15756,
+      "remoteBytes": 15756,
+      "sha256": "aef406711d8b861cbbc5c8df7711f9414d7eb92a25f65a84a20a63111d6a3f16",
+      "remoteSha256": "aef406711d8b861cbbc5c8df7711f9414d7eb92a25f65a84a20a63111d6a3f16",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/cartier.html",
+      "status": 200,
+      "bytes": 25198,
+      "remoteBytes": 25198,
+      "sha256": "7a2c247f76b7ae62af4914adf68e6db1638e912445d5819b7a13de6e04c56de4",
+      "remoteSha256": "7a2c247f76b7ae62af4914adf68e6db1638e912445d5819b7a13de6e04c56de4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/celine.html",
+      "status": 200,
+      "bytes": 14840,
+      "remoteBytes": 14840,
+      "sha256": "338cccc2aaf0c99836bd23c0088686f17f325f6a0c2977cd54e24b18a935afa3",
+      "remoteSha256": "338cccc2aaf0c99836bd23c0088686f17f325f6a0c2977cd54e24b18a935afa3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/chanel.html",
+      "status": 200,
+      "bytes": 26543,
+      "remoteBytes": 26543,
+      "sha256": "3bea3d5bbb008d17f3bcd85dcf2a9db18b6c22f84d3984586b287837d6a323ae",
+      "remoteSha256": "3bea3d5bbb008d17f3bcd85dcf2a9db18b6c22f84d3984586b287837d6a323ae",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/chloe.html",
+      "status": 200,
+      "bytes": 14785,
+      "remoteBytes": 14785,
+      "sha256": "f734c982db995a772359a23611cb5559650314cf05ac94542b4ac8bf4db52251",
+      "remoteSha256": "f734c982db995a772359a23611cb5559650314cf05ac94542b4ac8bf4db52251",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/christian-louboutin.html",
+      "status": 200,
+      "bytes": 11946,
+      "remoteBytes": 11946,
+      "sha256": "d7a0ff60164c1b6f834d5e6b941e1daf2529331da39f634f8a3e4a65e9c62a23",
+      "remoteSha256": "d7a0ff60164c1b6f834d5e6b941e1daf2529331da39f634f8a3e4a65e9c62a23",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/chrome-hearts.html",
+      "status": 200,
+      "bytes": 23059,
+      "remoteBytes": 23059,
+      "sha256": "34297823fa7f8aa61fb2fbe32f6d1773e672fac3a4518850f13728c22e49d2b1",
+      "remoteSha256": "34297823fa7f8aa61fb2fbe32f6d1773e672fac3a4518850f13728c22e49d2b1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/david-yurman.html",
+      "status": 200,
+      "bytes": 17080,
+      "remoteBytes": 17080,
+      "sha256": "e7573b4b6beb97153a2948db9917229ba32c4ddb7aa636cf26831464204fd318",
+      "remoteSha256": "e7573b4b6beb97153a2948db9917229ba32c4ddb7aa636cf26831464204fd318",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/diesel.html",
+      "status": 200,
+      "bytes": 14786,
+      "remoteBytes": 14786,
+      "sha256": "76f59cf7cdc09f21d341f1bad8332da85127d85703f9fb0067c2067de7cef3fb",
+      "remoteSha256": "76f59cf7cdc09f21d341f1bad8332da85127d85703f9fb0067c2067de7cef3fb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/dior.html",
+      "status": 200,
+      "bytes": 19415,
+      "remoteBytes": 19415,
+      "sha256": "58ef08090b7fb62c74f7c204dc973154f4374cef795892f9dc178177221eee12",
+      "remoteSha256": "58ef08090b7fb62c74f7c204dc973154f4374cef795892f9dc178177221eee12",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/diptyque.html",
+      "status": 200,
+      "bytes": 14326,
+      "remoteBytes": 14326,
+      "sha256": "cd633998ab18c8a4a0f8d1958ad32e6275066c0f75b917a03bb57fddc7424a77",
+      "remoteSha256": "cd633998ab18c8a4a0f8d1958ad32e6275066c0f75b917a03bb57fddc7424a77",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/fendi.html",
+      "status": 200,
+      "bytes": 21035,
+      "remoteBytes": 21035,
+      "sha256": "8cf5dfd1a18d9db4013ba84b49887c4ee67488e6bbaae359834124d776ccc009",
+      "remoteSha256": "8cf5dfd1a18d9db4013ba84b49887c4ee67488e6bbaae359834124d776ccc009",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/fragment-design.html",
+      "status": 200,
+      "bytes": 18911,
+      "remoteBytes": 18911,
+      "sha256": "cd21b2c6448ed083dcc8ad4681da482c9756fac0646f10c7b0e027d4f4ffa196",
+      "remoteSha256": "cd21b2c6448ed083dcc8ad4681da482c9756fac0646f10c7b0e027d4f4ffa196",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/fred.html",
+      "status": 200,
+      "bytes": 14369,
+      "remoteBytes": 14369,
+      "sha256": "65bd1b95acba8a1e502aa90c8abb3d27cf1195ccdc8f846bca1a1816794dae20",
+      "remoteSha256": "65bd1b95acba8a1e502aa90c8abb3d27cf1195ccdc8f846bca1a1816794dae20",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/gucci.html",
+      "status": 200,
+      "bytes": 22718,
+      "remoteBytes": 22718,
+      "sha256": "04f910289b164cf53ef60eb43cc8579efaab956f234902eb0ed726fefe4198b1",
+      "remoteSha256": "04f910289b164cf53ef60eb43cc8579efaab956f234902eb0ed726fefe4198b1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/guerlain.html",
+      "status": 200,
+      "bytes": 11865,
+      "remoteBytes": 11865,
+      "sha256": "dfd84cbcf0f16478cd558d27f030ed64994031cc66d17942f344391a7fc09dab",
+      "remoteSha256": "dfd84cbcf0f16478cd558d27f030ed64994031cc66d17942f344391a7fc09dab",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/hermes.html",
+      "status": 200,
+      "bytes": 22385,
+      "remoteBytes": 22385,
+      "sha256": "c0009e7d940dbcf1f7883227bed1151cb9a7f21e9b11db587703673157906a91",
+      "remoteSha256": "c0009e7d940dbcf1f7883227bed1151cb9a7f21e9b11db587703673157906a91",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/hublot.html",
+      "status": 200,
+      "bytes": 14360,
+      "remoteBytes": 14360,
+      "sha256": "0a5cb0474bbddca3a4b7b534a1e457f0d3850d975f2ff324c73197833af4da50",
+      "remoteSha256": "0a5cb0474bbddca3a4b7b534a1e457f0d3850d975f2ff324c73197833af4da50",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/jo-malone-london.html",
+      "status": 200,
+      "bytes": 14557,
+      "remoteBytes": 14557,
+      "sha256": "9d0ef93801f7f7e08833ee7d13eac08c79342611e8999783e6721f6e3871824a",
+      "remoteSha256": "9d0ef93801f7f7e08833ee7d13eac08c79342611e8999783e6721f6e3871824a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/le-labo.html",
+      "status": 200,
+      "bytes": 14740,
+      "remoteBytes": 14740,
+      "sha256": "622950ebd0958b334884948578a20540d1c4700b0dc9eddc804e4c68026c1cd4",
+      "remoteSha256": "622950ebd0958b334884948578a20540d1c4700b0dc9eddc804e4c68026c1cd4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/loewe.html",
+      "status": 200,
+      "bytes": 22206,
+      "remoteBytes": 22206,
+      "sha256": "21b956278e2e9d9677d22afeaf0cffcba0f0add1fdcbbc85c53b2d26615692b9",
+      "remoteSha256": "21b956278e2e9d9677d22afeaf0cffcba0f0add1fdcbbc85c53b2d26615692b9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/louis-vuitton.html",
+      "status": 200,
+      "bytes": 21890,
+      "remoteBytes": 21890,
+      "sha256": "56f7edc91556dfe1b8d6e5596f5e2370ead92140cc6de745a1db629f203c4a06",
+      "remoteSha256": "56f7edc91556dfe1b8d6e5596f5e2370ead92140cc6de745a1db629f203c4a06",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/maison-francis-kurkdjian.html",
+      "status": 200,
+      "bytes": 14399,
+      "remoteBytes": 14399,
+      "sha256": "cbabeacde5bc3fd6eab1975ecbdca92b5382da24e5c0d2b4ed605a0a931d1856",
+      "remoteSha256": "cbabeacde5bc3fd6eab1975ecbdca92b5382da24e5c0d2b4ed605a0a931d1856",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/miu-miu.html",
+      "status": 200,
+      "bytes": 18915,
+      "remoteBytes": 18915,
+      "sha256": "67d733b41158cb763c6cc899e4a51ed6cc7dba6420929749efce12c114d8ba48",
+      "remoteSha256": "67d733b41158cb763c6cc899e4a51ed6cc7dba6420929749efce12c114d8ba48",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/moynat.html",
+      "status": 200,
+      "bytes": 17868,
+      "remoteBytes": 17868,
+      "sha256": "92f377c7c7795175db26caaaf27440ae5caf7a1debdc9746851f4acddfdad9ed",
+      "remoteSha256": "92f377c7c7795175db26caaaf27440ae5caf7a1debdc9746851f4acddfdad9ed",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/omega.html",
+      "status": 200,
+      "bytes": 11953,
+      "remoteBytes": 11953,
+      "sha256": "98a1c4a2f6aabc61fb4717329a97b8e7594f32d259fb81a954462a825cbbd3bb",
+      "remoteSha256": "98a1c4a2f6aabc61fb4717329a97b8e7594f32d259fb81a954462a825cbbd3bb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/pomellato.html",
+      "status": 200,
+      "bytes": 14939,
+      "remoteBytes": 14939,
+      "sha256": "c65b670e3b9b16ae17c2ee97f2a3b96a68c67c96e941d79d30bdab645321ca94",
+      "remoteSha256": "c65b670e3b9b16ae17c2ee97f2a3b96a68c67c96e941d79d30bdab645321ca94",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/prada.html",
+      "status": 200,
+      "bytes": 21029,
+      "remoteBytes": 21029,
+      "sha256": "01cc1a60a2f9da0452f6808a8738e9b5414c2e64ce84afa269fc4acee34cde50",
+      "remoteSha256": "01cc1a60a2f9da0452f6808a8738e9b5414c2e64ce84afa269fc4acee34cde50",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/rolex.html",
+      "status": 200,
+      "bytes": 11933,
+      "remoteBytes": 11933,
+      "sha256": "405410f0b801ec6ee98aef363adbff682a5090b239dbb587e231756f973cd0a3",
+      "remoteSha256": "405410f0b801ec6ee98aef363adbff682a5090b239dbb587e231756f973cd0a3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/saint-laurent.html",
+      "status": 200,
+      "bytes": 15946,
+      "remoteBytes": 15946,
+      "sha256": "4ed4bf5d9636c2fb822b74d7ae2b4aa05160f15facde15696de261f822ea525d",
+      "remoteSha256": "4ed4bf5d9636c2fb822b74d7ae2b4aa05160f15facde15696de261f822ea525d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/swarovski.html",
+      "status": 200,
+      "bytes": 20100,
+      "remoteBytes": 20100,
+      "sha256": "cb8b4ce08d588d8c0c712a172eeb839999e55ab3cb71c395a8b3423cd5113ad8",
+      "remoteSha256": "cb8b4ce08d588d8c0c712a172eeb839999e55ab3cb71c395a8b3423cd5113ad8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/the-row.html",
+      "status": 200,
+      "bytes": 16612,
+      "remoteBytes": 16612,
+      "sha256": "3cbac70cb8bcf39477d79552fc414b07d88efd924c3c7b37f56ba2a2996a69b2",
+      "remoteSha256": "3cbac70cb8bcf39477d79552fc414b07d88efd924c3c7b37f56ba2a2996a69b2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/tiffany.html",
+      "status": 200,
+      "bytes": 32689,
+      "remoteBytes": 32689,
+      "sha256": "15398441e375f4b1410bd89df2240e58a64b69de1405aa79ac19ab3a669f9d2e",
+      "remoteSha256": "15398441e375f4b1410bd89df2240e58a64b69de1405aa79ac19ab3a669f9d2e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/tom-ford.html",
+      "status": 200,
+      "bytes": 12940,
+      "remoteBytes": 12940,
+      "sha256": "edd5ff0193ace74b52509faa4fb9defd4e56cfa61775a261e0439052aa5840c0",
+      "remoteSha256": "edd5ff0193ace74b52509faa4fb9defd4e56cfa61775a261e0439052aa5840c0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/valentino.html",
+      "status": 200,
+      "bytes": 12227,
+      "remoteBytes": 12227,
+      "sha256": "9650a31f664e48638d93031296fa67e482499430b81a71ac43a6c94e80706228",
+      "remoteSha256": "9650a31f664e48638d93031296fa67e482499430b81a71ac43a6c94e80706228",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/van-cleef-arpels.html",
+      "status": 200,
+      "bytes": 20316,
+      "remoteBytes": 20316,
+      "sha256": "aef062e7459f9b3ad9269577c2f240a761b4043d3ffc42edfa5af325e67a85f7",
+      "remoteSha256": "aef062e7459f9b3ad9269577c2f240a761b4043d3ffc42edfa5af325e67a85f7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brand/versace.html",
+      "status": 200,
+      "bytes": 17367,
+      "remoteBytes": 17367,
+      "sha256": "2d9d25a9994e70048f4a7103bdb07863be826cbfcc4de8011c2644116464a84e",
+      "remoteSha256": "2d9d25a9994e70048f4a7103bdb07863be826cbfcc4de8011c2644116464a84e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/brands.html",
+      "status": 200,
+      "bytes": 23108,
+      "remoteBytes": 23108,
+      "sha256": "06bbb299d1afe87ebdc0e331d289c86b41c78dc58a1f1e12aea6df65d047dc4c",
+      "remoteSha256": "06bbb299d1afe87ebdc0e331d289c86b41c78dc58a1f1e12aea6df65d047dc4c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/bags.html",
+      "status": 200,
+      "bytes": 34637,
+      "remoteBytes": 34637,
+      "sha256": "264467582f82fd713d2e1f53a9426c4b728c8a822d95a44372efb0d9c4ac9046",
+      "remoteSha256": "264467582f82fd713d2e1f53a9426c4b728c8a822d95a44372efb0d9c4ac9046",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/fragrance.html",
+      "status": 200,
+      "bytes": 21140,
+      "remoteBytes": 21140,
+      "sha256": "8e2615f08c73ffbf1b911819640d1e7a122c12a276ad8bc013b75258430b2a23",
+      "remoteSha256": "8e2615f08c73ffbf1b911819640d1e7a122c12a276ad8bc013b75258430b2a23",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/jewelry.html",
+      "status": 200,
+      "bytes": 27680,
+      "remoteBytes": 27680,
+      "sha256": "1ef97fc01454263fe274e5011c6034e1862940fba6d62e10c7ef55c2d5fb311a",
+      "remoteSha256": "1ef97fc01454263fe274e5011c6034e1862940fba6d62e10c7ef55c2d5fb311a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/necklace.html",
+      "status": 200,
+      "bytes": 24721,
+      "remoteBytes": 24721,
+      "sha256": "9380150baca80c327a95a70c2d1bc1211486c798a31eedc63e1a2e304a50a2a6",
+      "remoteSha256": "9380150baca80c327a95a70c2d1bc1211486c798a31eedc63e1a2e304a50a2a6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/scarves.html",
+      "status": 200,
+      "bytes": 15425,
+      "remoteBytes": 15425,
+      "sha256": "65b77e91086f347e1198375701478c8ffc2024141af26b4f34476f7b80d5435f",
+      "remoteSha256": "65b77e91086f347e1198375701478c8ffc2024141af26b4f34476f7b80d5435f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/cat/watches.html",
+      "status": 200,
+      "bytes": 17285,
+      "remoteBytes": 17285,
+      "sha256": "2868629bc17e2a03947b0c41c86654dcf8643546cc95808b2d0e48543e11de81",
+      "remoteSha256": "2868629bc17e2a03947b0c41c86654dcf8643546cc95808b2d0e48543e11de81",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/index.html",
+      "status": 200,
+      "bytes": 87768,
+      "remoteBytes": 87768,
+      "sha256": "317fa60ecf1d007b13d814bb03af1d002c4249f36b31d988be0bb83927ac15a7",
+      "remoteSha256": "317fa60ecf1d007b13d814bb03af1d002c4249f36b31d988be0bb83927ac15a7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/alaia-le-teckel-medium-black-aa1s06033i061999u.html",
+      "status": 200,
+      "bytes": 23188,
+      "remoteBytes": 23188,
+      "sha256": "321db82b3675dd4f8440e1515402cfc21585a5737b2dd31c3da29bb8c36ba1b6",
+      "remoteSha256": "321db82b3675dd4f8440e1515402cfc21585a5737b2dd31c3da29bb8c36ba1b6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/alhambra.html",
+      "status": 200,
+      "bytes": 15163,
+      "remoteBytes": 15163,
+      "sha256": "bc367af920452b9391f33e13338dc8fb2d383540d2f18d9d37b6550662ea00a6",
+      "remoteSha256": "bc367af920452b9391f33e13338dc8fb2d383540d2f18d9d37b6550662ea00a6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2022-balenciaga-le-cagole-small.html",
+      "status": 200,
+      "bytes": 17502,
+      "remoteBytes": 17502,
+      "sha256": "fef301f3e73be7b6148516d577c0b40d97d0fdc79e192e9bc4b9698ba8dc1706",
+      "remoteSha256": "fef301f3e73be7b6148516d577c0b40d97d0fdc79e192e9bc4b9698ba8dc1706",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2022-diesel-1dr.html",
+      "status": 200,
+      "bytes": 17071,
+      "remoteBytes": 17071,
+      "sha256": "ffd8065616023ee511bb4fe69666a6eb0e2540a0422dcc4228f3b59b8ac474e8",
+      "remoteSha256": "ffd8065616023ee511bb4fe69666a6eb0e2540a0422dcc4228f3b59b8ac474e8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2022-gucci-adidas-large-duffle.html",
+      "status": 200,
+      "bytes": 19110,
+      "remoteBytes": 19110,
+      "sha256": "c03adb5298d177758ec98882b342e94a79ecbfa93275cb0c7650dcadedc51737",
+      "remoteSha256": "c03adb5298d177758ec98882b342e94a79ecbfa93275cb0c7650dcadedc51737",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2022-loewe-spirited-away-susuwatari-mini-puzzle.html",
+      "status": 200,
+      "bytes": 19295,
+      "remoteBytes": 19295,
+      "sha256": "5526c76cc82c0c901e78f043cb606c014c593e12825c936372cab0635e929df3",
+      "remoteSha256": "5526c76cc82c0c901e78f043cb606c014c593e12825c936372cab0635e929df3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2022-miu-miu-wander.html",
+      "status": 200,
+      "bytes": 17834,
+      "remoteBytes": 17834,
+      "sha256": "926eaa7f7293ecbc9486990085009e550dc53aca3dc05ad889298b22ffbdbe15",
+      "remoteSha256": "926eaa7f7293ecbc9486990085009e550dc53aca3dc05ad889298b22ffbdbe15",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2022-prada-re-edition-2000.html",
+      "status": 200,
+      "bytes": 17490,
+      "remoteBytes": 17490,
+      "sha256": "3194e6ff481bad1121f0cd7a9f134dfa1d35e2e7c2fe8628ba1aff9ee63dccea",
+      "remoteSha256": "3194e6ff481bad1121f0cd7a9f134dfa1d35e2e7c2fe8628ba1aff9ee63dccea",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2023-bottega-andiamo-small.html",
+      "status": 200,
+      "bytes": 17761,
+      "remoteBytes": 17761,
+      "sha256": "5f487aaf8478b5bac364855ae6976176fe0994b433d774387bc5823e57ccc7e0",
+      "remoteSha256": "5f487aaf8478b5bac364855ae6976176fe0994b433d774387bc5823e57ccc7e0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2023-loewe-calcifer-mini-puzzle.html",
+      "status": 200,
+      "bytes": 19157,
+      "remoteBytes": 19157,
+      "sha256": "ca916b9e10049dfb220fb272b428b2764838de3bb745643e123b9cc3aec6197e",
+      "remoteSha256": "ca916b9e10049dfb220fb272b428b2764838de3bb745643e123b9cc3aec6197e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2023-loewe-font-tote.html",
+      "status": 200,
+      "bytes": 17638,
+      "remoteBytes": 17638,
+      "sha256": "077da932ef34119b0321d772cc6db204f1aaf22f250e59dbbf358481242907ec",
+      "remoteSha256": "077da932ef34119b0321d772cc6db204f1aaf22f250e59dbbf358481242907ec",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2023-lv-yayoi-kusama-neverfull.html",
+      "status": 200,
+      "bytes": 19089,
+      "remoteBytes": 19089,
+      "sha256": "0bee5d7fe7e1ca413309d77dc498919345e5a75d33b9fc975cc9ec17cbb6cbe6",
+      "remoteSha256": "0bee5d7fe7e1ca413309d77dc498919345e5a75d33b9fc975cc9ec17cbb6cbe6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2023-miu-miu-arcadie.html",
+      "status": 200,
+      "bytes": 17786,
+      "remoteBytes": 17786,
+      "sha256": "7440775dfc91cf0a8a8cd9155d8b9f104ccb8f7df9d05839aba0cca04f222cb8",
+      "remoteSha256": "7440775dfc91cf0a8a8cd9155d8b9f104ccb8f7df9d05839aba0cca04f222cb8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2023-the-row-margaux-15.html",
+      "status": 200,
+      "bytes": 17382,
+      "remoteBytes": 17382,
+      "sha256": "c146d86bc2e6ebc9e4dc40251d15c644deb50aee5a97f38fea0ad82baa1afb1a",
+      "remoteSha256": "c146d86bc2e6ebc9e4dc40251d15c644deb50aee5a97f38fea0ad82baa1afb1a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2024-alaia-le-teckel-medium.html",
+      "status": 200,
+      "bytes": 17405,
+      "remoteBytes": 17405,
+      "sha256": "cf9f4d88d6ed92dd85c99e20ead68c06ff744fc2ef33389f97818ae83ec5aa9a",
+      "remoteSha256": "cf9f4d88d6ed92dd85c99e20ead68c06ff744fc2ef33389f97818ae83ec5aa9a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2024-balenciaga-rodeo-medium.html",
+      "status": 200,
+      "bytes": 17606,
+      "remoteBytes": 17606,
+      "sha256": "00867f5e9d30deae4ae927797f17d8052a306c21f134f1fa1c39334615136409",
+      "remoteSha256": "00867f5e9d30deae4ae927797f17d8052a306c21f134f1fa1c39334615136409",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2024-fendi-frgmt-pokemon-beaded-baguette.html",
+      "status": 200,
+      "bytes": 18758,
+      "remoteBytes": 18758,
+      "sha256": "d647bff5acfe3b80ffa715c4f60a43ccc84e6351712f2b64ee10dac44c816f5d",
+      "remoteSha256": "d647bff5acfe3b80ffa715c4f60a43ccc84e6351712f2b64ee10dac44c816f5d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2024-loewe-puzzle-fold-medium.html",
+      "status": 200,
+      "bytes": 17586,
+      "remoteBytes": 17586,
+      "sha256": "2691701e6f98e061e36725fb978c7abe803a2a8a51c82a4a0f67b4a09d5f7cc1",
+      "remoteSha256": "2691701e6f98e061e36725fb978c7abe803a2a8a51c82a4a0f67b4a09d5f7cc1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2024-louis-vuitton-tyler-keepall25.html",
+      "status": 200,
+      "bytes": 19002,
+      "remoteBytes": 19002,
+      "sha256": "c6711b86431a17f0a09fccd42c0eb8b914e5652d9f1fa60ef750459047644a16",
+      "remoteSha256": "c6711b86431a17f0a09fccd42c0eb8b914e5652d9f1fa60ef750459047644a16",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2024-miu-miu-arcadie-suede.html",
+      "status": 200,
+      "bytes": 17214,
+      "remoteBytes": 17214,
+      "sha256": "8f9e0f1cad137a985f7886791388ecc0ecb3fea1eda2117b6a4eac5d23ba87ed",
+      "remoteSha256": "8f9e0f1cad137a985f7886791388ecc0ecb3fea1eda2117b6a4eac5d23ba87ed",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2025-chloe-paddington-grained.html",
+      "status": 200,
+      "bytes": 17407,
+      "remoteBytes": 17407,
+      "sha256": "b980811b1d9b9259b564a6f3fdfe29bd4eeaa7597ccf6a85c2fd5b6ade3da41a",
+      "remoteSha256": "b980811b1d9b9259b564a6f3fdfe29bd4eeaa7597ccf6a85c2fd5b6ade3da41a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2025-loewe-puzzle10-confetti.html",
+      "status": 200,
+      "bytes": 18532,
+      "remoteBytes": 18532,
+      "sha256": "91d52722b2fb3edda720be8a8de815f70d63b8fd35a9e8385a7f65d9d87b6754",
+      "remoteSha256": "91d52722b2fb3edda720be8a8de815f70d63b8fd35a9e8385a7f65d9d87b6754",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2025-loewe-puzzle10-plumeria.html",
+      "status": 200,
+      "bytes": 18596,
+      "remoteBytes": 18596,
+      "sha256": "87b22da9be695de5299de872737b6057840561a53a03b92dfda9d3e0245cc34e",
+      "remoteSha256": "87b22da9be695de5299de872737b6057840561a53a03b92dfda9d3e0245cc34e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2025-miu-miu-suede-pouch.html",
+      "status": 200,
+      "bytes": 16999,
+      "remoteBytes": 16999,
+      "sha256": "8bda3b012d35fecc176aab2add07e538e881ce2d2f5bfcde55860f0d2ba91b26",
+      "remoteSha256": "8bda3b012d35fecc176aab2add07e538e881ce2d2f5bfcde55860f0d2ba91b26",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2025-prada-dada-small.html",
+      "status": 200,
+      "bytes": 17268,
+      "remoteBytes": 17268,
+      "sha256": "52cd6a2e1a9c0a689e440ad452e35df707e3802701e28b76c34ffaea85d38f56",
+      "remoteSha256": "52cd6a2e1a9c0a689e440ad452e35df707e3802701e28b76c34ffaea85d38f56",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2025-saint-laurent-gaby-vanity.html",
+      "status": 200,
+      "bytes": 17725,
+      "remoteBytes": 17725,
+      "sha256": "b53b26ca4b3874c3ab56a6208335b23828e836295eedea87929876a9fcb57889",
+      "remoteSha256": "b53b26ca4b3874c3ab56a6208335b23828e836295eedea87929876a9fcb57889",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2026-chanel-maxi-flap-camel.html",
+      "status": 200,
+      "bytes": 18119,
+      "remoteBytes": 18119,
+      "sha256": "918bf697a67d9dc310488d0ecf9a5406dc936e50c126c46a8801375eacb1759d",
+      "remoteSha256": "918bf697a67d9dc310488d0ecf9a5406dc936e50c126c46a8801375eacb1759d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2026-dior-toujours-hobo-small-black.html",
+      "status": 200,
+      "bytes": 17849,
+      "remoteBytes": 17849,
+      "sha256": "a7baec11ed74eeb7f56ed5ce69f70cca9a268a66b5b0d2676bd8ec3d952f17d5",
+      "remoteSha256": "a7baec11ed74eeb7f56ed5ce69f70cca9a268a66b5b0d2676bd8ec3d952f17d5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2026-loewe-amazona180-large-black.html",
+      "status": 200,
+      "bytes": 18033,
+      "remoteBytes": 18033,
+      "sha256": "34a7e8d92c00b124687037617c283582ad4495fcae6a662aaa0b3c467197e5db",
+      "remoteSha256": "34a7e8d92c00b124687037617c283582ad4495fcae6a662aaa0b3c467197e5db",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2026-loewe-amazona180-lazy-crab.html",
+      "status": 200,
+      "bytes": 18838,
+      "remoteBytes": 18838,
+      "sha256": "4c36a2559112cc1b4330555f563db03452ca31d09f69469397e5aa692db18b53",
+      "remoteSha256": "4c36a2559112cc1b4330555f563db03452ca31d09f69469397e5aa692db18b53",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2026-lv-speedy20-monogram-origine-green.html",
+      "status": 200,
+      "bytes": 19293,
+      "remoteBytes": 19293,
+      "sha256": "b0bd67d022ea4bb27fb43a8091c2b0a9bdd50de2c38f8bfb497e322275879372",
+      "remoteSha256": "b0bd67d022ea4bb27fb43a8091c2b0a9bdd50de2c38f8bfb497e322275879372",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bag-2026-prada-bonnie-medium-black.html",
+      "status": 200,
+      "bytes": 17901,
+      "remoteBytes": 17901,
+      "sha256": "ba77c8312b50ce2bbc5f52605535295a761c5f9161bbfe63d1c47c6d9d5cfd0c",
+      "remoteSha256": "ba77c8312b50ce2bbc5f52605535295a761c5f9161bbfe63d1c47c6d9d5cfd0c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/baguette.html",
+      "status": 200,
+      "bytes": 14364,
+      "remoteBytes": 14364,
+      "sha256": "8f663d9b0e02223d3e4f30040952296bdeed1a70c612771dc214a542e66e8a49",
+      "remoteSha256": "8f663d9b0e02223d3e4f30040952296bdeed1a70c612771dc214a542e66e8a49",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/balenciaga-rodeo-medium-black-7897722aa4u1000.html",
+      "status": 200,
+      "bytes": 23155,
+      "remoteBytes": 23155,
+      "sha256": "f583cfeb26cc0705219fa3d4f57c91ef99752d735a6bd3b961e649365666c2ac",
+      "remoteSha256": "f583cfeb26cc0705219fa3d4f57c91ef99752d735a6bd3b961e649365666c2ac",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/birkin.html",
+      "status": 200,
+      "bytes": 15136,
+      "remoteBytes": 15136,
+      "sha256": "53eab2fb4b05114286611b5e593e90d6573d705c768bdf3cab54312b9f528ee0",
+      "remoteSha256": "53eab2fb4b05114286611b5e593e90d6573d705c768bdf3cab54312b9f528ee0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bottega-small-andiamo-black-766014vcpp11249.html",
+      "status": 200,
+      "bytes": 23044,
+      "remoteBytes": 23044,
+      "sha256": "962241c8c2217f672768836e19f23f6954f803766d6c019ea3c658cc2c4496cc",
+      "remoteSha256": "962241c8c2217f672768836e19f23f6954f803766d6c019ea3c658cc2c4496cc",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/boy.html",
+      "status": 200,
+      "bytes": 13290,
+      "remoteBytes": 13290,
+      "sha256": "decea6b698d5f23c0c0630c1a75f032c200d193c836c823b5ae4e3db9a231595",
+      "remoteSha256": "decea6b698d5f23c0c0630c1a75f032c200d193c836c823b5ae4e3db9a231595",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bulgari-bzero1-gold-steel-ring-an860830.html",
+      "status": 200,
+      "bytes": 21107,
+      "remoteBytes": 21107,
+      "sha256": "19a0108919ed0a84e616df48268b1a4c1625bbd4d652351d08536e4529ef5be1",
+      "remoteSha256": "19a0108919ed0a84e616df48268b1a4c1625bbd4d652351d08536e4529ef5be1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bulgari-bzero1-necklace-white-gold-352815.html",
+      "status": 200,
+      "bytes": 20848,
+      "remoteBytes": 20848,
+      "sha256": "b60c6e6d7ce574613ebcd204b2c753e0ff7f0ca7f52259941eb01adb52b7ba2c",
+      "remoteSha256": "b60c6e6d7ce574613ebcd204b2c753e0ff7f0ca7f52259941eb01adb52b7ba2c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+      "status": 200,
+      "bytes": 20812,
+      "remoteBytes": 20812,
+      "sha256": "eed4a4ecee9d4922ab7e19af912bca50eeeb573f520213c41cd962e1e5b75706",
+      "remoteSha256": "eed4a4ecee9d4922ab7e19af912bca50eeeb573f520213c41cd962e1e5b75706",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/byredo-bal-dafrique-edp-100ml-0065204863.html",
+      "status": 200,
+      "bytes": 21553,
+      "remoteBytes": 21553,
+      "sha256": "532c40c538fe6e54328876acef342c929ccdce4e4de0be8ca4e86078497a5e17",
+      "remoteSha256": "532c40c538fe6e54328876acef342c929ccdce4e4de0be8ca4e86078497a5e17",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/byredo-havana-tonka-extract-70ml-0065207005.html",
+      "status": 200,
+      "bytes": 22418,
+      "remoteBytes": 22418,
+      "sha256": "707ea0b562a82df7517df590c73ca6b663b518560b0e7fb12d43b59004f10fbb",
+      "remoteSha256": "707ea0b562a82df7517df590c73ca6b663b518560b0e7fb12d43b59004f10fbb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/bzero1.html",
+      "status": 200,
+      "bytes": 14519,
+      "remoteBytes": 14519,
+      "sha256": "24160ec31150cc1ac9a3c83470bbb82cc9590d2ac60499074814b11b617f8c14",
+      "remoteSha256": "24160ec31150cc1ac9a3c83470bbb82cc9590d2ac60499074814b11b617f8c14",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/carre90.html",
+      "status": 200,
+      "bytes": 14382,
+      "remoteBytes": 14382,
+      "sha256": "ccb0f5d6039ae9d77ccc958c71acd5230e9c126fa127993e7ee1cfd1de26178f",
+      "remoteSha256": "ccb0f5d6039ae9d77ccc958c71acd5230e9c126fa127993e7ee1cfd1de26178f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-love-pendant-yellow-gold-b7014200.html",
+      "status": 200,
+      "bytes": 21004,
+      "remoteBytes": 21004,
+      "sha256": "2319be180771face4208376e8ae0fcb863e06aba57abf051c96ab0581e04b86f",
+      "remoteSha256": "2319be180771face4208376e8ae0fcb863e06aba57abf051c96ab0581e04b86f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-santos-medium-wssa0029.html",
+      "status": 200,
+      "bytes": 17484,
+      "remoteBytes": 17484,
+      "sha256": "80c11cfad9091d91bcc5a8db7bc1ed5016a22585e50a3b60af766574f03495b3",
+      "remoteSha256": "80c11cfad9091d91bcc5a8db7bc1ed5016a22585e50a3b60af766574f03495b3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-tank-must-small-wsta0135.html",
+      "status": 200,
+      "bytes": 17618,
+      "remoteBytes": 17618,
+      "sha256": "11ffecd2513c1b638303d9c69e4b911c0f572a307d0e8eee246a10c9476b2efb",
+      "remoteSha256": "11ffecd2513c1b638303d9c69e4b911c0f572a307d0e8eee246a10c9476b2efb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/cartier-trinity-classic-ring-size53-b4234253.html",
+      "status": 200,
+      "bytes": 20744,
+      "remoteBytes": 20744,
+      "sha256": "fdb85c11a5563e2c6420b94c778a62c81b3cde2421acf2374b6cf238cc0233ba",
+      "remoteSha256": "fdb85c11a5563e2c6420b94c778a62c81b3cde2421acf2374b6cf238cc0233ba",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chanel-255.html",
+      "status": 200,
+      "bytes": 14310,
+      "remoteBytes": 14310,
+      "sha256": "4440dafc2652b99cbaebf1bd1b13e44f9b13bb7af62045b2f5d9d146e03b1ec1",
+      "remoteSha256": "4440dafc2652b99cbaebf1bd1b13e44f9b13bb7af62045b2f5d9d146e03b1ec1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 21586,
+      "remoteBytes": 21586,
+      "sha256": "b3b4b179d4a52606f42ca5dff8e4f446f9809f82c4d85eacdad2747db2521cfb",
+      "remoteSha256": "b3b4b179d4a52606f42ca5dff8e4f446f9809f82c4d85eacdad2747db2521cfb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+      "status": 200,
+      "bytes": 20886,
+      "remoteBytes": 20886,
+      "sha256": "8faa120c69df659d3d5bbe1556583d500cf871c4baa7591e20e193a393736259",
+      "remoteSha256": "8faa120c69df659d3d5bbe1556583d500cf871c4baa7591e20e193a393736259",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chanel-symboles-medal-mother-of-pearl-j13863.html",
+      "status": 200,
+      "bytes": 21456,
+      "remoteBytes": 21456,
+      "sha256": "7e80af7e4659ec3d4334d7d6c346c7ab1d1a2925aca29a2303f407035d3bc205",
+      "remoteSha256": "7e80af7e4659ec3d4334d7d6c346c7ab1d1a2925aca29a2303f407035d3bc205",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-baby-fat-silver-jr-10417229988154.html",
+      "status": 200,
+      "bytes": 22834,
+      "remoteBytes": 22834,
+      "sha256": "f96dfc046348147a63eeffd69c7e5c14a966e16508f7b40378e03e8c1f6dfa3c",
+      "remoteSha256": "f96dfc046348147a63eeffd69c7e5c14a966e16508f7b40378e03e8c1f6dfa3c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-cemetery-cross-ring-us11-fashionphile-1962167.html",
+      "status": 200,
+      "bytes": 21596,
+      "remoteBytes": 21596,
+      "sha256": "49e54f97e09970f03ecf48d9826d63b8f8efb97c4893e375626eb4d748b83691",
+      "remoteSha256": "49e54f97e09970f03ecf48d9826d63b8f8efb97c4893e375626eb4d748b83691",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-ch-forever-ring-us11-justin-reed-5263256526.html",
+      "status": 200,
+      "bytes": 21244,
+      "remoteBytes": 21244,
+      "sha256": "d72f569310287862a270decf008b504ef69b1cf72ef105edc88385d17e1026fd",
+      "remoteSha256": "d72f569310287862a270decf008b504ef69b1cf72ef105edc88385d17e1026fd",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-dagger-silver-jr-15409514479930.html",
+      "status": 200,
+      "bytes": 21565,
+      "remoteBytes": 21565,
+      "sha256": "1261f8cdb224359c51f59381db60884efa12b468fead602439b3539a88ea36cf",
+      "remoteSha256": "1261f8cdb224359c51f59381db60884efa12b468fead602439b3539a88ea36cf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-paper-chain-bracelet-7in-justin-reed-64684684.html",
+      "status": 200,
+      "bytes": 21410,
+      "remoteBytes": 21410,
+      "sha256": "3d493d249cb78602df01f9bcaef7f0b9d562465a7a6437e46fb6886a1b8fc728",
+      "remoteSha256": "3d493d249cb78602df01f9bcaef7f0b9d562465a7a6437e46fb6886a1b8fc728",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/chrome-hearts-vine-dagger-dog-tag-silver-jr-10358159966522.html",
+      "status": 200,
+      "bytes": 23154,
+      "remoteBytes": 23154,
+      "sha256": "3ba8a8fecd705a8dbb9113df3ef2ff83a2148ac2ebf7fc99b16f8e47c18366ed",
+      "remoteSha256": "3ba8a8fecd705a8dbb9113df3ef2ff83a2148ac2ebf7fc99b16f8e47c18366ed",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/classic-box.html",
+      "status": 200,
+      "bytes": 14420,
+      "remoteBytes": 14420,
+      "sha256": "07193e67a7652b0961be48e77eda079d49eed3a987546656376871774f56688b",
+      "remoteSha256": "07193e67a7652b0961be48e77eda079d49eed3a987546656376871774f56688b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/classic-flap.html",
+      "status": 200,
+      "bytes": 14422,
+      "remoteBytes": 14422,
+      "sha256": "acb62b15b3dd3518bf2ad6139f79c9f71c9e8e45b5e0a4928aac84ceea09adc3",
+      "remoteSha256": "acb62b15b3dd3518bf2ad6139f79c9f71c9e8e45b5e0a4928aac84ceea09adc3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/coco-crush.html",
+      "status": 200,
+      "bytes": 14754,
+      "remoteBytes": 14754,
+      "sha256": "4291be90cadce8dab6df1359d295cc302ad563119a81344124e5a64f8955ac0e",
+      "remoteSha256": "4291be90cadce8dab6df1359d295cc302ad563119a81344124e5a64f8955ac0e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/dior-jadore-edp-100ml-c099800246.html",
+      "status": 200,
+      "bytes": 21413,
+      "remoteBytes": 21413,
+      "sha256": "5037cd35a7bde33efb145f707f59fbcc7d68933383a4cadc5d1802b9fff4f229",
+      "remoteSha256": "5037cd35a7bde33efb145f707f59fbcc7d68933383a4cadc5d1802b9fff4f229",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/dior-oblique-mitzah-navy-us.html",
+      "status": 200,
+      "bytes": 16841,
+      "remoteBytes": 16841,
+      "sha256": "927110ce3221e9a2395d6be01e8e319aaf341b8293f03ce2c8d03d754fd28f4c",
+      "remoteSha256": "927110ce3221e9a2395d6be01e8e319aaf341b8293f03ce2c8d03d754fd28f4c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/dior-small-lady-dior-black-us.html",
+      "status": 200,
+      "bytes": 23598,
+      "remoteBytes": 23598,
+      "sha256": "df507a13174de23bdf7883abbd521eb697d7d98d35e982e121af75c78c2c155e",
+      "remoteSha256": "df507a13174de23bdf7883abbd521eb697d7d98d35e982e121af75c78c2c155e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/diptyque-tam-dao-edp-75ml-tamdaop75cv1.html",
+      "status": 200,
+      "bytes": 22428,
+      "remoteBytes": 22428,
+      "sha256": "15ea32f5b6726a33d376320305bced0c1cda32952cbb8dd13c31b41138f1aa69",
+      "remoteSha256": "15ea32f5b6726a33d376320305bced0c1cda32952cbb8dd13c31b41138f1aa69",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/fendi-baguette-tobacco-ff-us.html",
+      "status": 200,
+      "bytes": 23216,
+      "remoteBytes": 23216,
+      "sha256": "51556d2d0cae63b3dbe32d72280142be198f3f9ed576148e9989cc5da3069983",
+      "remoteSha256": "51556d2d0cae63b3dbe32d72280142be198f3f9ed576148e9989cc5da3069983",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/galleria.html",
+      "status": 200,
+      "bytes": 14379,
+      "remoteBytes": 14379,
+      "sha256": "59bc414fa9a5cb0c9222f5a0cc964331563be415eaf955b4421abb47d23e0ae6",
+      "remoteSha256": "59bc414fa9a5cb0c9222f5a0cc964331563be415eaf955b4421abb47d23e0ae6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/gucci-bloom-edp-100ml-488830.html",
+      "status": 200,
+      "bytes": 21366,
+      "remoteBytes": 21366,
+      "sha256": "ecf2aac822049908de5d65b8080f169843413487802826af3e0db6cdd7559f4e",
+      "remoteSha256": "ecf2aac822049908de5d65b8080f169843413487802826af3e0db6cdd7559f4e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/gucci-flora-silk-carre-pink-us.html",
+      "status": 200,
+      "bytes": 17712,
+      "remoteBytes": 17712,
+      "sha256": "bdc12154d3efdbcc36328376ad424dbaf605b3a703d2a75a512a0f0d8912f81a",
+      "remoteSha256": "bdc12154d3efdbcc36328376ad424dbaf605b3a703d2a75a512a0f0d8912f81a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/gucci-jackie-small-black-gg-us.html",
+      "status": 200,
+      "bytes": 23418,
+      "remoteBytes": 23418,
+      "sha256": "7c12c16bfdb6782510af0ae3f920d81c2706ea91874c32f8fe659b133e194ebf",
+      "remoteSha256": "7c12c16bfdb6782510af0ae3f920d81c2706ea91874c32f8fe659b133e194ebf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-cape-cod-41-etoupe-w044350ww00.html",
+      "status": 200,
+      "bytes": 17461,
+      "remoteBytes": 17461,
+      "sha256": "ae191f2b312c066dcc019054a31777f862fdea4cde4882b299e966d99f121e01",
+      "remoteSha256": "ae191f2b312c066dcc019054a31777f862fdea4cde4882b299e966d99f121e01",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-heure-h-medium-etoupe-w404223ww00.html",
+      "status": 200,
+      "bytes": 17575,
+      "remoteBytes": 17575,
+      "sha256": "d07d0df53ea551bb1fb2e8336f135eced15816b7fad03c7d9f090f7642e2e91d",
+      "remoteSha256": "d07d0df53ea551bb1fb2e8336f135eced15816b7fad03c7d9f090f7642e2e91d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-please-hold-line-90-blue-us.html",
+      "status": 200,
+      "bytes": 17075,
+      "remoteBytes": 17075,
+      "sha256": "53af07b4b9a072c7086a77ad8ac46535d74d737f4b79a46842d020907e94997a",
+      "remoteSha256": "53af07b4b9a072c7086a77ad8ac46535d74d737f4b79a46842d020907e94997a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hermes-terre-edt-338oz-v107188v0.html",
+      "status": 200,
+      "bytes": 21325,
+      "remoteBytes": 21325,
+      "sha256": "eab11bafb97adaadde8ef2995e754af1d5d91967feea3ee3da60cf64fc84b4ce",
+      "remoteSha256": "eab11bafb97adaadde8ef2995e754af1d5d91967feea3ee3da60cf64fc84b4ce",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/horsebit-loafer.html",
+      "status": 200,
+      "bytes": 14718,
+      "remoteBytes": 14718,
+      "sha256": "c05b2855571d0ff2fc95bb9d6cfa4180ed86ca1d4862584bcfa280bc8e731e8e",
+      "remoteSha256": "c05b2855571d0ff2fc95bb9d6cfa4180ed86ca1d4862584bcfa280bc8e731e8e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/hublot-tributo-white-gold-38-262-wx-6870-rx-mdm.html",
+      "status": 200,
+      "bytes": 17733,
+      "remoteBytes": 17733,
+      "sha256": "6700a8f50c614c7784c8a2eb150019cc9c18fa7f79057c3ef477d204b568f632",
+      "remoteSha256": "6700a8f50c614c7784c8a2eb150019cc9c18fa7f79057c3ef477d204b568f632",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jackie.html",
+      "status": 200,
+      "bytes": 14416,
+      "remoteBytes": 14416,
+      "sha256": "13078ca8239ed99b149ba1aa0b42620e0d24070fce3c2dc2414d7f045b834553",
+      "remoteSha256": "13078ca8239ed99b149ba1aa0b42620e0d24070fce3c2dc2414d7f045b834553",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2022-cartier-love-classic-bracelet.html",
+      "status": 200,
+      "bytes": 18130,
+      "remoteBytes": 18130,
+      "sha256": "7989a8c3e6fbbd2b5fa5758d258e18e408719c78a8d308a9b888fb288d7b7319",
+      "remoteSha256": "7989a8c3e6fbbd2b5fa5758d258e18e408719c78a8d308a9b888fb288d7b7319",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2022-david-yurman-classic-cable.html",
+      "status": 200,
+      "bytes": 18372,
+      "remoteBytes": 18372,
+      "sha256": "5059e83a42c772b409faf0da0bc79fe8619909f2bea18cf116d3e68e213b609c",
+      "remoteSha256": "5059e83a42c772b409faf0da0bc79fe8619909f2bea18cf116d3e68e213b609c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2022-fendace-hoop-earrings.html",
+      "status": 200,
+      "bytes": 19193,
+      "remoteBytes": 19193,
+      "sha256": "8110fefd09484ae4e580bd35d214b1438ffb2ad8906eeb59df04a20347a14b07",
+      "remoteSha256": "8110fefd09484ae4e580bd35d214b1438ffb2ad8906eeb59df04a20347a14b07",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2022-tiffany-arsham-lock-ensemble.html",
+      "status": 200,
+      "bytes": 19663,
+      "remoteBytes": 19663,
+      "sha256": "f7e832b0d3c62a09e30186f64fa67f47d49499ab8e5dc0d7ddc56e6ede6cd9a2",
+      "remoteSha256": "f7e832b0d3c62a09e30186f64fa67f47d49499ab8e5dc0d7ddc56e6ede6cd9a2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2022-tiffany-hardwear-bracelet.html",
+      "status": 200,
+      "bytes": 18283,
+      "remoteBytes": 18283,
+      "sha256": "de551f4874d8b36fd4cfeeef3ce890b6a42e606d33b9dbe84f226b5c64a62e32",
+      "remoteSha256": "de551f4874d8b36fd4cfeeef3ce890b6a42e606d33b9dbe84f226b5c64a62e32",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2022-vca-alhambra-mother-pearl-bracelet.html",
+      "status": 200,
+      "bytes": 19258,
+      "remoteBytes": 19258,
+      "sha256": "6f4761472dd9b8ca32c64bc82aeb0d10fc7315d08d48446d8d0599324157bfa6",
+      "remoteSha256": "6f4761472dd9b8ca32c64bc82aeb0d10fc7315d08d48446d8d0599324157bfa6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2023-cartier-juste-un-clou-small.html",
+      "status": 200,
+      "bytes": 17861,
+      "remoteBytes": 17861,
+      "sha256": "294c27aaec1682b705decea7a8bc86987d31e40f10b931d7a9e7e8e0398a42c3",
+      "remoteSha256": "294c27aaec1682b705decea7a8bc86987d31e40f10b931d7a9e7e8e0398a42c3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2023-cartier-love-small-ring.html",
+      "status": 200,
+      "bytes": 17810,
+      "remoteBytes": 17810,
+      "sha256": "d58c18fd51c126de96caf6f40433ddb86fd34e2d5b1aa3325637828bf43d293e",
+      "remoteSha256": "d58c18fd51c126de96caf6f40433ddb86fd34e2d5b1aa3325637828bf43d293e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2023-chanel-coco-crush-ring.html",
+      "status": 200,
+      "bytes": 17796,
+      "remoteBytes": 17796,
+      "sha256": "ead06b60789f9919203fb597c8c7a47808171945fdd36b44ef360dac8b443a4d",
+      "remoteSha256": "ead06b60789f9919203fb597c8c7a47808171945fdd36b44ef360dac8b443a4d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2023-lv-kusama-pumpkin-bracelet.html",
+      "status": 200,
+      "bytes": 18879,
+      "remoteBytes": 18879,
+      "sha256": "35e32eed2709a8fa53cde8f9655a49c803c0c1c9ec57d91a30a962880f8dda0e",
+      "remoteSha256": "35e32eed2709a8fa53cde8f9655a49c803c0c1c9ec57d91a30a962880f8dda0e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2023-tiffany-lock-rose-bangle.html",
+      "status": 200,
+      "bytes": 18024,
+      "remoteBytes": 18024,
+      "sha256": "6ef891d6bf0682050e9973091825c50c4431ac797ca12e71fa450fd96d60cd9c",
+      "remoteSha256": "6ef891d6bf0682050e9973091825c50c4431ac797ca12e71fa450fd96d60cd9c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2023-tiffany-rose-lock-bangle.html",
+      "status": 200,
+      "bytes": 18800,
+      "remoteBytes": 18800,
+      "sha256": "7a28c6084754e9b31e22652d51e14f79832eff6c8416d4e3ee63a8fa86178a13",
+      "remoteSha256": "7a28c6084754e9b31e22652d51e14f79832eff6c8416d4e3ee63a8fa86178a13",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2024-bulgari-serpenti-viper-ring-rose-gold-45-46-362140.html",
+      "status": 200,
+      "bytes": 18287,
+      "remoteBytes": 18287,
+      "sha256": "58886101b20be7562f4783dbc26027cfac65467420d6820e67b0dcd365c8a5a4",
+      "remoteSha256": "58886101b20be7562f4783dbc26027cfac65467420d6820e67b0dcd365c8a5a4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2024-cartier-trinity-classic-ring-size53-b4234253.html",
+      "status": 200,
+      "bytes": 18458,
+      "remoteBytes": 18458,
+      "sha256": "ca09a8587cac583b682df1cd4c9dab8e98afb61c827402ceb41e36019c4bb687",
+      "remoteSha256": "ca09a8587cac583b682df1cd4c9dab8e98afb61c827402ceb41e36019c4bb687",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2024-chanel-coco-crush-ring-mini-beige-gold-j11785.html",
+      "status": 200,
+      "bytes": 18226,
+      "remoteBytes": 18226,
+      "sha256": "1d4d59688733534226c2a92a0786ce05c43a488ac3557408d93be541a9202b9c",
+      "remoteSha256": "1d4d59688733534226c2a92a0786ce05c43a488ac3557408d93be541a9202b9c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2024-fendi-frgmt-pokemon-earrings-gold.html",
+      "status": 200,
+      "bytes": 18989,
+      "remoteBytes": 18989,
+      "sha256": "6af69a8aac8bd1fe76a6ee4dfea55c7d2159128581a93171c2ac0f23b655963b",
+      "remoteSha256": "6af69a8aac8bd1fe76a6ee4dfea55c7d2159128581a93171c2ac0f23b655963b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2024-fendi-frgmt-ring-gold.html",
+      "status": 200,
+      "bytes": 18606,
+      "remoteBytes": 18606,
+      "sha256": "34b2d1b9808c01a377fedc76fab0e92dbab5a73f484ff5e72ed98fd2cd5a379c",
+      "remoteSha256": "34b2d1b9808c01a377fedc76fab0e92dbab5a73f484ff5e72ed98fd2cd5a379c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2024-tiffany-hardwear-small-link-medium-silver-60153085.html",
+      "status": 200,
+      "bytes": 18729,
+      "remoteBytes": 18729,
+      "sha256": "691846f3a75ce084ce1ba1683cc25733cb863d407e38138dcaaca989c0b70796",
+      "remoteSha256": "691846f3a75ce084ce1ba1683cc25733cb863d407e38138dcaaca989c0b70796",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2025-cartier-love-small-yellow-gold-size17.html",
+      "status": 200,
+      "bytes": 18862,
+      "remoteBytes": 18862,
+      "sha256": "ec678545169f0667e8f332fb7cdd988c87516f985a5e5957ea9d669a1fe13ec7",
+      "remoteSha256": "ec678545169f0667e8f332fb7cdd988c87516f985a5e5957ea9d669a1fe13ec7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2025-david-yurman-classic-cable-blue-topaz-diamonds.html",
+      "status": 200,
+      "bytes": 19175,
+      "remoteBytes": 19175,
+      "sha256": "16a49fbc27ac77c384f9ac1221ebad2c1b0057c140bde7b3aa7861f1370a2799",
+      "remoteSha256": "16a49fbc27ac77c384f9ac1221ebad2c1b0057c140bde7b3aa7861f1370a2799",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2025-hermes-clic-clac-h-blanc-rose-gold.html",
+      "status": 200,
+      "bytes": 18459,
+      "remoteBytes": 18459,
+      "sha256": "2ac3d6c0aab5a66158c3a99b17dce63f4ce5b08ccba20c0d34c43ea442a76fd8",
+      "remoteSha256": "2ac3d6c0aab5a66158c3a99b17dce63f4ce5b08ccba20c0d34c43ea442a76fd8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2025-louis-vuitton-murakami-superflat-earrings.html",
+      "status": 200,
+      "bytes": 19306,
+      "remoteBytes": 19306,
+      "sha256": "6039d312258a5e2d67150358b43bac3aa65b4f0c81b93bcb4030ad9814bad61a",
+      "remoteSha256": "6039d312258a5e2d67150358b43bac3aa65b4f0c81b93bcb4030ad9814bad61a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2025-swarovski-ariana-grande-heart-bracelet.html",
+      "status": 200,
+      "bytes": 19338,
+      "remoteBytes": 19338,
+      "sha256": "772f4ed988f5014f511f6f15b59cf539fc8c347761bebb1e74c77a8a9096242a",
+      "remoteSha256": "772f4ed988f5014f511f6f15b59cf539fc8c347761bebb1e74c77a8a9096242a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2025-van-cleef-vintage-alhambra-five-motifs-mother-of-pearl.html",
+      "status": 200,
+      "bytes": 19374,
+      "remoteBytes": 19374,
+      "sha256": "8f3d3be4330bfcaaf94081f9ce087a69ec89dec1da1e557fa6c90ac7949e6a6d",
+      "remoteSha256": "8f3d3be4330bfcaaf94081f9ce087a69ec89dec1da1e557fa6c90ac7949e6a6d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2026-boucheron-quatre-classique-xs.html",
+      "status": 200,
+      "bytes": 18787,
+      "remoteBytes": 18787,
+      "sha256": "3f0d401586be6f56e92b3fae8b0130cce10a0474eb9dc3a60a483beff255ee83",
+      "remoteSha256": "3f0d401586be6f56e92b3fae8b0130cce10a0474eb9dc3a60a483beff255ee83",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2026-pomellato-together-triple-band.html",
+      "status": 200,
+      "bytes": 18649,
+      "remoteBytes": 18649,
+      "sha256": "727c16fc93b8b7b72acfa6c3111d89d4646ce40559d7573657586c50a66ba337",
+      "remoteSha256": "727c16fc93b8b7b72acfa6c3111d89d4646ce40559d7573657586c50a66ba337",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2026-swarovski-ariana-dragonfly-bangle.html",
+      "status": 200,
+      "bytes": 19847,
+      "remoteBytes": 19847,
+      "sha256": "11d8aa2df998cf1a4852e71bca0783715e6e8932fb941c89769207a48b2aa275",
+      "remoteSha256": "11d8aa2df998cf1a4852e71bca0783715e6e8932fb941c89769207a48b2aa275",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2026-swarovski-ariana-dragonfly-earrings.html",
+      "status": 200,
+      "bytes": 19999,
+      "remoteBytes": 19999,
+      "sha256": "8ef24b28b2be6daff9942ca6a1461f1b5f2b43855b909c7d0f0d7e5ca7cc6d77",
+      "remoteSha256": "8ef24b28b2be6daff9942ca6a1461f1b5f2b43855b909c7d0f0d7e5ca7cc6d77",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2026-tiffany-hardwear-medium-earrings-yellow-gold.html",
+      "status": 200,
+      "bytes": 18998,
+      "remoteBytes": 18998,
+      "sha256": "6c54b917874024f4d3b7dd8bb197c94d6e50be693615a228802a7e6518df0bd4",
+      "remoteSha256": "6c54b917874024f4d3b7dd8bb197c94d6e50be693615a228802a7e6518df0bd4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jewelry-2026-tiffany-hardwear-micro-yellow-gold.html",
+      "status": 200,
+      "bytes": 18898,
+      "remoteBytes": 18898,
+      "sha256": "bacf9ff798d00e62900da317e7aad31dd8aff626142a14e2b19c11fe0f777627",
+      "remoteSha256": "bacf9ff798d00e62900da317e7aad31dd8aff626142a14e2b19c11fe0f777627",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jo-malone-wood-sage-sea-salt-cologne-100ml-l41501.html",
+      "status": 200,
+      "bytes": 21593,
+      "remoteBytes": 21593,
+      "sha256": "6ce206921ceb98fb72570e5d6ad148e83151888671d9ce8f2c02ff6fe7727be5",
+      "remoteSha256": "6ce206921ceb98fb72570e5d6ad148e83151888671d9ce8f2c02ff6fe7727be5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/jodie.html",
+      "status": 200,
+      "bytes": 14132,
+      "remoteBytes": 14132,
+      "sha256": "c942ec3dbb55eccfa4a02cc64257542dce002b85c5e33b69aa68cf970f6440fb",
+      "remoteSha256": "c942ec3dbb55eccfa4a02cc64257542dce002b85c5e33b69aa68cf970f6440fb",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/juste-un-clou.html",
+      "status": 200,
+      "bytes": 14804,
+      "remoteBytes": 14804,
+      "sha256": "ce95e2b0654349415eb16f313c35c71229c3e3089cd533206a7582aaa13509cf",
+      "remoteSha256": "ce95e2b0654349415eb16f313c35c71229c3e3089cd533206a7582aaa13509cf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/kelly.html",
+      "status": 200,
+      "bytes": 14185,
+      "remoteBytes": 14185,
+      "sha256": "78b2e7396542cd5080609ea276736103ac5e20878d8ad3960a448bd63f725f26",
+      "remoteSha256": "78b2e7396542cd5080609ea276736103ac5e20878d8ad3960a448bd63f725f26",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/lady-dior.html",
+      "status": 200,
+      "bytes": 14399,
+      "remoteBytes": 14399,
+      "sha256": "44b02359a67e2bc16a4ff7b32d593518e5af963f5b0980a772df0614e2113143",
+      "remoteSha256": "44b02359a67e2bc16a4ff7b32d593518e5af963f5b0980a772df0614e2113143",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/le-labo-santal-33-edp-100ml-100ps33100.html",
+      "status": 200,
+      "bytes": 22435,
+      "remoteBytes": 22435,
+      "sha256": "ad86c54b7133ec299d437ad4c1b696807e0d76752133568ebd65de8d7dd11978",
+      "remoteSha256": "ad86c54b7133ec299d437ad4c1b696807e0d76752133568ebd65de8d7dd11978",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/loewe-amazona180-large-black-a039asrx02.html",
+      "status": 200,
+      "bytes": 23100,
+      "remoteBytes": 23100,
+      "sha256": "e7995779915c5476ecb15eb02e226a8f6e749fdaa81b59189509544217bbae65",
+      "remoteSha256": "e7995779915c5476ecb15eb02e226a8f6e749fdaa81b59189509544217bbae65",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/louis-vuitton-speedy20-green-m27530.html",
+      "status": 200,
+      "bytes": 23479,
+      "remoteBytes": 23479,
+      "sha256": "ffbfaf4026bde202ea2d302eb104cf3c602fed5c84139fb798f4558e93adaf5b",
+      "remoteSha256": "ffbfaf4026bde202ea2d302eb104cf3c602fed5c84139fb798f4558e93adaf5b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/love.html",
+      "status": 200,
+      "bytes": 14627,
+      "remoteBytes": 14627,
+      "sha256": "e50aaca2452fe234811e9e7ce9f87e96f2708ba437bb842c7f5f5bc797b46603",
+      "remoteSha256": "e50aaca2452fe234811e9e7ce9f87e96f2708ba437bb842c7f5f5bc797b46603",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/mfk-baccarat-rouge-540-edp-70ml-ra12232.html",
+      "status": 200,
+      "bytes": 22068,
+      "remoteBytes": 22068,
+      "sha256": "cb9760164b49dde1fd3de4bba814d7cc1df5bf53f830e98a4bda7fa83984d325",
+      "remoteSha256": "cb9760164b49dde1fd3de4bba814d7cc1df5bf53f830e98a4bda7fa83984d325",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/miu-miu-wander-black-5bc125-an88.html",
+      "status": 200,
+      "bytes": 23233,
+      "remoteBytes": 23233,
+      "sha256": "cdace12f9d0f970f57013f13f79b640f724f1f3690413244def7c06201de5f89",
+      "remoteSha256": "cdace12f9d0f970f57013f13f79b640f724f1f3690413244def7c06201de5f89",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/moynat-hotel-hobo-brown-ci3625-0760.html",
+      "status": 200,
+      "bytes": 23607,
+      "remoteBytes": 23607,
+      "sha256": "08e4b1be5b5e5bc60b1455cbd33299e1d4754aac7f47b85a4f0add6f41f8c219",
+      "remoteSha256": "08e4b1be5b5e5bc60b1455cbd33299e1d4754aac7f47b85a4f0add6f41f8c219",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/moynat-hotel-silk-scarf-70-multicolor-us.html",
+      "status": 200,
+      "bytes": 17111,
+      "remoteBytes": 17111,
+      "sha256": "ae4326056860a2617561b9485c402fd4b28a42ea6501b5b946b4b994e616edc3",
+      "remoteSha256": "ae4326056860a2617561b9485c402fd4b28a42ea6501b5b946b4b994e616edc3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2022-adidas-gucci-gourmette.html",
+      "status": 200,
+      "bytes": 19158,
+      "remoteBytes": 19158,
+      "sha256": "c938bf8516db42fb0f86efcb08469600d0d4975f4b026ebe1898aa405adfb801",
+      "remoteSha256": "c938bf8516db42fb0f86efcb08469600d0d4975f4b026ebe1898aa405adfb801",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2022-cartier-love-pendant.html",
+      "status": 200,
+      "bytes": 17605,
+      "remoteBytes": 17605,
+      "sha256": "4b974f4f358692cf3d0a477987f4536761d372a6932950290eaf7888b5c4355c",
+      "remoteSha256": "4b974f4f358692cf3d0a477987f4536761d372a6932950290eaf7888b5c4355c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2022-david-yurman-cable-linked.html",
+      "status": 200,
+      "bytes": 18102,
+      "remoteBytes": 18102,
+      "sha256": "2c4807c2653a1983fc06d04097fd271667af84c1bec9d519826cc4ffb39dfe67",
+      "remoteSha256": "2c4807c2653a1983fc06d04097fd271667af84c1bec9d519826cc4ffb39dfe67",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2022-fendace-chain-necklace.html",
+      "status": 200,
+      "bytes": 19123,
+      "remoteBytes": 19123,
+      "sha256": "154af52fbe16cdcdea23ccd1362b9f64913814b72c2cf94672682d214ba48d59",
+      "remoteSha256": "154af52fbe16cdcdea23ccd1362b9f64913814b72c2cf94672682d214ba48d59",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2022-tiffany-hardwear-necklace.html",
+      "status": 200,
+      "bytes": 18196,
+      "remoteBytes": 18196,
+      "sha256": "ea5fc21729b99837e48e774a66c9a304cb078d04196b929033479c162fc8ff69",
+      "remoteSha256": "ea5fc21729b99837e48e774a66c9a304cb078d04196b929033479c162fc8ff69",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2022-vca-alhambra-mother-pearl.html",
+      "status": 200,
+      "bytes": 18333,
+      "remoteBytes": 18333,
+      "sha256": "58e50bf9b258c17879f9e37e0b11a424b29b7524d452f17dc9e45857c54d5646",
+      "remoteSha256": "58e50bf9b258c17879f9e37e0b11a424b29b7524d452f17dc9e45857c54d5646",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2023-chanel-coco-crush-pendant.html",
+      "status": 200,
+      "bytes": 17917,
+      "remoteBytes": 17917,
+      "sha256": "d7dc5aef7099e68373a101693c7c08083912c73f478b5527bf5349955e6cef1a",
+      "remoteSha256": "d7dc5aef7099e68373a101693c7c08083912c73f478b5527bf5349955e6cef1a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2023-tiffany-arsham-pokemon-pikachu.html",
+      "status": 200,
+      "bytes": 19780,
+      "remoteBytes": 19780,
+      "sha256": "c7a44a67ca95dc0fc796aea60bd85b1ba07259d0e380c4585027393431dcc46e",
+      "remoteSha256": "c7a44a67ca95dc0fc796aea60bd85b1ba07259d0e380c4585027393431dcc46e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2023-tiffany-lock-rose-diamond.html",
+      "status": 200,
+      "bytes": 18437,
+      "remoteBytes": 18437,
+      "sha256": "cacb025b7692757b5f25dc4a84a8440c06dfe32d0f0da5531cd4911c5ff17247",
+      "remoteSha256": "cacb025b7692757b5f25dc4a84a8440c06dfe32d0f0da5531cd4911c5ff17247",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2023-tiffany-rose-lock-pendant.html",
+      "status": 200,
+      "bytes": 19024,
+      "remoteBytes": 19024,
+      "sha256": "7e181a860c3afc788917434def6e9db212441850dc5e12d43f00e0a58cb3bf65",
+      "remoteSha256": "7e181a860c3afc788917434def6e9db212441850dc5e12d43f00e0a58cb3bf65",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2023-tiffany-t-smile.html",
+      "status": 200,
+      "bytes": 18137,
+      "remoteBytes": 18137,
+      "sha256": "1fd5f3e539ea13f6beaa1cf22fd29ab05318e4d30dd35b8725d0e222fcfed3d7",
+      "remoteSha256": "1fd5f3e539ea13f6beaa1cf22fd29ab05318e4d30dd35b8725d0e222fcfed3d7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2023-vca-alhambra-onyx.html",
+      "status": 200,
+      "bytes": 18513,
+      "remoteBytes": 18513,
+      "sha256": "c341bbf8ba45350f111886c67a6dbe43711f8b657b7c0c3714486dd03db44550",
+      "remoteSha256": "c341bbf8ba45350f111886c67a6dbe43711f8b657b7c0c3714486dd03db44550",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2024-bulgari-bzero1-necklace-white-gold-352815.html",
+      "status": 200,
+      "bytes": 17977,
+      "remoteBytes": 17977,
+      "sha256": "bc7b02b47e3e117179985cc1394f8257a8729e6e5c619c9d41afadedb6162d9d",
+      "remoteSha256": "bc7b02b47e3e117179985cc1394f8257a8729e6e5c619c9d41afadedb6162d9d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2024-chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 18365,
+      "remoteBytes": 18365,
+      "sha256": "4b2fe786637d194626af27224f9e72df49ce6f42b992c47421993501f9feee7e",
+      "remoteSha256": "4b2fe786637d194626af27224f9e72df49ce6f42b992c47421993501f9feee7e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2024-fendi-frgmt-pokemon-pokeball-necklace.html",
+      "status": 200,
+      "bytes": 18982,
+      "remoteBytes": 18982,
+      "sha256": "48b4a78dce168fc8cb2afabb2c8d089c4d3bac536edc89716ed83fba7dc52072",
+      "remoteSha256": "48b4a78dce168fc8cb2afabb2c8d089c4d3bac536edc89716ed83fba7dc52072",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2024-tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 18565,
+      "remoteBytes": 18565,
+      "sha256": "ddd15be6926a1b735554d3176ec89f847111713c45e9ae871e895c0f878b6bb2",
+      "remoteSha256": "ddd15be6926a1b735554d3176ec89f847111713c45e9ae871e895c0f878b6bb2",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2024-van-cleef-holiday-guilloche-rose-white-gold.html",
+      "status": 200,
+      "bytes": 19704,
+      "remoteBytes": 19704,
+      "sha256": "44a3ef5f72badfeb503706d2e3f0700235c9e9d5eba75b60adf4a6ae016ad3b9",
+      "remoteSha256": "44a3ef5f72badfeb503706d2e3f0700235c9e9d5eba75b60adf4a6ae016ad3b9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2024-van-cleef-vintage-alhambra-mother-of-pearl.html",
+      "status": 200,
+      "bytes": 19599,
+      "remoteBytes": 19599,
+      "sha256": "be5ece890e32ed185c2f03fed48512d620911c7dc963c51b5d3df8fd3a7fdead",
+      "remoteSha256": "be5ece890e32ed185c2f03fed48512d620911c7dc963c51b5d3df8fd3a7fdead",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2025-bulgari-divas-dream-mother-of-pearl-diamonds.html",
+      "status": 200,
+      "bytes": 18637,
+      "remoteBytes": 18637,
+      "sha256": "63290217b9934c8a327276ee85196bbbcf3f5cd95a1fab88d413ca85c602e52f",
+      "remoteSha256": "63290217b9934c8a327276ee85196bbbcf3f5cd95a1fab88d413ca85c602e52f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2025-chanel-coco-crush-necklace-small-beige-gold-j12306.html",
+      "status": 200,
+      "bytes": 18359,
+      "remoteBytes": 18359,
+      "sha256": "6fbf7ceb0db27ab16d3605fa49aeeefb2e4419bf3930150d53e97817079aa893",
+      "remoteSha256": "6fbf7ceb0db27ab16d3605fa49aeeefb2e4419bf3930150d53e97817079aa893",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2025-gucci-trademark-heart-silver.html",
+      "status": 200,
+      "bytes": 18440,
+      "remoteBytes": 18440,
+      "sha256": "87637ceba68f83e1a1107b733fc0615da15df297db739569fec279b3b19efed6",
+      "remoteSha256": "87637ceba68f83e1a1107b733fc0615da15df297db739569fec279b3b19efed6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2025-louis-vuitton-murakami-superflat-necklace.html",
+      "status": 200,
+      "bytes": 19379,
+      "remoteBytes": 19379,
+      "sha256": "847d11b50b70d7d44e99771120c40c0d26848cb8abc6e75fd92981b81c3067e1",
+      "remoteSha256": "847d11b50b70d7d44e99771120c40c0d26848cb8abc6e75fd92981b81c3067e1",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2025-swarovski-ariana-grande-heart-necklace.html",
+      "status": 200,
+      "bytes": 19242,
+      "remoteBytes": 19242,
+      "sha256": "480daa76341dda7b76d4d12a8ab39ff9b89844f73df4093c0ac60ef5655848f0",
+      "remoteSha256": "480daa76341dda7b76d4d12a8ab39ff9b89844f73df4093c0ac60ef5655848f0",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2025-tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 18595,
+      "remoteBytes": 18595,
+      "sha256": "eca548d56f4e2bc8953259f44ef90000fbe78b2e175b75a08ccd95a6fd8272db",
+      "remoteSha256": "eca548d56f4e2bc8953259f44ef90000fbe78b2e175b75a08ccd95a6fd8272db",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2026-bulgari-serpenti-viper-yellow-gold.html",
+      "status": 200,
+      "bytes": 18518,
+      "remoteBytes": 18518,
+      "sha256": "954a111ec84b9c18518d67dc0ebc52fae8be57fa6f7eec33079d2a580f2edd66",
+      "remoteSha256": "954a111ec84b9c18518d67dc0ebc52fae8be57fa6f7eec33079d2a580f2edd66",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2026-fred-force10-rise-yellow-gold.html",
+      "status": 200,
+      "bytes": 19332,
+      "remoteBytes": 19332,
+      "sha256": "1f61a17bca8e0816b6c3fcd5724ca8ef147db556715cb303a83042538c79dda3",
+      "remoteSha256": "1f61a17bca8e0816b6c3fcd5724ca8ef147db556715cb303a83042538c79dda3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2026-swarovski-ariana-dragonfly-pendant.html",
+      "status": 200,
+      "bytes": 19957,
+      "remoteBytes": 19957,
+      "sha256": "08ca03ad4a1afc84fd185051d21a47bbbdcbc3480b8982c460720f78ce88c238",
+      "remoteSha256": "08ca03ad4a1afc84fd185051d21a47bbbdcbc3480b8982c460720f78ce88c238",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2026-swarovski-ariana-dragonfly-y.html",
+      "status": 200,
+      "bytes": 20189,
+      "remoteBytes": 20189,
+      "sha256": "987dd221b8935fa99cf1679ed67fb3115dc9aa74b6d7500661a50db9653dad80",
+      "remoteSha256": "987dd221b8935fa99cf1679ed67fb3115dc9aa74b6d7500661a50db9653dad80",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2026-tiffany-hardwear-double-link-yellow-gold.html",
+      "status": 200,
+      "bytes": 19341,
+      "remoteBytes": 19341,
+      "sha256": "20de7898c08b320bdae787340caaa4eb6f1ab9646a12db29f44e931ab0089a24",
+      "remoteSha256": "20de7898c08b320bdae787340caaa4eb6f1ab9646a12db29f44e931ab0089a24",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/necklace-2026-tiffany-hardwear-medium-yellow-gold.html",
+      "status": 200,
+      "bytes": 19089,
+      "remoteBytes": 19089,
+      "sha256": "2123c647fad733433948c596fb6b4f46b1e3b3d2824112713d89adaef91b8b19",
+      "remoteSha256": "2123c647fad733433948c596fb6b4f46b1e3b3d2824112713d89adaef91b8b19",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/no5.html",
+      "status": 200,
+      "bytes": 13308,
+      "remoteBytes": 13308,
+      "sha256": "eef6e10cc32e3618414ed77b2e893d0aaee2d7ba1211c1af4c89f63571a7e67b",
+      "remoteSha256": "eef6e10cc32e3618414ed77b2e893d0aaee2d7ba1211c1af4c89f63571a7e67b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/prada-galleria-small-black-leather-us.html",
+      "status": 200,
+      "bytes": 23287,
+      "remoteBytes": 23287,
+      "sha256": "27f779f93619f78d0bffb1c7188ee1f13d639393d087b122c14f6cd1c362cfc4",
+      "remoteSha256": "27f779f93619f78d0bffb1c7188ee1f13d639393d087b122c14f6cd1c362cfc4",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/prada-paradoxe-edp-90ml-1a1351.html",
+      "status": 200,
+      "bytes": 21518,
+      "remoteBytes": 21518,
+      "sha256": "beffff3197cf2038d007d947a20079c675d85228513105dbcfdfbccd48d8df6b",
+      "remoteSha256": "beffff3197cf2038d007d947a20079c675d85228513105dbcfdfbccd48d8df6b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/prada-triangle-silk-scarf-55-alabaster-us.html",
+      "status": 200,
+      "bytes": 17151,
+      "remoteBytes": 17151,
+      "sha256": "87d87b95a820774b0178b5814086f3370e08003880f8bf3675e8e5de5d73dfc9",
+      "remoteSha256": "87d87b95a820774b0178b5814086f3370e08003880f8bf3675e8e5de5d73dfc9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/serpenti.html",
+      "status": 200,
+      "bytes": 14654,
+      "remoteBytes": 14654,
+      "sha256": "6415e4625f04b2a74b32648c6a17dc4c608a4a6fd55678e82c9638a8cd9c1791",
+      "remoteSha256": "6415e4625f04b2a74b32648c6a17dc4c608a4a6fd55678e82c9638a8cd9c1791",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/speedmaster.html",
+      "status": 200,
+      "bytes": 13353,
+      "remoteBytes": 13353,
+      "sha256": "af78b70974e1d282776ff454c58d50432a3d56cf6bb9e8930e4f42e3a543754f",
+      "remoteSha256": "af78b70974e1d282776ff454c58d50432a3d56cf6bb9e8930e4f42e3a543754f",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/speedy.html",
+      "status": 200,
+      "bytes": 14594,
+      "remoteBytes": 14594,
+      "sha256": "b5c5b594e30608bf9e6fb05783dc4611b31d7604553d5920ea9a4e09d65b193d",
+      "remoteSha256": "b5c5b594e30608bf9e6fb05783dc4611b31d7604553d5920ea9a4e09d65b193d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/submariner.html",
+      "status": 200,
+      "bytes": 13266,
+      "remoteBytes": 13266,
+      "sha256": "2c5f3293aa0f24069f39227f5754f75f8e35eeab1c7a2288692c9025bf174be5",
+      "remoteSha256": "2c5f3293aa0f24069f39227f5754f75f8e35eeab1c7a2288692c9025bf174be5",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tank.html",
+      "status": 200,
+      "bytes": 14230,
+      "remoteBytes": 14230,
+      "sha256": "b15585f132d5a8c64a28d3253dac43eef5f0062e731f43c1a8bca3e626c71082",
+      "remoteSha256": "b15585f132d5a8c64a28d3253dac43eef5f0062e731f43c1a8bca3e626c71082",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/the-row-soft-margaux15-black-w1255l133blpl.html",
+      "status": 200,
+      "bytes": 23223,
+      "remoteBytes": 23223,
+      "sha256": "8c409e623516bbbe759b56860efe854f5e59facfedcf57ee3784f8b01bcc7865",
+      "remoteSha256": "8c409e623516bbbe759b56860efe854f5e59facfedcf57ee3784f8b01bcc7865",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-hardwear-small-link-medium-silver-60153085.html",
+      "status": 200,
+      "bytes": 20988,
+      "remoteBytes": 20988,
+      "sha256": "b6ceb9f110f560cd84a107cdd5c6fe86eb14848425b2ba20d8d5c1ee69b52c77",
+      "remoteSha256": "b6ceb9f110f560cd84a107cdd5c6fe86eb14848425b2ba20d8d5c1ee69b52c77",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-keys.html",
+      "status": 200,
+      "bytes": 14805,
+      "remoteBytes": 14805,
+      "sha256": "cab5ac1f378713d48178b713848e17869385bc4898ef27154f01c7890466ddf7",
+      "remoteSha256": "cab5ac1f378713d48178b713848e17869385bc4898ef27154f01c7890466ddf7",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-return-mini-heart-tag-sterling-silver-1154188192.html",
+      "status": 200,
+      "bytes": 21902,
+      "remoteBytes": 21902,
+      "sha256": "ad3acf33709638f81a2a21a93e2bc9170c8cf7c8218f41e83333f154e1b78a0e",
+      "remoteSha256": "ad3acf33709638f81a2a21a93e2bc9170c8cf7c8218f41e83333f154e1b78a0e",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-t-smile-small-yellow-gold-60011679.html",
+      "status": 200,
+      "bytes": 21449,
+      "remoteBytes": 21449,
+      "sha256": "38a186833d2b5d8b98708f0bfee867fb91008ee336e87d7bb586ef887a421ad6",
+      "remoteSha256": "38a186833d2b5d8b98708f0bfee867fb91008ee336e87d7bb586ef887a421ad6",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/tiffany-t.html",
+      "status": 200,
+      "bytes": 14945,
+      "remoteBytes": 14945,
+      "sha256": "064788c796ac148102578a4351418f798786c7f1579de3e4f4d80da9d546422a",
+      "remoteSha256": "064788c796ac148102578a4351418f798786c7f1579de3e4f4d80da9d546422a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/trinity.html",
+      "status": 200,
+      "bytes": 14704,
+      "remoteBytes": 14704,
+      "sha256": "56c635f8263039f7f4ee3ddffa20b8cce795670b61741c4eecafc04c5de108e8",
+      "remoteSha256": "56c635f8263039f7f4ee3ddffa20b8cce795670b61741c4eecafc04c5de108e8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/item/triomphe-sunglasses.html",
+      "status": 200,
+      "bytes": 14005,
+      "remoteBytes": 14005,
+      "sha256": "f3bd0f822cf1d72201f17b3f49b7c2441a17ac69da35cdd69cc20dfa1666f47b",
+      "remoteSha256": "f3bd0f822cf1d72201f17b3f49b7c2441a17ac69da35cdd69cc20dfa1666f47b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/jewelry-by-year.html",
+      "status": 200,
+      "bytes": 49254,
+      "remoteBytes": 49254,
+      "sha256": "b708435f5f2bb9e111200e7425807fc527521e2000c70f353c1c03917993dce9",
+      "remoteSha256": "b708435f5f2bb9e111200e7425807fc527521e2000c70f353c1c03917993dce9",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/jewelry.html",
+      "status": 200,
+      "bytes": 13677,
+      "remoteBytes": 13677,
+      "sha256": "a4d238939f9f9657720eed8f1c0a001f101544ad9443a357decf3ae797432654",
+      "remoteSha256": "a4d238939f9f9657720eed8f1c0a001f101544ad9443a357decf3ae797432654",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-01.html",
+      "status": 200,
+      "bytes": 16409,
+      "remoteBytes": 16409,
+      "sha256": "733ca72205e79a2668dab6f7a2fb2f5896cd5f0ad6b202cacc40d60db42bf2ac",
+      "remoteSha256": "733ca72205e79a2668dab6f7a2fb2f5896cd5f0ad6b202cacc40d60db42bf2ac",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-02.html",
+      "status": 200,
+      "bytes": 16107,
+      "remoteBytes": 16107,
+      "sha256": "d1705ddcb4269076e70b25ec3b15dda188339e46225f93f12032fa083df57d15",
+      "remoteSha256": "d1705ddcb4269076e70b25ec3b15dda188339e46225f93f12032fa083df57d15",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-03.html",
+      "status": 200,
+      "bytes": 16987,
+      "remoteBytes": 16987,
+      "sha256": "d87f51b313f402b95f0f5e57efb39a053f70513caf346251c376a5e587a3967a",
+      "remoteSha256": "d87f51b313f402b95f0f5e57efb39a053f70513caf346251c376a5e587a3967a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-04.html",
+      "status": 200,
+      "bytes": 16522,
+      "remoteBytes": 16522,
+      "sha256": "2a5e9d94fa2c1defd6f9871a8c87c8b0055e9afe7725f3ec04cfdf7e8fcf4c31",
+      "remoteSha256": "2a5e9d94fa2c1defd6f9871a8c87c8b0055e9afe7725f3ec04cfdf7e8fcf4c31",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-05.html",
+      "status": 200,
+      "bytes": 16831,
+      "remoteBytes": 16831,
+      "sha256": "cecc9e4f6f6be984bdace49396b93b8aa22657d149be02807177b4057790994a",
+      "remoteSha256": "cecc9e4f6f6be984bdace49396b93b8aa22657d149be02807177b4057790994a",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-06.html",
+      "status": 200,
+      "bytes": 16436,
+      "remoteBytes": 16436,
+      "sha256": "48e4b3424882dadc286c179a70e9cf67e2bbe1626945c34d2345a97ba5bb2e71",
+      "remoteSha256": "48e4b3424882dadc286c179a70e9cf67e2bbe1626945c34d2345a97ba5bb2e71",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-07.html",
+      "status": 200,
+      "bytes": 16168,
+      "remoteBytes": 16168,
+      "sha256": "8dab9a4e0d94bb71d48310b4591213cd320a188d644217c50df9f96a26b886bf",
+      "remoteSha256": "8dab9a4e0d94bb71d48310b4591213cd320a188d644217c50df9f96a26b886bf",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-08.html",
+      "status": 200,
+      "bytes": 16388,
+      "remoteBytes": 16388,
+      "sha256": "8933aa253ec79d9943f6847ff06bcf3d0615082e9c1602b18fa1075792434781",
+      "remoteSha256": "8933aa253ec79d9943f6847ff06bcf3d0615082e9c1602b18fa1075792434781",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-09.html",
+      "status": 200,
+      "bytes": 16564,
+      "remoteBytes": 16564,
+      "sha256": "fa997eabd8bc5933819be09c925548fbbab4715b1a95cf0b1f36c4b740164e64",
+      "remoteSha256": "fa997eabd8bc5933819be09c925548fbbab4715b1a95cf0b1f36c4b740164e64",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-10.html",
+      "status": 200,
+      "bytes": 16742,
+      "remoteBytes": 16742,
+      "sha256": "d5b1a8779e7633ff9567b9d6565b40ef14446550c14d66da9bba02bd9ebdf75c",
+      "remoteSha256": "d5b1a8779e7633ff9567b9d6565b40ef14446550c14d66da9bba02bd9ebdf75c",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-11.html",
+      "status": 200,
+      "bytes": 16626,
+      "remoteBytes": 16626,
+      "sha256": "d7c0ffe59c6e944c2ed14d3f7e3036c02ffcd09665459e4c1bacb2ff526775de",
+      "remoteSha256": "d7c0ffe59c6e944c2ed14d3f7e3036c02ffcd09665459e4c1bacb2ff526775de",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/mag/mag-12.html",
+      "status": 200,
+      "bytes": 16367,
+      "remoteBytes": 16367,
+      "sha256": "b226f092d04abe9d19bf7d5c8abd85a5751e39a804e0303b075bc80222c40f74",
+      "remoteSha256": "b226f092d04abe9d19bf7d5c8abd85a5751e39a804e0303b075bc80222c40f74",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/necklaces-by-year.html",
+      "status": 200,
+      "bytes": 50488,
+      "remoteBytes": 50488,
+      "sha256": "b91b9b9258da159f4218c3edf94802f664c3acec4dba6be6a9c18d27f6944ba8",
+      "remoteSha256": "b91b9b9258da159f4218c3edf94802f664c3acec4dba6be6a9c18d27f6944ba8",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/perfumery.html",
+      "status": 200,
+      "bytes": 67285,
+      "remoteBytes": 67285,
+      "sha256": "24ab7e162a2ad114a672550cdf203fcce5b8b843e8174d47bbe28c29c4da3dc3",
+      "remoteSha256": "24ab7e162a2ad114a672550cdf203fcce5b8b843e8174d47bbe28c29c4da3dc3",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/search.html",
+      "status": 200,
+      "bytes": 9426,
+      "remoteBytes": 9426,
+      "sha256": "e60a4f960d26601bd3bd0ead920648e8842dcd2271b685d4915ea7fc3f33a29d",
+      "remoteSha256": "e60a4f960d26601bd3bd0ead920648e8842dcd2271b685d4915ea7fc3f33a29d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/style/heiress.html",
+      "status": 200,
+      "bytes": 31153,
+      "remoteBytes": 31153,
+      "sha256": "3d793cad19e1134efcf02ca7b430745123c5b26361f860ac90dde86e01027a2d",
+      "remoteSha256": "3d793cad19e1134efcf02ca7b430745123c5b26361f860ac90dde86e01027a2d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/style/mob-wife.html",
+      "status": 200,
+      "bytes": 31852,
+      "remoteBytes": 31852,
+      "sha256": "3ad8b9bea052a13476f42cc5f39ff6c140ba052414dc947f4d3b25ed7842895b",
+      "remoteSha256": "3ad8b9bea052a13476f42cc5f39ff6c140ba052414dc947f4d3b25ed7842895b",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/style/napoleon-core.html",
+      "status": 200,
+      "bytes": 31933,
+      "remoteBytes": 31933,
+      "sha256": "6e37bb61b8ca0b5e07c94664e462e1951ac92986351466c62663ea0193cf9d0d",
+      "remoteSha256": "6e37bb61b8ca0b5e07c94664e462e1951ac92986351466c62663ea0193cf9d0d",
+      "exactByteMatch": true
+    },
+    {
+      "path": "zh/womens-style.html",
+      "status": 200,
+      "bytes": 45504,
+      "remoteBytes": 45504,
+      "sha256": "c49a28f1f5ecb60f6ac697083c2ab7852c9ba8485f19c776728f2243ab5cfa4e",
+      "remoteSha256": "c49a28f1f5ecb60f6ac697083c2ab7852c9ba8485f19c776728f2243ab5cfa4e",
+      "exactByteMatch": true
+    }
+  ]
+}

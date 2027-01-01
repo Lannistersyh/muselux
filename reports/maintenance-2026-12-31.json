@@ -1,0 +1,168 @@
+{
+  "automationId": "muselux",
+  "checkedAt": "2026-12-31",
+  "clientTimezone": "America/Los_Angeles",
+  "heartbeatUTC": "2027-01-01T01:07:30Z",
+  "focus": "bags",
+  "secondaryFocus": "monitored Prada Galleria (1BA896_2CYS_F0002_V_YO0), Prada Scarf 55 redirect (1FF004_2DTP_F0V4C), Loewe Lazy Crab 404 (A03918MX26-1104), and Diptyque Tam Dao (TAMDAOP75CV1)",
+  "updates": [
+    {
+      "productId": "alaia-le-teckel-medium-black-aa1s06033i061999u",
+      "collection": "style-edit",
+      "reference": "AA1S06033I061999U",
+      "name": "Le Teckel Medium Bag — Black Calfskin",
+      "currentUSD": 3050,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.maison-alaia.com/en-us/product/shoulder-bags/le-teckel-medium-bag-in-calfskin-AA1S06033I061999U.html",
+      "evidence": "tools/research/bags-review-2026-12-31.json",
+      "finding": "Direct static HTTP GET and ProductGroup/Product JSON-LD retrieved (HTTP 200). SKU AA1S06033I061999U remains USD 3,050.00 before tax with InStock Offer and HTTP 200 CDN primary image. Refreshed checkedAt, priceAsOf, and priceEvidence from 2026-12-23 to 2026-12-31."
+    },
+    {
+      "productId": "miu-miu-wander-black-5bc125-an88",
+      "collection": "style-edit",
+      "reference": "5BC125_AN88_F0002_V_OOY",
+      "name": "Wander Matelassé Nappa Leather Hobo Bag — Black",
+      "currentUSD": 3070,
+      "priceStatus": "live",
+      "availability": "InStock",
+      "source": "https://www.miumiu.com/us/en/p/wander-matelasse-nappa-leather-hobo-bag/5BC125_AN88_F0002_V_OOY",
+      "evidence": "tools/research/bags-review-2026-12-31.json",
+      "finding": "Direct static HTTP GET and ProductGroup variant JSON-LD retrieved (HTTP 200). SKU 5BC125_AN88_F0002_V_OOY remains USD 3,070 before tax with InStock Offer (prior USD 2,950 from 2026-10-29 kept in priceHistory). Refreshed checkedAt and priceEvidence from 2026-12-23 to 2026-12-31."
+    },
+    {
+      "productId": "loewe-amazona180-large-black-a039asrx02",
+      "collection": "style-edit and bag-years-2026 (bag-2026-loewe-amazona180-large-black)",
+      "reference": "A039ASRX02-1100",
+      "name": "Large Amazona 180 — Black Soft Calfskin",
+      "currentUSD": 5400,
+      "priceStatus": "live",
+      "availability": "mixed embedded flags (productStock 'In stock', c_LW_availability false); no stock claim made",
+      "source": "https://www.loewe.com/usa/en/women/bags/amazona/large-amazona-180-bag-in-soft-calfskin/A039ASRX02-1100.html",
+      "evidence": "tools/research/bags-review-2026-12-31.json",
+      "finding": "Direct static HTTP GET and embedded product state retrieved (HTTP 200). Price remains USD 5,400 before tax and 750-px official CDN image SHA-256 matches local yearbook image byte-for-byte. Refreshed review dates on both records from 2026-12-23 to 2026-12-31; 2026 cutoff (2026-10-19) unchanged."
+    },
+    {
+      "productId": "bag-2026-prada-bonnie-medium-black",
+      "collection": "bag-years-2026",
+      "reference": "1BA426_2CYR_F0002_V_MOM",
+      "name": "Bonnie Medium Leather Bag — Black",
+      "currentUSD": 3700,
+      "priceBasis": "current-retail",
+      "availability": "InStock",
+      "source": "https://www.prada.com/us/en/p/prada-bonnie-medium-leather-bag/1BA426_2CYR_F0002_V_MOM",
+      "evidence": "tools/research/bags-review-2026-12-31.json",
+      "finding": "Direct static HTTP GET and Product JSON-LD retrieved (HTTP 200). SKU 1BA426_2CYR_F0002_V_MOM remains USD 3,700.00 before tax with InStock Offer and byte-identical official CDN image (prior USD 3,550 from 2026-10-19 preserved in priceHistory). Refreshed checkedAt, priceAsOf, priceLabelEn, and priceEvidence from 2026-12-23 to 2026-12-31; 2026 cutoff (2026-10-19) unchanged."
+    }
+  ],
+  "blockedOrMonitoredSources": [
+    {
+      "productId": "prada-galleria-small-black-leather-us",
+      "collection": "style-edit (bags)",
+      "reference": "1BA896_2CYS_F0002_V_YO0",
+      "status": "Both /us/en/p/small-prada-galleria-leather-bag/1BA896_2CYS_F0002_V_YO0 and /us/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0002_V_YO0 redirected to https://www.prada.com/us/en.html; /c/10102US (HTTP 200) listed 169 1BA* tokens without 1BA896_2CYS_F0002_V_YO0. Prada global catalog URL https://www.prada.com/ww/en/p/prada-galleria-small-leather-bag/1BA896_2CYS_F0002_V_YO0 returned HTTP 200 (JSON-LD sku 1BA896_2CYS_F0002_V_YO0, no USD Offer). — Confirmed not globally delisted; not retried. Preserved checkedAt (2026-10-19), priceUSD (5100), and live status."
+    },
+    {
+      "productId": "prada-triangle-silk-scarf-55-alabaster-us",
+      "collection": "style-edit (scarves)",
+      "reference": "1FF004_2DTP_F0V4C",
+      "status": "Static GET redirected to Prada U.S. homepage (https://www.prada.com/us/en.html). — Not treated as delisting; not retried. Preserved checkedAt (2026-12-22) and priceUSD (360)."
+    },
+    {
+      "productId": "bag-2026-loewe-amazona180-lazy-crab",
+      "collection": "bag-years-2026",
+      "reference": "A03918MX26-1104",
+      "status": "HTTP 404 on LOEWE USA — Not treated as delisting; not retried. Preserved checkedAt (2026-10-19), priceUSD (5900), and 2026 seasonal artist capsule record."
+    },
+    {
+      "productId": "dior-small-lady-dior-black-us",
+      "collection": "style-edit (bags)",
+      "reference": "M0618ONGE_M900",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-12-17) and priceUSD (6200)."
+    },
+    {
+      "productId": "gucci-jackie-small-black-gg-us",
+      "collection": "style-edit (bags)",
+      "reference": "867156 FAFV4 1000",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-19) and priceUSD (1490)."
+    },
+    {
+      "productId": "fendi-baguette-tobacco-ff-us",
+      "collection": "style-edit (bags)",
+      "reference": "8BR600AFPMF1GL7",
+      "status": "Static curl timed out (HTTP 000) — Not retried; preserved checkedAt (2026-12-06) and priceUSD (4000)."
+    },
+    {
+      "productId": "bottega-small-andiamo-black-766014vcpp11249",
+      "collection": "style-edit (bags)",
+      "reference": "766014VCPP11249",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-29) and priceUSD (4900)."
+    },
+    {
+      "productId": "balenciaga-rodeo-medium-black-7897722aa4u1000",
+      "collection": "style-edit (bags)",
+      "reference": "7897722AA4U1000",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-29) and priceUSD (4590)."
+    },
+    {
+      "productId": "louis-vuitton-speedy20-green-m27530",
+      "collection": "style-edit and bag-years-2026",
+      "reference": "M27530",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-29 Style Edit / 2026-10-19 Bag Yearbook) and priceUSD (2850)."
+    },
+    {
+      "productId": "bag-2026-chanel-maxi-flap-camel",
+      "collection": "bag-years-2026",
+      "reference": "AS6233-B24008-U8390",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-19) and priceUSD (9600)."
+    },
+    {
+      "productId": "bag-2026-dior-toujours-hobo-small-black",
+      "collection": "bag-years-2026",
+      "reference": "M2867ODKZ_M900",
+      "status": "HTTP 403 static — Not retried; preserved checkedAt (2026-10-19) and priceUSD (3700)."
+    },
+    {
+      "productId": "diptyque-tam-dao-edp-75ml-tamdaop75cv1",
+      "collection": "style-edit (fragrance)",
+      "reference": "TAMDAOP75CV1",
+      "status": "BROWSER_UNAVAILABLE in headless session (0 tabs opened, 0 tabs closed) — Not retried; preserved checkedAt (2026-10-27) and priceUSD (260)."
+    }
+  ],
+  "browserUsage": {
+    "tabsOpened": 0,
+    "tabsClosed": 0,
+    "maxConcurrentTotalTabs": 0,
+    "note": "webview_browser unavailable in headless session (BROWSER_UNAVAILABLE)"
+  },
+  "preservation": {
+    "otherProductsChanged": false,
+    "imagesChanged": false,
+    "yearbook2022To2025Changed": false,
+    "2026SelectionsChanged": false,
+    "2026EvidenceCutoffsChanged": false,
+    "brandsChanged": false,
+    "preexistingUntrackedPromptPreserved": true
+  },
+  "codeGate": {
+    "passed": true,
+    "reproducibleBuild": true,
+    "pages": 486,
+    "brands": 44,
+    "searchableItems": 167,
+    "pythonRegressionTests": 25,
+    "frontendAssertions": 150,
+    "localeContractTests": 7,
+    "method": "python3 tools/check_site.py: Python regressions, Node VM frontend assertions, locale contracts, static page/link/source/assets validation, deterministic generation"
+  },
+  "publication": {
+    "status": "built-and-byte-verified",
+    "contentCommit": "5e94a7850c245e9095a1eec7ed32061e88bd27fc",
+    "pagesBuildStatus": "success",
+    "pagesBuildRun": "https://github.com/Lannistersyh/muselux/actions/runs/53066608250",
+    "changedPathsVerified": 495,
+    "publicFilesChecked": 496,
+    "publicFilesMatching": 496,
+    "publicVerificationReport": "reports/public-verification-2026-12-31.json"
+  }
+}
